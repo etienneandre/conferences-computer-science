@@ -9,6 +9,7 @@ end   = 2026-12-04
 city = "Rio de Janeiro, Brazil"
 
 [submission]
+tz = "AoE"
 format = "15 pages + references (regular) / 8 pages + references (short)"
 abstract = [2026-07-31, 2026-08-14]
 paper = [2026-08-06, 2026-08-14]

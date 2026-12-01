@@ -9,6 +9,7 @@ end   = 2017-12-15
 city = "Evry, France"
 
 [submission]
+tz = "UTC-12"
 format = "original (12-15 pages LNCS) / short original (6-8 pages) / published (up to 15 pages)"
 abstract = [2017-09-10, 2017-09-17]
 paper = [2017-09-17, 2017-09-24]

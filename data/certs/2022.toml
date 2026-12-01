@@ -8,6 +8,7 @@ start = 2022-12-05
 city = "Houston, Texas, USA"
 
 [submission]
+tz = "AoE"
 format = "2 pages IEEE"
 paper = [2022-10-03]
 notification = [2022-10-10]

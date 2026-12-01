@@ -9,6 +9,7 @@ end   = 2019-09-20
 city = "Trieste, Italy"
 
 [submission]
+tz = "AoE"
 format = "15 pages LNCS + references + appendix (regular) / 6 pages (tool)"
 paper = [2019-04-10, 2019-04-24]
 notification = [2019-06-05]

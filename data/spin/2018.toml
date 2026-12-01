@@ -9,6 +9,7 @@ end   = 2018-06-22
 city = "Málaga, Spain"
 
 [submission]
+tz = "AoE"
 format = "16 pages (technical) / 6 pages (short)"
 paper = [2018-02-18, 2018-02-26, 2018-04-03]
 notification = [2018-04-13, 2018-04-25]

@@ -9,6 +9,7 @@ end   = 2020-10-21
 city = "Paris, France"
 
 [submission]
+tz = "AoE"
 format = "12 pages LNCS"
 abstract = [2020-06-30, 2020-07-17]
 paper = [2020-07-03, 2020-07-17]

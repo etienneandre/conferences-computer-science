@@ -9,6 +9,7 @@ end   = 2017-12-15
 city = "Kanpur, India"
 
 [submission]
+tz = "AoE"
 format = "12 pages in LIPIcs (including bibliography) + unlimited appendix"
 paper = [2017-07-24, 2017-07-31]
 notification = [2017-09-18, 2017-09-22]

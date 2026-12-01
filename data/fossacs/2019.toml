@@ -11,6 +11,7 @@ city = "Prague, Czech Republic"
 colocated_with = ["fase/2019", "post/2019", "tacas/2019"]
 
 [submission]
+tz = "AoE"
 format = "15 pages LNCS + 2 pages bibliography"
 abstract = [2018-11-09]
 paper = [2018-11-16]

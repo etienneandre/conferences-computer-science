@@ -8,6 +8,7 @@ start = 2023-10-23
 city = "Ames, Iowa, USA"
 
 [submission]
+tz = "AoE"
 format = "16 pages LNCS + references (long) / 10 pages (short)"
 abstract = [2023-07-21, 2023-07-28]
 paper = [2023-07-28, 2023-08-04]

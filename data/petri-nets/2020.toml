@@ -10,6 +10,7 @@ online = true
 part_of = "paris-summer-of-love/2020"
 
 [submission]
+tz = "AoE"
 format = "regular papers (max 20 pages in Springer LNCS-format); tool papers (max 10 pages in Springer LNCS-format)"
 abstract = [2020-01-15, 2020-01-22]
 paper = [2020-01-21, 2020-01-28]

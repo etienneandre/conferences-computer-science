@@ -9,6 +9,7 @@ end   = 2017-10-06
 city = "Vienna, Austria"
 
 [submission]
+tz = "AoE"
 format = "8 pages IEEE (regular) / 4 pages (short)"
 abstract = [2017-05-01]
 paper = [2017-05-08]

@@ -9,6 +9,7 @@ end   = 2026-07-25
 city = "Lisbon, Portugal"
 
 [submission]
+tz = "AoE"
 format = "1-2 pages"
 paper = [2026-05-06, 2026-05-20]
 notification = [2026-05-31]

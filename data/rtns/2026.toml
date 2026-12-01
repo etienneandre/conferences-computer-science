@@ -9,6 +9,7 @@ end   = 2026-11-06
 city = "Toulouse, France"
 
 [submission]
+tz = "AoE"
 format = "20 pages LNCS + references"
 paper = [2026-06-04]
 notification = [2026-07-17]

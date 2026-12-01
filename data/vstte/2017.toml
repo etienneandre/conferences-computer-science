@@ -9,6 +9,7 @@ city = "Heidelberg, Germany"
 colocated_with = ["cav/2017"]
 
 [submission]
+tz = "AoE"
 format = "16 pages LNCS (long) / 10 pages (short)"
 abstract = [2017-04-24, 2017-05-01]
 paper = [2017-05-01, 2017-05-08]

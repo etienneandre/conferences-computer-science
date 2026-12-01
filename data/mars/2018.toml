@@ -9,6 +9,7 @@ start = 2018-04-20
 city = "Thessaloniki, Greece"
 
 [submission]
+tz = "AoE"
 format = "12 pages EPTCS"
 paper = [2018-01-12, 2018-01-21]
 notification = [2018-02-19]

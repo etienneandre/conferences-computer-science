@@ -10,6 +10,7 @@ city = "Toledo, Spain"
 colocated_with = ["sefm/2025"]
 
 [submission]
+tz = "AoE"
 format = "12 pages LNCS (+ references) / 4 pages (short)"
 abstract = [2025-08-13]
 paper = [2025-08-20, 2025-08-27]

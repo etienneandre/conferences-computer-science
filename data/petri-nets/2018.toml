@@ -9,6 +9,7 @@ end   = 2018-06-29
 city = "Bratislava, Slovakia"
 
 [submission]
+tz = "AoE"
 format = "regular papers (max 20 pages in Springer LNCS-format); tool papers (max 10 pages in Springer LNCS-format)"
 abstract = [2018-01-10, 2018-01-17]
 paper = [2018-01-15, 2018-01-22]

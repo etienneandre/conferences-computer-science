@@ -9,6 +9,7 @@ end   = 2018-10-13
 city = "Limassol, Cyprus"
 
 [submission]
+tz = "AoE"
 format = "regular (15 pages LNCS + references) / short (6 pages) / tool demonstration (8 pages)"
 abstract = [2018-06-18, 2018-07-08]
 paper = [2018-06-25, 2018-07-08]

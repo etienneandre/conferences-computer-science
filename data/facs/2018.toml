@@ -9,6 +9,7 @@ end   = 2018-10-12
 city = "Pohang, South Korea"
 
 [submission]
+tz = "AoE"
 format = "18 pages LNCS format (research / applications / survey) / 6 (tool)"
 abstract = [2018-06-08, 2018-06-15]
 paper = [2018-06-15, 2018-06-25]

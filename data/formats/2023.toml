@@ -10,6 +10,7 @@ end   = 2023-09-21
 city = "Antwerp, Belgium"
 
 [submission]
+tz = "AoE"
 format = "15 pages LNCS + references + appendix (regular) / 7 pages (tools)"
 abstract = [2023-04-21, 2023-05-04]
 paper = [2023-04-28, 2023-05-08]

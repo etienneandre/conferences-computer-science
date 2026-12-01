@@ -9,6 +9,7 @@ end   = 2025-06-27
 city = "Trondheim, Norway"
 
 [submission]
+tz = "AoE"
 format = "18 pages ACM (+ 4 pages references)"
 abstract = [2024-09-05]
 paper = [2024-09-12]

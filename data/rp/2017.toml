@@ -9,6 +9,7 @@ end   = 2017-09-09
 city = "London, England"
 
 [submission]
+tz = "AoE"
 format = "12 pages LNCS"
 paper = [2017-05-10, 2017-06-19]
 notification = [2017-06-21, 2017-07-11]

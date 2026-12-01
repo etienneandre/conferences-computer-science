@@ -9,6 +9,7 @@ end   = 2017-08-25
 city = "Aalborg, Denmark"
 
 [submission]
+tz = "AoE"
 format = "12 pages LIPIcs (including bilbiography)"
 abstract = [2017-04-20]
 paper = [2017-04-24]

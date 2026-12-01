@@ -10,6 +10,7 @@ city = "Liverpool, England"
 online = true
 
 [submission]
+tz = "AoE"
 format = "12 pages LNCS (+ ref + appendix)"
 abstract = [2021-06-30, 2021-07-15]
 paper = [2021-07-08, 2021-07-15]

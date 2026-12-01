@@ -10,6 +10,7 @@ city = "Luxembourg"
 venue = "Parc Alvisse Hotel"
 
 [submission]
+tz = "AoE"
 format = "10 pages ACM + 2 pages references (full) / 5+2 pages (short)"
 abstract = [2024-04-11]
 paper = [2024-04-18]

@@ -9,6 +9,7 @@ end   = 2019-04-18
 city = "Montréal, Québec, Canada"
 
 [submission]
+tz = "AoE"
 format = "10 pages ACM or IEEE + 2-page appendix"
 paper = [2018-10-17]
 notification = [2018-12-28]

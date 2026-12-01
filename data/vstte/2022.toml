@@ -9,6 +9,7 @@ end   = 2022-10-18
 city = "Trento, Italy"
 
 [submission]
+tz = "AoE"
 format = "16 pages LNCS + references (long) / 10 pages (short)"
 abstract = [2022-07-15, 2022-07-22]
 paper = [2022-07-22, 2022-07-29]

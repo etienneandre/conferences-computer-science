@@ -9,6 +9,7 @@ city = "Dublin, Ireland"
 colocated_with = ["icse/2027"]
 
 [submission]
+tz = "AoE"
 format = "10 pages ACM + references (full papers / case study papers), 4 pages (research ideas / extended abstracts)"
 abstract = [2026-10-30]
 paper = [2026-11-06]

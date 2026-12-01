@@ -9,6 +9,7 @@ end   = 2017-10-06
 city = "Pune, India"
 
 [submission]
+tz = "AoE"
 format = "16 pages in Springer’s LNCS format (regular) / 6 (tool)"
 paper = [2017-04-21, 2017-04-28]
 notification = [2017-06-15]

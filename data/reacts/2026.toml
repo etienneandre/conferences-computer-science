@@ -8,6 +8,7 @@ city = "Valletta, Malta"
 colocated_with = ["sefm/2026"]
 
 [submission]
+tz = "AoE"
 format = "12 pages LNCS (+ references) / 4 pages (short)"
 abstract = [2026-09-08]
 paper = [2026-09-13, 2026-09-16]

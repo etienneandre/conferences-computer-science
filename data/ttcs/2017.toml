@@ -9,6 +9,7 @@ end   = 2017-09-14
 city = "Tehran, Iran"
 
 [submission]
+tz = "AoE"
 format = "15 pages LNCS + appendix"
 abstract = [2017-05-01, 2017-05-15]
 paper = [2017-05-08, 2017-05-19]

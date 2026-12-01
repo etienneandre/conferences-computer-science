@@ -9,6 +9,7 @@ end   = 2018-10-18
 city = "Memphis, TN, USA"
 
 [submission]
+tz = "AoE"
 format = "10 pages IEEE + 2 appendix/ref (research / experience reports) / 6 pages (wild and provocative ideas)"
 abstract = [2018-05-01]
 paper = [2018-05-05]

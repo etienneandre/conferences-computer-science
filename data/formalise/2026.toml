@@ -10,6 +10,7 @@ city = "Rio de Janeiro, Brazil"
 colocated_with = ["icse/2026"]
 
 [submission]
+tz = "AoE"
 format = "10 pages ACM + references (full papers / case study papers), 4 pages (research ideas / extended abstracts)"
 paper = [2025-10-23, 2025-11-06]
 notification = [2026-01-05]

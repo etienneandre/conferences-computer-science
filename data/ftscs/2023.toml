@@ -8,6 +8,7 @@ start = 2023-10-22
 city = "Cascais, Portugal"
 
 [submission]
+tz = "AoE"
 format = "10 pages ACM (research / applications / surveys), 5 pages ACM (position / tools / work in progress)"
 paper = [2023-07-12, 2023-07-21]
 notification = [2023-08-27]

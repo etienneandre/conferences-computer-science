@@ -10,6 +10,7 @@ end   = 2018-09-07
 city = "Beijing, China"
 
 [submission]
+tz = "AoE"
 format = "14 pages LIPIcs (+ references + appendix)"
 abstract = [2018-04-17]
 paper = [2018-04-23]
