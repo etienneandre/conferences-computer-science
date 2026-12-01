@@ -1,0 +1,14 @@
+acronym = "CADE"
+name = "International Conference on Automated Deduction"
+homepage = "https://cadeinc.org/"
+
+[links]
+dblp = "cade"
+wikipedia = "Conference_on_Automated_Deduction"
+
+[core]
+id = "918"
+
+[[core.history]]
+from = 2008
+rank = "A*"

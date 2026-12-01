@@ -6,7 +6,8 @@ url = "https://fscd-conference.org/2027"
 start = 2027-08-23
 end   = 2027-08-26
 city = "Nijmegen, The Netherlands"
-venue = "Radboud University"
+venue = "Van der Valk Hotel in Nijmegen-Lent"
+colocated_with = ["cade/2027"]
 
 [submission]
 tz = "AoE"

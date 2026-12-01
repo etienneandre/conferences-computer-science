@@ -1,0 +1,35 @@
+edition = 13
+title   = "13th International Joint Conference on Automated Reasoning"
+url     = "https://tableaux-conf.github.io/web/ijcar-2026/"
+
+[event]
+part_of = "floc/2026"
+start   = 2026-07-26
+end     = 2026-07-29
+city    = "Lisbon, Portugal"
+
+[submission]
+abstract       = [2026-02-06]
+paper          = [2026-02-13, 2026-02-15]
+rebuttal_start = 2026-03-30
+rebuttal_end   = 2026-03-31
+notification   = [2026-04-14]
+camera_ready   = [2026-06-15]
+
+[proceedings]
+publisher = "Springer LNCS LNAI"
+license   = "cc-by"
+editors   = ["Armin Biere", "Carsten Lutz", "Sara Negri"]
+
+[review]
+rebuttal = true
+
+[review.gender.chairs]
+# Armin Biere, Carsten Lutz, Sara Negri
+men   = 2
+women = 1
+
+[review.gender.speakers]
+# Brigitte Pientka, Viktor Kunčak
+men   = 1
+women = 1

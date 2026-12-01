@@ -1,0 +1,37 @@
+edition = 31
+title   = "31st International Conference on Automated Deduction"
+url     = "https://fscd-cade.science.ru.nl/"
+
+[event]
+start          = 2027-08-22
+end            = 2027-08-25
+city           = "Nijmegen, The Netherlands"
+venue          = "Van der Valk Hotel Nijmegen-Lent"
+colocated_with = ["fscd/2027"]
+
+[submission]
+format         = "16 pages LIPIcs + references (regular) / 10 pages LIPIcs + references (short)"
+abstract       = [2027-02-15]
+paper          = [2027-02-22]
+rebuttal_start = 2027-04-26
+rebuttal_end   = 2027-04-30
+notification   = [2027-05-17]
+camera_ready   = [2027-05-31]
+
+[proceedings]
+publisher = "LIPIcs"
+license   = "cc-by"
+
+[review]
+rebuttal = true
+award    = "Best Paper Award and Best Student Paper Award."
+
+[review.gender.chairs]
+# Cezary Kaliszyk, Martina Seidl
+men   = 1
+women = 1
+
+[[cfp]]
+file      = "cfp/CADE-2027.txt"
+retrieved = 2026-12-01
+stage     = "initial"

@@ -1,0 +1,47 @@
+edition = 30
+title   = "30th International Conference on Automated Deduction"
+url     = "https://www.dhbw-stuttgart.de/cade-30/"
+
+[event]
+start = 2025-07-28
+end   = 2025-07-31
+city  = "Stuttgart, Germany"
+venue = "DHBW Stuttgart"
+
+[submission]
+format         = "15 pages LNCS + references (regular) / 10 pages LNCS + references (short)"
+abstract       = [2025-02-17]
+paper          = [2025-02-24]
+rebuttal_start = 2025-04-14
+rebuttal_end   = 2025-04-18
+notification   = [2025-04-28]
+camera_ready   = [2025-05-30]
+
+[proceedings]
+publisher = "Springer LNCS LNAI"
+license   = "cc-by"
+doi       = "10.1007/978-3-031-99984-0"
+editors   = ["Clark Barrett", "Uwe Waldmann"]
+
+[review]
+# blind = "single"
+rebuttal = true
+award    = "Best Paper Award and Best Student Paper Award."
+
+[review.gender.chairs]
+# Clark Barrett, Uwe Waldmann
+men   = 2
+women = 0
+
+[review.gender.speakers]
+# Sharon Shoham, Azadeh Farzan, Leonardo de Moura
+men   = 1
+women = 2
+
+[stats]
+submitted = 87
+accepted  = 37
+
+[[cfp]]
+file      = "cfp/CADE-2025.pdf"
+retrieved = 2026-12-01
