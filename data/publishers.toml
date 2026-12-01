@@ -25,14 +25,14 @@ for_profit = true
 ["IEEE"]
 default_license = "pay"
 for_profit = false
-aliases = ["IEEE (?)", "IEEE ?", "IEEE Xplore", "IEEE Xplore Digital Library", "IEEE eXplore", "IEEE-Xplore"]
+aliases = ["IEEE Xplore Digital Library", "IEEE eXplore"]
 # 145 volumes
 
 ["ACM"]
 default_license = "acm"
 # merged from spellings that disagreed: acm x2, free-copy x1
 for_profit = false
-aliases = ["ACM Digital Library", "ACM Digital Library + conference Web site", "ACM digital library"]
+aliases = ["ACM Digital Library"]
 # 128 volumes
 
 ["LIPIcs"]
@@ -43,7 +43,7 @@ for_profit = false
 ["informal"]
 default_license = "free"
 for_profit = false
-aliases = ["Booklet", "Given to participants", "No formal proceedings (PDF online)", "PDF", "PDF online", "Web page", "Web page?", "Web site?", "Website", "informal proceedings"]
+aliases = ["Booklet", "Given to participants", "PDF", "Web page", "informal proceedings"]
 # 86 volumes
 
 ["EPTCS"]
@@ -66,7 +66,6 @@ aliases = ["IEEE CPS"]
 default_license = "acm"
 # merged from spellings that disagreed: acm x2, free x1, pay x1
 for_profit = false
-aliases = ["ACM / IEEE explore", "ACM/IEEE (+ Web page)", "IEEE/ACM"]
 # 28 volumes
 
 ["CEUR-WS"]
@@ -88,7 +87,6 @@ for_profit = true
 default_license = "pay"
 # merged from spellings that disagreed: free-copy x1, pay x2
 for_profit = false
-aliases = ["Computer Society’s Digital Library", "IEEE CS", "IEEE Computer Society Press"]
 # 12 volumes
 
 ["PACMPL"]
@@ -104,13 +102,11 @@ for_profit = true
 ["ACM SIGPLAN"]
 default_license = "acm"
 for_profit = false
-aliases = ["ACM SIGPLAN Proceedings", "ACM SIGPLAN Proceedings (?)", "ACM SigPlan"]
 # 11 volumes
 
 ["EasyChair EPiC"]
 default_license = "free"
 for_profit = false
-aliases = ["EasyChair EPiC series"]
 # 11 volumes
 
 ["OASIcs"]
@@ -163,7 +159,6 @@ for_profit = false
 ["ACM SIGBED Review"]
 default_license = "acm"
 for_profit = false
-aliases = ["SIGBED Review", "Special issue of ACM SIGBED Review"]
 # 6 volumes
 
 ["EASST"]
@@ -190,7 +185,6 @@ aliases = ["ACM Software Engineering"]
 ["Springer LNICST"]
 default_license = "pay-profit"
 for_profit = true
-aliases = ["Springer LNICST series"]
 # 3 volumes
 
 ["eWiC"]
@@ -206,7 +200,6 @@ for_profit = false
 ["SCITEPRESS"]
 default_license = "pay-profit"
 # TODO: for_profit not recorded, so the site says nothing either way
-aliases = ["SCITEPRESS Digital Library"]
 # 2 volumes
 
 ["Elsevier ENTCS"]
@@ -239,7 +232,6 @@ for_profit = false
 ["JESA Hermès"]
 default_license = "pay-profit"
 for_profit = true
-aliases = ["JESA Hermès (?)"]
 # 1 volume
 
 ["Journal of Science and Technology (Vietnam Academy of Science and Technology)"]
