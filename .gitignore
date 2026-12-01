@@ -28,6 +28,9 @@
 # NOTE: might be enabled or disabled depending on the context
 # *.pdf
 
+# Git conflict
+*.orig
+
 # Specific to this Website
 .env
 public/
