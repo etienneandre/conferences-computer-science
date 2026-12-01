@@ -23,6 +23,17 @@ license = "pay-profit"
 blind = "single"
 artifact = false
 
+chairs   = ["Kazuhiro Ogata", "Meng Sun", "Dominique Méry"]
+speakers = ["Mike Hinchey", "Naijun Zhan", "Mark Lawford"]
+
+[review.gender.chairs]
+men   = 3
+women = 0
+
+[review.gender.speakers]
+men   = 3
+women = 0
+
 [stats]
 accepted  = 22
 submitted = 50

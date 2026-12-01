@@ -24,6 +24,9 @@ doi = "10.1007/978-981-95-4213-0"
 artifact = false
 blind = "single"
 
+chairs   = ["Étienne André", "Jingyi Wang", "Naijun Zhan"]
+speakers = ["Jifeng He", "Jim Woodcock", "Mariëlle Stoelinga", "Yongwang Zhao"]
+
 [review.gender.chairs]
 men   = 3
 women = 0

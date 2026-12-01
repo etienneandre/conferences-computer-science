@@ -23,6 +23,9 @@ license = "pay-profit"
 artifact = false
 blind = "single"
 
+chairs   = ["Son Hoang", "Étienne André", "Qin Li"]
+speakers = ["Nathalie Bertrand", "Xiaowei Huang", "Ekaterina Komendantskaya", "Rod Chapman"]
+
 [review.gender.chairs]
 men   = 3
 women = 0
