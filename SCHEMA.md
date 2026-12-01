@@ -3,7 +3,7 @@
 Reference document for the site's data format. Any discrepancy between this file
 and the generator's behaviour is a bug — in one or the other.
 
-- **Schema version**: 1.9
+- **Schema version**: 1.10
 - **Format**: [TOML 1.0](https://toml.io/) (read with `tomllib`, standard library since Python 3.11)
 - **Encoding**: UTF-8, no BOM, LF line endings
 - **Indentation**: 2 spaces inside multi-line tables
@@ -472,6 +472,10 @@ TACAS. Give it a `paper` deadline and it is listed like anything else.
 | `camera_ready` | array(date) | |
 | `registration` | array(date) | Optional, rarely known. |
 | `extensions` | bool \| array(string) | `false` = verified, no extension ever happened. `true` = one happened but the earlier date is unknown. An array names *which* deadlines moved from an unknown date, e.g. `["abstract"]` (§ 4.4.1). Omit when nothing is known. |
+| `ai` | enum(`ai_use`) or `false` | What the call allows a machine to do in preparing the submission (§ 4.14). |
+| `ai_results` | enum(`ai_use`) or `false` | Same vocabulary, applied to the *result* the paper claims — a proof, an algorithm (§ 4.14). |
+| `ai_note` | string | One condition the value cannot carry. Not the policy (§ 4.14). |
+| `ai_policy` | string | Full URL of the policy the call points to (§ 4.14). |
 
 Lists must be strictly increasing. A date earlier than its predecessor is a data
 entry mistake. Real-world exception: a notification date brought *forward* — put
@@ -655,6 +659,9 @@ four different licences, and some of those differences are real.
 | `gender.speakers` | table | Same shape, for invited speakers. |
 | `gender.committee` | table | Same shape, for the programme committee. |
 | `environment` | bool or string | Environmental or travel policy. |
+| `ai` | enum(`ai_review`) or `false` | What the call allows a *reviewer* to do. Its own vocabulary, because the question put to a reviewer is mostly one of confidentiality (§ 4.14). |
+| `ai_note` | string | One condition the value cannot carry (§ 4.14). |
+| `ai_policy` | string | Full URL of the policy for reviewers (§ 4.14). |
 
 `gender_balance` is the claim the site displays; the `gender` counts are the
 evidence for it. Record either, or both. Counting is the slow part, so most
@@ -840,6 +847,68 @@ per-edition fields become authoritative. Every key is temporary: extract what is
 worth structuring, delete the rest. A conference you have finished reviewing has
 no `[legacy]` table at all.
 
+### 4.14 Generative AI, on both sides of the process
+
+Three stances, living in the tables they belong to — `submission.ai`,
+`submission.ai_results`, `review.ai` — because somebody looking for the rules
+of reviewing looks in `[review]`.
+
+**Why three and not one.** A call asks the author two separable questions: may a
+machine help *write* the paper, and may a machine produce the *result* the paper
+claims. A proof is not prose, and some calls say so. The reviewer is asked
+something else entirely, where the dominant concern is not quality but
+confidentiality: an unpublished manuscript pasted into a hosted service has left
+the building. Hence a vocabulary of its own, with a value the authors' side has
+no use for.
+
+| Vocabulary | Values |
+|---|---|
+| `ai_use` (authors) | `banned`, `disclose`, `allowed` |
+| `ai_review` (reviewers) | `banned`, `no-upload`, `disclose`, `allowed` |
+
+`no-upload` is **not** a prohibition. It closes one route — the manuscript must
+not go to a third party — and says nothing about the rest; recording it as
+"not permitted" would make a prohibitionist of a venue that is only protecting
+its authors' unpublished work. Only `banned` carries `permitted = false`, on
+either side, and only that is counted as forbidding anything.
+
+**`false` is the state that makes the figures worth having.** Per § 1.2 an absent
+key means nobody has read the call; `ai = false` means somebody read it and it
+mentions nothing. A share counted only over the calls that happen to discuss AI
+would measure which calls got typed up, not what the field does — the same
+mistake the artifact and open-access bars made before they were rewritten. So
+`false` has to be allowed to mean *silence*, which is why nothing may ride
+beside it: a note or a policy link next to `ai = false` is a contradiction and
+`make check` says so.
+
+Each side takes two optional companions. `ai_policy` is the full URL of the
+document the call points to — Dagstuhl's, ACM's, the conference's own. It lives
+on the **edition**, not on the publisher, even when every LIPIcs call cites the
+same page: a publisher entry has no time dimension, so pinning the policy there
+would attribute to a 2024 call a text written in 2027. `ai_note` is for the one
+condition the value cannot carry — *language polishing only* — and not for the
+policy. The archived call (§ 4.10) already holds that, verbatim and dated;
+`make check` warns past 400 characters.
+
+```toml
+[submission]
+ai = "disclose"
+ai_results = "disclose"
+ai_policy = "https://drops.dagstuhl.de/docs/gen-ai"
+
+[review]
+ai = "banned"
+```
+
+One consistency rule: `ai_results` may not be laxer than `ai`. A call that
+forbids a machine from writing the prose has forbidden it the proof as well.
+The reverse is merely odd, so it is a warning rather than an error.
+
+The site displays these as facts and ranks nothing. Whether a machine belongs in
+peer review is not settled — the confidentiality argument is strong, the quality
+argument is contested — and unlike a publisher's for-profit status, there is no
+finding here for the site to be firm about.
+
 ---
 
 ## 5. `enums.toml`
@@ -1008,6 +1077,14 @@ The build fails on any **error** and reports **warnings** without blocking.
 - More than **365 days** between `notification` and `event.start`. Long gaps are
   normal in this field, so this threshold targets one specific mistake: a
   mistyped year.
+- `ai_note` or `ai_policy` recorded with no `ai` to qualify, or recorded
+  beside `ai = false` — a call that mentions nothing has nothing to quote
+  or link (§ 4.14).
+- `submission.ai_results` laxer than `submission.ai` (§ 4.14).
+- An `ai` field on an edition before 2023, which predates the clauses
+  (§ 4.14).
+- An `ai_note` longer than 400 characters: the archived call is where a policy
+  belongs (§ 4.14).
 - A `publisher` value that is not a publisher's name: `?`, `none`,
   `No formal proceedings`, `informal`, `PDF`, `Web page` and their variants
   (§ 4.7). Reported once per spelling with a count, not once per file.
@@ -1073,6 +1150,7 @@ part of this schema.
 
 | Version | Change |
 |---|---|
+| 1.10 | Generative AI on both sides of the process: `submission.ai`, `submission.ai_results` and `review.ai`, with two vocabularies and the `false` state that keeps their coverage honest (§ 4.14). |
 | 1.9 | `publisher` stated to be a name and nothing else, with the three non-names routed to their own mechanisms; aliases matched on letters and digits alone (§ 4.7). |
 | 1.8 | `url` on `[proceedings]`, for volumes with no DOI (§ 4.7). |
 | 1.7 | `editors` on `[proceedings]` and `[[special_issue]]` (§ 4.7). `event.hybrid` documented and made exclusive with `event.online` (§ 4.3). |

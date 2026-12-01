@@ -981,6 +981,38 @@ footer .disclaimer { color: var(--ink-soft); }
 .meter[data-band="most"] i       { background: var(--d3); }
 .meter[data-band="full"] i       { background: var(--open); }
 .unanswered { text-decoration: underline dotted; }
+/* A heading inside a panel, under the panel's own title. */
+.subhead {
+  font: 600 .84rem/1.4 var(--font-ui); color: var(--ink); margin: 1.2rem 0 .1rem;
+}
+.subhead:first-child { margin-top: 0; }
+
+/* Three questions side by side, one per column, each a short tally. They
+   collapse to one column before the counts start wrapping, which on a phone
+   is immediately. */
+.aigrid {
+  /* The row gap only applies once the columns have wrapped, which on a phone
+     is straight away: three tallies stacked need air between them, three
+     side by side do not. */
+  display: grid; gap: 1.1rem 1.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+}
+/* The count to the right edge of its own column, so three tallies of
+   different label lengths still read down the page as columns of figures. */
+.aigrid .licencelist li { justify-content: space-between; }
+.aigrid .licencelist .data { flex: 0 0 auto; }
+
+/* The AI stances inside an edition's fact list: a label and a value per
+   line, deliberately unstyled beyond that. No colour and no ordering cue —
+   whether a machine belongs in peer review is contested, and the page has no
+   business implying an answer. */
+.ailist { list-style: none; margin: 0; padding: 0; }
+.ailist li { display: flex; gap: .5rem; align-items: baseline; }
+.ailist i {
+  font: 500 .72rem/1.5 var(--font-data); color: var(--ink-faint);
+  font-style: normal; text-transform: uppercase; letter-spacing: .04em;
+  flex: 0 0 4.6rem;
+}
 
 .commercial { font: 500 .78rem var(--font-data); }
 .commercial[data-profit="yes"] { color: var(--closed); font-weight: 700; }

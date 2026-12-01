@@ -201,6 +201,36 @@
           {% endfor %}
         </dd>
         {% endif %}
+        {% set ai = edition.ai %}
+        {% if ai.recorded %}
+        {# Facts, not grades. There is no settled view on whether a machine
+           belongs in peer review, so this says who said what, ranks nothing
+           and colours nothing. #}
+        <dt>&#129302; Generative<br>AI</dt><dd>
+          <ul class="ailist">
+            {% for side, label, group in [('writing', 'Writing', 'ai_use'),
+                                          ('results', 'Results', 'ai_use'),
+                                          ('reviewing', 'Reviewing', 'ai_review')] %}
+            {% set stance = ai[side] %}
+            {% if stance.recorded %}
+            <li><i>{{ label }}</i>
+              {%- if stance.stated %} {{ enum(group, stance.value).label | default(stance.value) }}
+              {%- else %} <span class="data">nothing said in the call</span>{% endif %}</li>
+            {% endif %}
+            {% endfor %}
+          </ul>
+          {% if ai.author_note %}<small>{{ ai.author_note }}</small>{% endif %}
+          {% if ai.review_note %}<small>Reviewers: {{ ai.review_note }}</small>{% endif %}
+          {% if ai.author_policy or ai.review_policy %}
+          <small>
+            {%- if ai.author_policy %}<a href="{{ ai.author_policy }}" rel="nofollow noopener">Policy for authors</a>{% endif %}
+            {%- if ai.author_policy and ai.review_policy %} &middot;
+            {% endif %}
+            {%- if ai.review_policy %}<a href="{{ ai.review_policy }}" rel="nofollow noopener">Policy for reviewers</a>{% endif %}
+          </small>
+          {% endif %}
+        </dd>
+        {% endif %}
         {% for key, label in [('artifact', 'Artifacts'), ('award', 'Awards'),
                               ('competition', 'Competition'), ('environment', '🌱 Environment')] %}
         {% set value = edition.review.get(key) %}

@@ -134,6 +134,65 @@
 </section>
 {% endfor %}
 
+{% if ai %}
+<section class="panel" id="ai">
+  <h2 class="panel-title">&#129302; What the calls say about generative AI</h2>
+  <p class="chart-caption">The newest thing in this record and the thinnest:
+    {{ ai.editions }} editions of {{ ai.total }} have been read for it{% if ai.first %},
+    the earliest from {{ ai.first }}{% endif %}. Too little for a line to mean
+    anything, enough to be worth printing. Three questions are kept apart
+    because calls answer them differently: what a machine may do to the
+    paper, what it may do to the result the paper claims, and what it may do
+    inside the review. Facts only &mdash; there is no settled view on the
+    last of those, so nothing here is ranked.</p>
+  <div class="aigrid">
+    {% for side in ai.sides %}
+    <div>
+      <h3 class="subhead">{{ side.label }}</h3>
+      {% if side.stances or side.silent %}
+      <ul class="licencelist">
+        {% for v in side.stances %}
+        <li><span{% if v.description %} title="{{ v.description }}"{% endif %}>{{ v.label }}</span>
+          <span class="data">{{ v.count }}</span></li>
+        {% endfor %}
+        {% if side.silent %}
+        <li><span title="The call was read and mentions nothing; not the same as nobody having looked">Nothing said</span>
+          <span class="data">{{ side.silent }}</span></li>
+        {% endif %}
+      </ul>
+      {% else %}
+      <p class="chart-caption">Nothing read for this yet.</p>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% if ai.forbidden %}
+  <h3 class="subhead">Series whose calls forbid AI inside the review</h3>
+  <p class="chart-caption">An outright prohibition, and not a request to keep
+    the manuscript off a hosted service &mdash; that one closes a single route
+    and leaves the rest unsaid. {{ ai.forbidden_total }} series so far. Listed
+    by name rather than counted, because it is a commitment a programme chair
+    can be held to.</p>
+  <ul class="nearly">
+    {% for row in ai.forbidden %}
+    <li>
+      <a href="{{ row.conference.url }}">{{ row.conference.acronym }}</a>
+      <span class="data">{{ row.editions | length }} edition{{ 's' if row.editions | length != 1 }}</span>
+      <span class="nearly-holes">
+        {%- for e in row.editions %}<a href="{{ e.url }}">{{ e.year }}</a>
+        {%- if not loop.last %}, {% endif %}{% endfor %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if ai.forbidden_more %}
+  <p class="chart-caption">{{ ai.forbidden_more }} more not shown.</p>
+  {% endif %}
+  {% endif %}
+  <p class="chart-caption">Anything missing here can be sent in at
+    <a href="/submit/">submit</a> &mdash; a link to the call is enough.</p>
+</section>
+{% endif %}
+
 <section class="panel">
   <h2 class="panel-title">The numbers</h2>
   <p class="chart-caption">Every figure above. The four right-hand columns are

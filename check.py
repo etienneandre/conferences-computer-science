@@ -138,6 +138,14 @@ EDITION_SPEC: dict = {
         # `false` (never extended), `true` (extended, earlier date lost)
         # or the deadlines that moved. See SCHEMA § 4.4.1.
         "extensions": ["bool", ("list", "str")],
+        # Generative AI, authors' side. Two objects, one vocabulary: whether
+        # a machine may help *write* the paper, and whether it may produce
+        # the *result* the paper claims. `false` means the call was read and
+        # says nothing; absent means nobody has read it. See SCHEMA § 4.14.
+        "ai": [("enum", "ai_use"), ("literal", False)],
+        "ai_results": [("enum", "ai_use"), ("literal", False)],
+        "ai_note": "str",
+        "ai_policy": "str",
         "rebuttal_start": "date",
         "rebuttal_end": "date",
         "round": ("tables", _ROUND_SPEC),
@@ -158,6 +166,12 @@ EDITION_SPEC: dict = {
         "editors": ("list", "str"),
     }),
     "review": ("table", {
+        # Generative AI, reviewers' side. Its own vocabulary: the question
+        # put to a reviewer is mostly about confidentiality, not quality, so
+        # `no-upload` is a state the authors' side has no use for.
+        "ai": [("enum", "ai_review"), ("literal", False)],
+        "ai_note": "str",
+        "ai_policy": "str",
         "blind": [("enum", "blind"), "str", "bool"],
         "rebuttal": ["bool", "str"],
         "artifact": ["bool", "str"],
@@ -675,6 +689,81 @@ def check_review(edition: dict, where: str, report: Report) -> None:
                                "count is zero or missing")
 
 
+# A policy quoted at length belongs in the archived call, which is verbatim
+# and dated; this field is for the one condition the value cannot carry.
+AI_NOTE_LIMIT = 400
+
+# Generative-AI clauses in calls for papers postdate the chatbots that
+# prompted them. A 2019 call carrying one is a mis-entry far more often than
+# a discovery, and the year is the cheapest thing to check it against.
+AI_POLICY_FIRST_YEAR = 2023
+
+
+def check_ai(edition: dict, where: str, year: int | None,
+             enums: dict, report: Report) -> None:
+    """The AI fields on both sides, and the contradictions worth catching.
+
+    Tri-state like everything else: a value, `false` for a call that was read
+    and says nothing, absent for one nobody has read. The `false` state is
+    what will make the coverage figures honest — a rate among the calls that
+    happen to mention AI would say more about which calls were typed up than
+    about the field — so it has to be allowed to mean *silence*, and nothing
+    may ride along beside it.
+    """
+    def side(table: dict | None, group: str, label: str) -> None:
+        if not isinstance(table, dict):
+            return
+        stance = table.get("ai")
+        note, policy = table.get("ai_note"), table.get("ai_policy")
+
+        if "ai" not in table and (note or policy):
+            report.warn(where, f"`{label}.ai_note` or `{label}.ai_policy` is "
+                               f"recorded with no `{label}.ai`; the detail "
+                               f"without the stance cannot be read or counted")
+        if stance is False and (note or policy):
+            report.warn(where, f"`{label}.ai = false` says the call was read "
+                               f"and mentions nothing, yet a note or a policy "
+                               f"link is recorded; one of the two is wrong")
+        if isinstance(policy, str):
+            clean = policy.strip()
+            if not clean:
+                report.error(where, f"`{label}.ai_policy` is empty")
+            elif not clean.startswith(("http://", "https://")):
+                report.error(where, f"`{label}.ai_policy` should be a full "
+                                    f"URL: {policy!r}")
+        if isinstance(note, str) and len(note) > AI_NOTE_LIMIT:
+            report.warn(where, f"`{label}.ai_note` is {len(note)} characters; "
+                               f"it is for the one condition the value cannot "
+                               f"carry, not for the policy — the archived "
+                               f"call already holds that, verbatim and dated")
+        if "ai" in table and isinstance(year, int) and year < AI_POLICY_FIRST_YEAR:
+            report.warn(where, f"`{label}.ai` is recorded for {year}; calls "
+                               f"did not carry AI clauses that early, so "
+                               f"check the year or the source")
+
+    submission = edition.get("submission")
+    side(submission, "submission", "submission")
+    side(edition.get("review"), "review", "review")
+
+    # A call that forbids a machine from writing the prose has forbidden it
+    # the proof as well. The reverse — human prose required, machine results
+    # welcome — is not impossible, only odd enough to be worth a look.
+    if isinstance(submission, dict):
+        def rank(value) -> int | None:
+            if not isinstance(value, str):
+                return None
+            entry = (enums.get("ai_use") or {}).get(value) or {}
+            got = entry.get("strictness")
+            return got if isinstance(got, int) else None
+
+        writing, results = rank(submission.get("ai")), rank(submission.get("ai_results"))
+        if writing is not None and results is not None and results < writing:
+            report.warn(where, f"`ai_results` ({submission['ai_results']!r}) is "
+                               f"laxer than `ai` ({submission['ai']!r}): a call "
+                               f"restricting AI-written prose restricts an "
+                               f"AI-written result at least as much")
+
+
 RGI_SUBDIVISIONS = {"GB-ENG", "GB-SCT", "GB-WLS"}
 RE_DOI = re.compile(r"^10\.\d{4,9}/\S+$")
 
@@ -1007,6 +1096,7 @@ class Checker:
         check_chronology(edition, where, self.report)
         check_stats(edition, where, self.report)
         check_review(edition, where, self.report)
+        check_ai(edition, where, year, self.enums, self.report)
         check_doi(edition, where, self.report)
         check_special_issues(edition, where, year, self.report)
         check_proceedings_editors(edition, where, self.report)

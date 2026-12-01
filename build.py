@@ -577,6 +577,43 @@ class Edition:
         return self.raw.get("review", {}) or {}
 
     @property
+    def ai(self) -> dict:
+        """What the call says about generative AI, on both sides of the process.
+
+        A fixed shape, because the templates run with StrictUndefined and
+        these fields are absent on almost every edition: a bare `.get` chain
+        would raise on every page rather than on the few that say something.
+
+        Three stances, each tri-state. `stated` is a value the call gave,
+        `silent` is `false` — the call was read and mentions nothing — and
+        neither means nobody has read it. The distinction is the whole point:
+        a share counted only over the calls that happen to discuss AI would
+        measure which calls got typed up, not what the field does.
+        """
+        submission, review = self.submission, self.review
+
+        def stance(table: dict, key: str) -> dict:
+            value = table.get(key)
+            return {"value": value if isinstance(value, str) else None,
+                    "stated": isinstance(value, str),
+                    "silent": value is False,
+                    "recorded": key in table}
+
+        writing = stance(submission, "ai")
+        results = stance(submission, "ai_results")
+        reviewing = stance(review, "ai")
+        sides = (writing, results, reviewing)
+        return {
+            "writing": writing, "results": results, "reviewing": reviewing,
+            "author_note": submission.get("ai_note") or "",
+            "author_policy": submission.get("ai_policy") or "",
+            "review_note": review.get("ai_note") or "",
+            "review_policy": review.get("ai_policy") or "",
+            "recorded": any(s["recorded"] for s in sides),
+            "stated": any(s["stated"] for s in sides),
+        }
+
+    @property
     def stats(self) -> dict:
         return self.raw.get("stats", {}) or {}
 
@@ -2379,6 +2416,7 @@ def corpus_trends(site: Site) -> dict | None:
             "women": 0, "people": 0, "gender_editions": 0,
             "free": [0, 0], "open": [0, 0], "double": [0, 0],
             "rebuttal": [0, 0], "artifact": [0, 0],
+            "ai_authors": [0, 0], "ai_reviews": [0, 0],
         })
         bucket["editions"] += 1
         bucket["series"].add(edition.slug)
@@ -2416,6 +2454,25 @@ def corpus_trends(site: Site) -> dict | None:
             if value is not None:
                 bucket[key][1] += 1
                 bucket[key][0] += bool(value)
+
+        # Generative AI. The solid share is a call that says something; the
+        # second part is a call read and found silent. Both are answers, and
+        # keeping them apart is what lets the early years read as the zeros
+        # they honestly are rather than as missing data: these clauses did
+        # not exist before 2023, so a flat line there is the finding.
+        ai = edition.ai
+        if ai["writing"]["recorded"]:
+            bucket["ai_authors"][1] += 1
+            bucket["ai_authors"][0] += ai["writing"]["stated"]
+        if ai["reviewing"]["recorded"]:
+            bucket["ai_reviews"][1] += 1
+            # Only an outright prohibition counts. A call asking reviewers not
+            # to upload the manuscript closes one route and says nothing about
+            # the rest, and counting it here would make a prohibitionist of a
+            # venue that only protects its authors' unpublished work.
+            bucket["ai_reviews"][0] += (
+                site.enum("ai_review", ai["reviewing"]["value"])
+                    .get("permitted") is False)
 
     if not years:
         return None
@@ -2468,6 +2525,8 @@ def corpus_trends(site: Site) -> dict | None:
             "double": share(b["double"], b["editions"]),
             "rebuttal": share(b["rebuttal"], b["editions"]),
             "artifact": share(b["artifact"], b["editions"]),
+            "ai_authors": share(b["ai_authors"], b["editions"]),
+            "ai_reviews": share(b["ai_reviews"], b["editions"]),
         })
 
     # Trim the long tail of years holding one or two editions: a chart that
@@ -2507,6 +2566,18 @@ def corpus_trends(site: Site) -> dict | None:
         {"key": "rebuttal", "label": "Rebuttal phase", "unit": "%", "kind": "pct"},
         {"key": "artifact", "label": "Artifact evaluation", "unit": "%",
          "kind": "pct"},
+        {"key": "ai_authors", "label": "The call addresses generative AI",
+         "unit": "%", "kind": "pct",
+         "note": "Authors' side, and only whether the question is addressed "
+                 "— not what the answer was, which the edition pages "
+                 "carry. Clauses like these postdate 2023, so the flat years "
+                 "before it are the finding and not a gap."},
+        {"key": "ai_reviews", "label": "Reviewers forbidden to use AI",
+         "unit": "%", "kind": "pct",
+         "note": "An outright prohibition. A call that asks reviewers not to "
+                 "upload the manuscript is not counted here: it closes one "
+                 "route and leaves the rest unsaid, which is a different "
+                 "claim and usually a confidentiality one."},
     ]
     for metric in metrics:
         metric.setdefault("note", "")
@@ -2527,6 +2598,95 @@ def corpus_trends(site: Site) -> dict | None:
             "first": rows[0]["year"], "last": rows[-1]["year"],
             "editions": sum(r["editions"] for r in rows),
             "floor": CORPUS_TREND_FLOOR}
+
+
+# The three questions, the vocabulary each is answered in, and the order they
+# are asked on the page: what a machine may do to the paper, what it may do
+# to the result, and what it may do inside the review.
+AI_SIDES = (
+    ("writing", "Writing the submission", "ai_use"),
+    ("results", "Producing the results", "ai_use"),
+    ("reviewing", "Reviewing", "ai_review"),
+)
+
+AI_FORBIDDEN_CAP = 20            # how many prohibiting series to name
+
+
+def ai_report(site: Site) -> dict | None:
+    """What the corpus can say about generative-AI rules, while it is still little.
+
+    The bars above need years of data to mean anything, and these fields have
+    months. What is worth printing at this coverage is not a share but a
+    list: which venues have taken a position, and which forbid AI inside the
+    review outright. That last one is a commitment a programme chair can be
+    held to, and as far as I know nobody collects it.
+
+    Facts, not grades. There is no settled view on whether a machine belongs
+    in peer review — the confidentiality argument is strong, the quality
+    argument is contested — so this ranks nothing and colours nothing. It
+    says who said what.
+    """
+    sides = []
+    for key, label, group in AI_SIDES:
+        counts: Counter[str] = Counter()
+        silent = 0
+        for edition in site.editions:
+            stance = edition.ai[key]
+            if stance["stated"]:
+                counts[stance["value"]] += 1
+            elif stance["silent"]:
+                silent += 1
+        # `stances`, not `values`: Jinja resolves an attribute before a key,
+        # so `side.values` would hand the template `dict.values` itself.
+        stances = []
+        for value, count in counts.items():
+            entry = site.enum(group, value)
+            order = entry.get("order")
+            stances.append({
+                "value": value,
+                "label": entry.get("label") or value,
+                "description": entry.get("description") or "",
+                "count": count,
+                "order": order if isinstance(order, int) else 99,
+            })
+        stances.sort(key=lambda s: (s["order"], s["value"]))
+        sides.append({"key": key, "label": label, "stances": stances,
+                      "silent": silent, "stated": sum(counts.values())})
+
+    # Series whose calls forbid AI in the review, with the editions that say
+    # so. Grouped by series because that is how a reader thinks of it, and
+    # because one series saying it four years running is one commitment, not
+    # four.
+    forbidden: dict[str, dict] = {}
+    for edition in site.editions:
+        stance = edition.ai["reviewing"]
+        if not stance["stated"]:
+            continue
+        if site.enum("ai_review", stance["value"]).get("permitted") is not False:
+            continue
+        bucket = forbidden.setdefault(edition.slug, {
+            "conference": edition.conference, "editions": []})
+        bucket["editions"].append(edition)
+    rows = sorted(forbidden.values(),
+                  key=lambda b: (-len(b["editions"]),
+                                 sort_key(b["conference"].acronym)))
+
+    stated = sum(s["stated"] for s in sides)
+    if not stated and not any(s["silent"] for s in sides):
+        return None
+
+    years = [e.year for e in site.editions if e.ai["recorded"] and e.year]
+    return {
+        "sides": sides,
+        "forbidden": rows[:AI_FORBIDDEN_CAP],
+        "forbidden_total": len(rows),
+        "forbidden_more": max(0, len(rows) - AI_FORBIDDEN_CAP),
+        "stated": stated,
+        "editions": sum(1 for e in site.editions if e.ai["recorded"]),
+        "total": len(site.editions),
+        "first": min(years) if years else None,
+        "last": max(years) if years else None,
+    }
 
 
 COVERAGE_RECENT_FROM = 2020      # "recent" for the purpose of what is worth chasing
@@ -2583,6 +2743,14 @@ def coverage_report(site: Site) -> dict:
         {"key": "blind", "label": "Reviewing model", "test": recorded("blind")},
         {"key": "rebuttal", "label": "Rebuttal phase", "test": recorded("rebuttal")},
         {"key": "artifact", "label": "Artifact evaluation", "test": recorded("artifact")},
+        {"key": "ai", "label": "AI rules for authors",
+         "test": lambda e: e.ai["writing"]["recorded"],
+         "note": "Counted when the call was read either way, so `ai = false` "
+                 "— read, mentions nothing — counts here as an "
+                 "answer. Thin by construction for now: the clauses are "
+                 "newer than most of this corpus."},
+        {"key": "ai_reviewers", "label": "AI rules for reviewers",
+         "test": lambda e: e.ai["reviewing"]["recorded"]},
         {"key": "tz", "label": "Deadline time zone",
          "test": lambda e: bool(e.submission.get("tz")),
          "note": "Absent means the page assumes Anywhere on Earth for sorting, "
@@ -3070,7 +3238,8 @@ def render_places(site: Site, env: Environment) -> int:
     trends = corpus_trends(site)
     if trends:
         write(site.out_dir / "trends" / "index.html",
-              env.get_template("trends.html.j2").render(trends=trends))
+              env.get_template("trends.html.j2").render(
+                  trends=trends, ai=ai_report(site)))
         pages += 1
 
     # Where the record stops, which is the other half of the same question.
