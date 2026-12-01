@@ -1,12 +1,38 @@
 # migrated from data.php line 4485
-
 edition = 28
-title = "28th International Conference on Concurrency Theory"
-url = "https://www.concur2017.tu-berlin.de/"
+title   = "28th International Conference on Concurrency Theory"
+url     = "https://www.concur2017.tu-berlin.de/"
 
 [event]
-city = "Berlin, Germany"
+start          = 2017-09-05
+end            = 2017-09-08
+city           = "Berlin, Germany"
+colocated_with = ["qest/2017", "formats/2017"]
+
+[submission]
+tz           = "AoE"
+format       = "14 pages LIPIcs + references and appendices"
+paper        = [2017-04-21]
+extensions   = false
+notification = [2017-06-16]
+camera_ready = [2017-07-07]
+
+[proceedings]
+publisher = "LIPIcs"
+license   = "cc-by"
+
+[review]
+chairs   = ["Roland Meyer", "Uwe Nestmann"]
+speakers = ["Hongseok Yang", "Azadeh Farzan", "Madan Musuvathi", "Jean-François Raskin"]
+
+[review.gender.chairs]
+men   = 2
+women = 0
+
+[review.gender.speakers]
+men   = 3
+women = 1
 
 [[cfp]]
-file = "cfp/CONCUR-2017.txt"
+file  = "cfp/CONCUR-2017.txt"
 stage = "initial"
