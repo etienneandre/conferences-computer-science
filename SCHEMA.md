@@ -3,7 +3,7 @@
 Reference document for the site's data format. Any discrepancy between this file
 and the generator's behaviour is a bug — in one or the other.
 
-- **Schema version**: 1.10
+- **Schema version**: 1.11
 - **Format**: [TOML 1.0](https://toml.io/) (read with `tomllib`, standard library since Python 3.11)
 - **Encoding**: UTF-8, no BOM, LF line endings
 - **Indentation**: 2 spaces inside multi-line tables
@@ -654,6 +654,8 @@ four different licences, and some of those differences are real.
 | `artifact` | bool or string | |
 | `award` | bool or string | |
 | `competition` | bool or string | |
+| `chairs` | array(string) | The programme chairs, one name per entry, in the order the call prints them. |
+| `speakers` | array(string) | The invited speakers, same shape. |
 | `gender_balance` | enum | `male-only`, `mixed`, `women-only`. Summarises the chairs and invited speakers. |
 | `gender.chairs` | table | `women`, `men`, `other`, as integers. |
 | `gender.speakers` | table | Same shape, for invited speakers. |
@@ -667,6 +669,20 @@ four different licences, and some of those differences are real.
 evidence for it. Record either, or both. Counting is the slow part, so most
 editions will carry only the summary, and that is enough — per § 1.2, an
 absent key says nothing rather than asserting balance.
+
+**`chairs` and `speakers` are the evidence under the evidence.** The site
+states, prominently, that an edition was led by men only. A figure with
+nobody behind it cannot be checked by the reader it is addressed to, so where
+the names are known they are recorded beside the counts and shown with them.
+`make check` holds the two to the same number: a list of three names beside a
+count of four says one of them is incomplete, and that is worth a warning.
+
+One name per entry, as for `proceedings.editors` — a whole line pasted into a
+single string looks fine in TOML and comes out as one person on the page, so
+the same check applies. The order is the call's, never alphabetised.
+
+The names are a *fact printed in the call*. A gender is not, and is never
+derived from a name: see § 9.
 
 Every key here accepts a descriptive string wherever a bare `true` would lose
 information. Per § 1.2, these keys are simply **absent** for most older editions,
@@ -1077,6 +1093,10 @@ The build fails on any **error** and reports **warnings** without blocking.
 - More than **365 days** between `notification` and `event.start`. Long gaps are
   normal in this field, so this threshold targets one specific mistake: a
   mistyped year.
+- `review.chairs` or `review.speakers` disagreeing in length with the
+  matching `review.gender` count (§ 4.8).
+- An entry in either that looks like several names in one string, or a
+  repeated name — the same check `proceedings.editors` gets.
 - `ai_note` or `ai_policy` recorded with no `ai` to qualify, or recorded
   beside `ai = false` — a call that mentions nothing has nothing to quote
   or link (§ 4.14).
@@ -1112,10 +1132,20 @@ validator, and the schema version:
 
 - multiple submission categories (§ 4.6);
 - two editions in one year (§ 2.2 — the naming is accepted, the rendering is not);
-- named programme committees, chairs and invited speakers — only their
-  counts by gender are recorded (§ 4.8). The editors of a published volume or
-  special issue are not covered by this: they are a citation field printed on
-  the work itself (§ 4.7), and they feed no statistic;
+- named programme committees — the full membership, hundreds of names on a
+  large edition; only its counts by gender are recorded (§ 4.8). The chairs
+  and the invited speakers *are* named, since a call prints them and they are
+  the people the balance claim is actually about. The editors of a published
+  volume or special issue are a citation field printed on the work itself
+  (§ 4.7), and feed no statistic;
+- **a gender inferred from a name, or looked up on somebody's page.** A
+  gender here is recorded because a person established it, never because a
+  tool guessed it. Name-based inference is markedly less accurate for several
+  of the world's naming traditions — including those best represented on
+  these committees — so its error is a bias rather than noise, pointing the
+  same way every time, and it would land in the one statistic this site
+  asserts outright about conferences it names. Per § 1.2, unknown stays
+  unknown; the names exist to make the human count quick, not to replace it;
 - registration fees;
 - per-edition DBLP keys.
 
@@ -1150,6 +1180,7 @@ part of this schema.
 
 | Version | Change |
 |---|---|
+| 1.11 | `review.chairs` and `review.speakers`: the names behind the balance figures, checked against the counts (§ 4.8). Inferring a gender from a name is stated out of scope (§ 9). |
 | 1.10 | Generative AI on both sides of the process: `submission.ai`, `submission.ai_results` and `review.ai`, with two vocabularies and the `false` state that keeps their coverage honest (§ 4.14). |
 | 1.9 | `publisher` stated to be a name and nothing else, with the three non-names routed to their own mechanisms; aliases matched on letters and digits alone (§ 4.7). |
 | 1.8 | `url` on `[proceedings]`, for volumes with no DOI (§ 4.7). |

@@ -1174,13 +1174,27 @@ footer .disclaimer { color: var(--ink-soft); }
 }
 
 /* Head counts, laid out so the two lines align rather than running together. */
-.headcount { margin: .35rem 0 .3rem; display: grid; gap: .12rem; }
-.headcount span { font: 400 .78rem/1.4 var(--font-data); color: var(--ink-soft); }
+.headcount { margin: .35rem 0 .3rem; display: grid; gap: .22rem; }
+/* Label in its own column so a row carrying a list of names wraps inside
+   the second column instead of back under the label. */
+.headcount > span {
+  display: grid; grid-template-columns: 8.4rem 1fr; gap: .4rem;
+  font: 400 .78rem/1.45 var(--font-data); color: var(--ink-soft);
+}
 .headcount i {
   font-style: normal; color: var(--ink-faint); text-transform: uppercase;
-  letter-spacing: .05em; font-size: .68rem; margin-right: .4rem;
-  display: inline-block; min-width: 8.4rem;
+  letter-spacing: .05em; font-size: .68rem; line-height: 1.65;
 }
+@media (max-width: 460px) {
+  /* Below this a name list gets two words to the line, which costs more
+     than losing the alignment. */
+  .headcount > span { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* The names that the tally was taken from, on the same row as the tally.
+   A list of people wraps where a figure never does, so it gets a column of
+   its own rather than flowing back under the label. */
+.whois { color: var(--ink-faint); font-size: inherit; }
 
 /* Edition state in the series table. "open" is the one worth spotting from
    across the page; the rest are quiet, factual labels. */

@@ -239,7 +239,8 @@
         {% endif %}
         {% endfor %}
         {% set g = edition.gender_counts %}
-        {% if g or edition.gender_balance %}
+        {% set people = edition.people %}
+        {% if g or edition.gender_balance or people.any %}
         <dt>Chairs and<br>invited speakers</dt><dd>
           {% if edition.gender_balance == 'male-only' %}
           <span class="tag" data-flag="attention"
@@ -249,10 +250,22 @@
           {% elif edition.gender_balance == 'mixed' %}
           <span class="tag">Mixed genders</span>
           {% endif %}
-          {% if g %}
+          {% if g or people.any %}
+          {# One row per group, the count and the names it was taken from
+             together: the figure is the claim and the names are what let a
+             reader check it, so separating them would defeat the point.
+             Names in the order the call printed them, never alphabetised. #}
           <div class="headcount">
-            {% if g.chairs.total %}<span><i>chairs</i> {{ g.chairs.phrase }}</span>{% endif %}
-            {% if g.speakers.total %}<span><i>invited speakers</i> {{ g.speakers.phrase }}</span>{% endif %}
+            {% for key, label in [('chairs', 'chairs'),
+                                  ('speakers', 'invited speakers')] %}
+            {% set counted = g[key].total if g else 0 %}
+            {% set named = people[key] %}
+            {% if counted or named %}
+            <span><i>{{ label }}</i><span>{% if counted %}{{ g[key].phrase }}{% endif %}{%
+              if named %}{% if counted %} &mdash; {% endif %}<small
+              class="whois">{{ named | namelist }}</small>{% endif %}</span></span>
+            {% endif %}
+            {% endfor %}
           </div>
           {% endif %}
           <small><a href="/about/#committees">How this is counted</a></small>

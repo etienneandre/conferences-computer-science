@@ -700,6 +700,31 @@ class Edition:
         return ", ".join(parts)
 
     @property
+    def people(self) -> dict:
+        """Who chaired, and who was invited to speak, by name.
+
+        A fixed shape, because the templates run with StrictUndefined and
+        these are absent on most editions.
+
+        The names are not decoration beside the counts. This site publishes
+        a claim about who was chosen to lead an edition — it will say an
+        edition was led by men only, prominently — and a figure with nobody
+        behind it cannot be checked by the reader it is addressed to. The
+        counts remain the claim; these are its evidence, and `make check`
+        holds the two to the same number.
+        """
+        def named(key: str) -> list[str]:
+            value = self.review.get(key)
+            if not isinstance(value, list):
+                return []
+            return [name.strip() for name in value
+                    if isinstance(name, str) and name.strip()]
+
+        chairs, speakers = named("chairs"), named("speakers")
+        return {"chairs": chairs, "speakers": speakers,
+                "any": bool(chairs or speakers)}
+
+    @property
     def gender_counts(self) -> dict | None:
         """Chairs and invited speakers, counted. None when nothing is recorded.
 
@@ -2751,6 +2776,11 @@ def coverage_report(site: Site) -> dict:
                  "newer than most of this corpus."},
         {"key": "ai_reviewers", "label": "AI rules for reviewers",
          "test": lambda e: e.ai["reviewing"]["recorded"]},
+        {"key": "chairs", "label": "Programme chairs named",
+         "test": lambda e: bool(e.people["chairs"]),
+         "note": "The names behind the balance figures. Most calls print "
+                 "them, so this is one of the few thin fields that the "
+                 "archived calls can fill on their own."},
         {"key": "tz", "label": "Deadline time zone",
          "test": lambda e: bool(e.submission.get("tz")),
          "note": "Absent means the page assumes Anywhere on Earth for sorting, "

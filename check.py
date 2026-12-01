@@ -177,6 +177,11 @@ EDITION_SPEC: dict = {
         "artifact": ["bool", "str"],
         "award": ["bool", "str"],
         "competition": ["bool", "str"],
+        # Who chaired, and who was invited to speak, by name. The counts in
+        # `gender` are a claim the site publishes; these are what let a
+        # reader check it. One name per entry, as § 4.8 says.
+        "chairs": ("list", "str"),
+        "speakers": ("list", "str"),
         "gender_balance": ("enum", "diversity"),
         "gender": ("table", {
             "chairs": ("table", {"women": "int", "men": "int", "other": "int"}),
@@ -670,6 +675,24 @@ def check_review(edition: dict, where: str, report: Report) -> None:
     review = edition.get("review")
     if not isinstance(review, dict):
         return
+
+    # Names and counts describe the same people, so they are checkable
+    # against each other. That is the whole reason for recording both: the
+    # site states that an edition was led by men only, and a figure with no
+    # names behind it cannot be verified by the reader it is addressed to.
+    for group in ("chairs", "speakers"):
+        names = review.get(group)
+        check_editor_names(names, where, f"review.{group}", report)
+        if not isinstance(names, list):
+            continue
+        listed = sum(1 for n in names if isinstance(n, str) and n.strip())
+        counted = sum(gender_totals(review.get("gender") or {}, group))
+        if listed and counted and listed != counted:
+            report.warn(where, f"`review.{group}` lists {listed} name"
+                               f"{'s' if listed != 1 else ''} but "
+                               f"`review.gender.{group}` counts {counted} "
+                               f"{'people' if counted != 1 else 'person'}; "
+                               f"one of the two is incomplete")
 
     gender = review.get("gender")
     if isinstance(gender, dict):
