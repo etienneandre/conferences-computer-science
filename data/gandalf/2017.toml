@@ -12,14 +12,14 @@ city = "Rome, Italy"
 format = "14 pages EPTCS"
 abstract = [2017-05-19, 2017-06-13]
 paper = [2017-05-26, 2017-06-15]
-notification = [2017-07-07]
+notification = [2017-07-07,2017-07-21]
 
 [proceedings]
 publisher = "EPTCS"
 license = "cc-by"
 
 [extra]
-notes = "Authors of the best papers will be invited to submit a revised version of their work to a special issue of an international leading journal."
+journal = "Authors of the best papers will be invited to submit a revised version of their work to a special issue of an international leading journal."
 
 [[cfp]]
 file = "cfp/GandALF-2017.txt"

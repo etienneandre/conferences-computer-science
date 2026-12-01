@@ -12,15 +12,18 @@ city = "Porto de Galinhas, Brazil"
 tz = "AoE"
 format = "18 pages ACM (+ 4 pages references)"
 abstract = [2023-09-21]
-paper = [2023-09-23]
+paper = [2023-09-28]
 notification = [2024-01-23]
 
 [proceedings]
 publisher = "ACM"
 license = "acm"
 
+[review]
+blind = "double"
+
 [extra]
-notes = "Open science policy. Double-blind. Also tutorials, doctoral symposium, tool demos and others. Author response period: 11-13 December 2023."
+notes = "Open science policy. Also tutorials, doctoral symposium, tool demos and others. Author response period: 11-13 December 2023."
 
 [[cfp]]
 file = "cfp/FSE-2024.txt"

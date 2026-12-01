@@ -7,20 +7,24 @@ url = "http://2020.issre.net/"
 start = 2020-10-12
 end   = 2020-10-15
 city = "Coimbra, Portugal"
+online = true
 
 [submission]
 tz = "AoE"
 format = "10 pages IEEE + 2 appendix/ref (research / experience reports) / 6-10 pages (tools and artifact)"
 abstract = [2020-05-18, 2020-05-26]
 paper = [2020-05-25, 2020-06-02]
-notification = [2020-07-28]
+notification = [2020-07-30]
 
 [proceedings]
 publisher = "IEEE"  # TODO: verify
 license = "pay"
 
+[review]
+blind = "double"
+
 [extra]
-notes = "Double-blind. Rebuttal: 16-18 July 2020. Moved from Wuhan (China) to Coimbra, Portugal in 2020 due to coronavirus."
+notes = "Rebuttal: 16-18 July 2020. Moved from Wuhan (China) to Coimbra, Portugal and then online in 2020 due to coronavirus."
 
 [[cfp]]
 file = "cfp/ISSRE-2020.txt"

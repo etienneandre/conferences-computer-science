@@ -12,15 +12,15 @@ city = "Macao, China"
 tz = "AoE"
 format = "18 pages LNCS (regular) + 2p bibliography / 10 pages LNCS (short / tool)"
 abstract = [2020-06-22, 2020-07-10]
-paper = [2020-06-26, 2020-07-17]
+paper = [2020-06-26, 2020-07-27]
 notification = [2020-09-14, 2020-09-18]
 
 [proceedings]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
-[extra]
-notes = "The ICTAC committee will evaluate and select the best paper award winner. The winner will receive a cash award."
+[review]
+award = "The ICTAC committee will evaluate and select the best paper award winner. The winner will receive a cash award."
 
 [[cfp]]
 file = "cfp/ICTAC-2020.txt"

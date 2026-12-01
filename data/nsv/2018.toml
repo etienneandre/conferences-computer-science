@@ -10,7 +10,7 @@ city = "Oxford, England"
 [submission]
 format = "15 pages ENTCS (regular) / 6 pages (short / tools / benchmark / case studies)"
 paper = [2018-04-15, 2018-05-11]
-notification = [2018-05-15]
+notification = [2018-05-15,2018-05-25]
 
 [proceedings]
 publisher = "Elsevier ENTCS"

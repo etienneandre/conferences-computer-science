@@ -12,14 +12,14 @@ city = "Salvador de Bahia, Brazil"
 format = "16 pages LNCS"
 abstract = [2018-07-02]
 paper = [2018-07-13, 2018-07-20]
-notification = [2018-08-28]
+notification = [2018-08-28,2018-09-04]
 
 [proceedings]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
 [extra]
-notes = "A special issue of Science of Computer Programming (Elsevier) will publish the best papers."
+journal = "A special issue of Science of Computer Programming (Elsevier) will publish the best papers."
 
 [[cfp]]
 file = "cfp/SBMF-2018.txt"
