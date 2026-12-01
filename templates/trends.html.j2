@@ -35,7 +35,7 @@
       entered.</p>
     <p><b>Nor is it a rate among the editions that answer.</b> That was the
       obvious fix and it is worse, because whether a field is recorded is not
-      independent of its answer. Nobody writes down <code>artifact =
+      independent of its answer. Almost nobody writes down <code>artifact =
       false</code>; the key appears when there <i>was</i> an artifact track and
       is simply absent otherwise. A rate over the editions that answered
       therefore came out near 100%, which said a great deal about how this
@@ -48,9 +48,7 @@
       says so by showing both rather than picking one.</p>
     <p>Two charts work differently and say so under themselves: the medians
       can only be taken over editions that publish a figure, and the gender
-      line is a rate per person over the editions that record a committee
-      &mdash; whether somebody looked up a committee does not depend on who
-      was on it.</p>
+      line is a rate per person over the editions that record a committee.</p>
     <p>None of this makes the corpus a sample of the field. It is what one
       person had time to enter: it leans towards formal methods, and within
       that towards conferences that publish their numbers at all. Where a year
@@ -125,7 +123,7 @@
   {% endif %}
   <p class="chart-caption">
     {%- if m.note %}{{ m.note }} {% endif -%}
-    {% if m.kind == 'pct' %}Each column is every edition of that year. The solid
+    {% if m.kind == 'pct' %}The solid
     part is a <b>floor</b> &mdash; at least this many did it &mdash; because an
     edition that says nothing may have done it too and simply never been
     checked.{% endif %}
@@ -137,14 +135,11 @@
 {% if ai %}
 <section class="panel" id="ai">
   <h2 class="panel-title">&#129302; What the calls say about generative AI</h2>
-  <p class="chart-caption">The newest thing in this record and the thinnest:
-    {{ ai.editions }} editions of {{ ai.total }} have been read for it{% if ai.first %},
+  <p class="chart-caption">{{ ai.editions }} editions of {{ ai.total }} have been read for it{% if ai.first %},
     the earliest from {{ ai.first }}{% endif %}. Too little for a line to mean
     anything, enough to be worth printing. Three questions are kept apart
     because calls answer them differently: what a machine may do to the
-    paper, what it may do to the result the paper claims, and what it may do
-    inside the review. Facts only &mdash; there is no settled view on the
-    last of those, so nothing here is ranked.</p>
+    paper, what it may do to the result the paper claims, and what it may do inside the review.</p>
   <div class="aigrid">
     {% for side in ai.sides %}
     <div>
@@ -169,10 +164,7 @@
   {% if ai.forbidden %}
   <h3 class="subhead">Series whose calls forbid AI inside the review</h3>
   <p class="chart-caption">An outright prohibition, and not a request to keep
-    the manuscript off a hosted service &mdash; that one closes a single route
-    and leaves the rest unsaid. {{ ai.forbidden_total }} series so far. Listed
-    by name rather than counted, because it is a commitment a programme chair
-    can be held to.</p>
+    the manuscript off a hosted service. {{ ai.forbidden_total }} series so far.</p>
   <ul class="nearly">
     {% for row in ai.forbidden %}
     <li>
@@ -243,8 +235,7 @@
   <h2 class="panel-title">Taking this further</h2>
   <div class="prose">
     <p>The underlying records are <a href="/data/">available as JSON and
-      CSV</a>, so none of this has to be taken on trust: the same counts can be
-      recomputed, and recomputed differently. If a figure here looks wrong, it
+      CSV</a>, which may contain mistakes. If a figure here looks wrong, it
       probably is &mdash; <a href="/submit/">corrections</a> are the main way
       this stays accurate.</p>
   </div>
