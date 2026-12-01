@@ -319,3 +319,84 @@ description = "An independent conference, meeting inside the umbrella this year.
 label = "Affiliated workshop"
 plural = "Affiliated workshops"
 description = "A workshop attached to the event."
+# Append this to data/enums.toml. Two new groups, nothing else touched.
+# Required by the `ai` fields the patch adds: an enum value missing from
+# enums.toml fails the build, by design.
+
+################################################################################
+# Generative AI
+################################################################################
+#
+# Two vocabularies, because the two sides of the process are not asked the
+# same question. An author is asked whether a machine may help write the
+# paper, and separately whether it may produce the result the paper claims.
+# A reviewer is asked something else entirely, where the dominant concern is
+# not quality but confidentiality: an unpublished manuscript pasted into a
+# hosted service has left the building.
+#
+# `strictness` orders the author-side values so a contradiction is visible:
+# a call that forbids AI-written prose forbids an AI-written proof as well.
+#
+# `permitted = false` is what marks a prohibition, on either side. On
+# `no-upload` the key is deliberately absent rather than false, because such
+# a call prohibits one route and says nothing about the rest; recording that
+# as "not permitted" would make prohibitionists of venues that are not.
+#
+# Deliberately *not* an attribute: who stays responsible for the output.
+# Every policy says the human does, so the claim carries no information.
+# ---------------------------------------------------------------------------
+
+[ai_use.banned]
+label = "Not allowed"
+icon = "🤖"
+description = "the call forbids generative AI in preparing the submission"
+strictness = 2
+permitted = false
+order = 1
+
+[ai_use.disclose]
+label = "Allowed, must be disclosed"
+icon = "🤖"
+description = "permitted, and substantial use has to be declared"
+strictness = 1
+permitted = true
+disclosure_required = true
+order = 2
+
+[ai_use.allowed]
+label = "Allowed"
+icon = "🤖"
+description = "permitted, with no condition stated in the call"
+strictness = 0
+permitted = true
+order = 3
+
+[ai_review.banned]
+label = "No AI in reviewing"
+icon = "🤖"
+description = "reviewers may not use generative AI at any point"
+permitted = false
+confidential = true
+order = 1
+
+[ai_review.no-upload]
+label = "Submissions must not be uploaded"
+icon = "🤖"
+description = "the manuscript may not go to a third-party service; other use is not addressed"
+confidential = true
+order = 2
+
+[ai_review.disclose]
+label = "Allowed, must be disclosed"
+icon = "🤖"
+description = "permitted if the reviewer declares it"
+permitted = true
+disclosure_required = true
+order = 3
+
+[ai_review.allowed]
+label = "Allowed"
+icon = "🤖"
+description = "permitted, with no condition stated in the call"
+permitted = true
+order = 4
