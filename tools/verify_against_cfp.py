@@ -107,7 +107,8 @@ YEAR = r"(?P<year>(?:19|20)\d{2})"
 # two dates rather than as "20th March".
 DATE_PATTERNS = [
     re.compile(r"\b(?P<y2>(?:19|20)\d{2})[-/.](?P<m2>\d{1,2})[-/.](?P<d2>\d{1,2})\b"),
-    re.compile(rf"\b{MONTH_RE}[\s-]+(?P<day>\d{{1,2}}){ORD}\b(?:,?\s+{YEAR})?", re.I),
+    # The day may not be the hour of a time: "10 December 23:59".
+    re.compile(rf"\b{MONTH_RE}[\s-]+(?P<day>\d{{1,2}}){ORD}\b(?![:.h]\d)(?:,?\s+{YEAR})?", re.I),
     re.compile(rf"\b(?P<day>\d{{1,2}}){ORD}(?:\s+of)?[\s-]+{MONTH_RE}(?:,?[\s-]+{YEAR})?\b", re.I),
     # 19.06.2023 — dotted day-first, the European convention; slashes are
     # left alone because 06/07/2023 is ambiguous.
