@@ -13,7 +13,7 @@ tz = "AoE"
 format = "16 pages LNCS"
 abstract = [2022-04-10, 2022-05-07]
 paper = [2022-04-17, 2022-05-07]
-notification = [2022-07-26]
+notification = [2022-06-26]
 
 [proceedings]
 publisher = "Springer LNCS"

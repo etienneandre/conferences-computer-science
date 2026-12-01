@@ -13,7 +13,7 @@ hybrid = true # from the CfP
 format = "16 pages LNCS (original research / applications) + bibliography / 6 pages LNCS (short / tool)"
 abstract = [2022-05-21]
 paper = [2022-05-28]
-notification = [2022-06-24]
+notification = [2022-07-24]
 
 [proceedings]
 publisher = "Springer LNCS"

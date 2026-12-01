@@ -44,5 +44,7 @@ women = 2
 notes = "While PACMPL may ask authors who have funding for open-access fees to voluntarily cover the article processing charge, payment is not required for publication."
 
 [[cfp]]
-file = "cfp/POPL-2026.txt"
+file = "cfp/POPL-2027-2026-08-19.txt"
 stage = "initial"
+retrieved = 2026-08-19
+

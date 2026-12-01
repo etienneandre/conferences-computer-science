@@ -30,8 +30,14 @@ accepted  = 216
 notes = "42 tracks, student abstracts, Student Research Competition, etc."
 
 [[cfp]]
-file = "cfp/SAC-2025.txt"
+file = "cfp/SAC-2025-RE.txt"
 stage = "initial"
+note = "Track RE"
+
+[[cfp]]
+file = "cfp/SAC-2025-SVT.txt"
+stage = "initial"
+note = "Track SVT"
 
 [[cfp]]
 file = "cfp/SAC-2025-extended.txt"

@@ -19,10 +19,8 @@ notification = [2024-12-20]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
+[review]
+blind = "single"
+
 [extra]
-notes = "Part of ETAPS 2025. Single-blind, with a rebuttal phase. Rebuttal phase: 3-5 December 2024."
-
-[[cfp]]
-file = "cfp/FoSSaCS-2025.txt"
-stage = "initial"
-
+notes = "Rebuttal phase: 3-5 December 2024."

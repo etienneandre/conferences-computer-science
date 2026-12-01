@@ -42,6 +42,11 @@ submitted = 104
 [extra]
 colocated = "Part of ETAPS 2026."
 
+
+[[cfp]]
+file = "cfp/FoSSaCS-2026.txt"
+stage = "initial"
+
 [[cfp]]
 file = "cfp/ETAPS-2026.txt"
 stage = "initial"
