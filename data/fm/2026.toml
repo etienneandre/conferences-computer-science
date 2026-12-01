@@ -21,6 +21,7 @@ license = "free"
 doi = ["10.1007/978-3-032-26204-2", "10.1007/978-3-032-26220-2"]
 
 [review]
+ai = "banned"
 blind = "single"
 artifact = "Artifact evaluation."
 award = "Best paper award."

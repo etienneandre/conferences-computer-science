@@ -23,6 +23,7 @@ publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
 [review]
+ai = "banned"
 blind = "double"
 artifact = "Mandatory Artifact Submission"
 
