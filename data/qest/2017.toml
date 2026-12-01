@@ -7,9 +7,11 @@ url = "http://www.qest.org/qest2017"
 start = 2017-09-05
 end   = 2017-09-07
 city = "Berlin, Germany"
+colocated_with = ["concur/2017"]
 
 [submission]
 format = "16 pages LNCS (Theoretical / Methodological and technical / Application / Tools); 4 pages LNCS (Tool demonstration)"
+tz = "AoE"
 abstract = [2017-03-24, 2017-04-03]
 paper = [2017-03-31, 2017-04-09]
 notification = [2017-05-29]
@@ -19,7 +21,8 @@ publisher = "Springer LNCS"
 license = "pay-profit"
 
 [extra]
-notes = "Co-located with CONCUR. Accepted tool descriptions will appear in the conference proceedings. Selected papers will appear in a special issue of a journal."
+notes = "Accepted tool descriptions will appear in the conference proceedings."
+journal = "Selected papers will appear in a special issue of a journal."
 
 [[cfp]]
 file = "cfp/QEST-2017-extended.txt"

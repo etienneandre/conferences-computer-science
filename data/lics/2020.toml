@@ -12,6 +12,7 @@ colocated_with = ["icalp/2020"]
 
 [submission]
 format = "12 IEEE"
+tz = "AoE"
 abstract = [2020-01-06]
 paper = [2020-01-10]
 extensions = false

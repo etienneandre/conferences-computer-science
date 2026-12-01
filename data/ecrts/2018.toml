@@ -13,10 +13,11 @@ tz = "AoE"
 format = "20 pages (+ 4 pages bibliography and acknowledgements)"
 paper = [2018-02-01]
 notification = [2018-03-24]
+extensions = false
 
 [proceedings]
 publisher = "LIPIcs"
 license = "cc-by"
 
-[extra]
-notes = "No deadline extension for any reason. Deadline AoE. Optional artifact evaluation process."
+[review]
+artifact = "Optional artifact evaluation process."

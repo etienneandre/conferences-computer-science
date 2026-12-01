@@ -6,8 +6,10 @@ url = "http://rtsops2018.loria.fr/"
 [event]
 start = 2018-07-03
 city = "Barcelona, Catalonia, Spain"
+colocated_with = ["ecrts/2018"]
 
 [submission]
+tz = "UTC-12"
 format = "2 A4 pages"
 paper = [2018-04-17, 2018-04-24]
 notification = [2018-05-15]

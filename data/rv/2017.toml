@@ -10,6 +10,7 @@ city = "Seattle, Washington, USA"
 
 [submission]
 format = "regular (15 pages LNCS) / short (6 pages) / tool demonstration (8 pages)"
+tz = "AoE"
 abstract = [2017-04-24, 2017-05-08]
 paper = [2017-05-01, 2017-05-08]
 notification = [2017-06-26]

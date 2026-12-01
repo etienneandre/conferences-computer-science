@@ -10,6 +10,7 @@ city = "Timișoara, Romania"
 
 [submission]
 format = "16 pages EPTCS / 8 pages (short)"
+tz = "AoE"
 paper = [2026-06-30, 2026-07-06]
 notification = [2026-07-25]
 

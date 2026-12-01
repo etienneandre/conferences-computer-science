@@ -9,6 +9,7 @@ online = true
 
 [submission]
 format = "2 pages"
+tz = "AoE"
 paper = [2021-03-18]
 notification = [2021-04-19]
 

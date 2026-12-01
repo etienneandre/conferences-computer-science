@@ -10,6 +10,7 @@ city = "Vancouver, Canada"
 
 [submission]
 format = "12 IEEE"
+tz = "AoE"
 abstract = [2019-01-04]
 paper = [2019-01-11]
 extensions = false

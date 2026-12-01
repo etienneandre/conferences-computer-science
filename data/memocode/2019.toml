@@ -10,6 +10,7 @@ city = "San Diego, California, USA"
 
 [submission]
 format = "10 pages IEEE (regular) / 4 pages (work in progress) / 8 pages (tool)"
+tz = "AoE"
 abstract = [2019-05-31, 2019-06-14]
 paper = [2019-06-07, 2019-06-21]
 notification = [2019-07-26]
@@ -19,7 +20,8 @@ publisher = "IEEE"
 license = "pay"
 
 [extra]
-notes = "Co-located with FMCAD. Selected papers will be invited for publication in a special issue of ACM Transactions on Embedded Computing Systems."
+notes = "Co-located with FMCAD."
+journal = "Selected papers will be invited for publication in a special issue of ACM Transactions on Embedded Computing Systems."
 
 [[cfp]]
 file = "cfp/MEMOCODE-2019.txt"

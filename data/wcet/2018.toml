@@ -6,18 +6,17 @@ url = "https://wcet2018.wp.imt.fr/"
 [event]
 start = 2018-07-03
 city = "Barcelona, Catalonia, Spain"
+colocated_with = ["ecrts/2018"]
 
 [submission]
 format = "10 pages OASIcs"
+tz = "UTC-12"
 paper = [2018-04-17, 2018-04-24]
 notification = [2018-05-15]
 
 [proceedings]
 publisher = "OASIcs"
 license = "cc-by"
-
-[extra]
-notes = "Co-located with ECRTS."
 
 [[cfp]]
 file = "cfp/WCET-2018.txt"
