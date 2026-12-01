@@ -1,0 +1,100 @@
+   JFLA'2027 (http://jfla.eu/jfla2027.html)
+
+   Journées Francophones des Langages Applicatifs
+
+   Maison Saint-François, Dinard (Ille-et-Vilaine) - du 26 au 29 janvier 2027
+
+
+Les inscriptions aux JFLA 2027 sont désormais ouvertes et ferment le
+*22 décembre 2026* :
+
+https://v4.event-vert.org/fr/jfla2027?
+
+Ces journées réunissent concepteur·rices, utilisateur·rices et
+théoricien·nes ; elles ont pour ambition de couvrir les domaines des
+langages applicatifs, de la preuve formelle, de la vérification de
+programmes et des objets mathématiques qui sous-tendent ces outils.
+Ces domaines doivent être pris au sens large : nous souhaitons
+promouvoir les ponts entre les différentes thématiques.
+
+L'inscription est un forfait qui comprend notamment l'hébergement en
+pension complète sur le site des journées :
+- participant·e plein tarif, chambre simple (en nombre limité) ou
+double : 750 euros
+- étudiant·e orateur·ice, en chambre double : 0 euro
+
+Nous espérons que vous serez nombreu·x·ses à participer à ces journées.
+Inscrivez-vous dès que possible ! En particulier, les étudiant·es
+orateur·ices sont invité·es à s'inscrire, même s'ils ne paient pas
+grâce à nos sponsors.
+
+Vous pouvez d'ores et déjà vous inscrire au salon de discussion
+framateam afin d'échanger ensemble :
+https://framateam.org/signup_user_complete/?id=b9mbqy6crt8bbgutoddz73w5za
+
+Tout le programme est à retrouver ici :
+http://jfla.eu/jfla2027.html
+
+
+Appel à présentations courtes d'artefacts logiciels
+---------------------------------------------------
+
+En marge des présentations de papiers longs et courts sélectionnés par
+notre comité de programme, les JFLA organisent cette année encore une
+session dédiée à des présentations courtes d'artefacts logiciels. Ces
+présentations, d'une durée de 10 minutes au plus, peuvent cibler tant
+un outil logiciel, qu'une bibliothèque ou un développement formel.
+L'idée est de présenter dans un format informel et souple un artefact
+qu'il vous serait difficile de présenter par les canaux habituels.
+
+Pour soumettre une proposition de présentation, envoyez avant le 22
+décembre 2026 une description succincte (une dizaine de lignes) de
+l'artefact que vous souhaitez présenter à Stefania Dumbrava
+(stefania.dumbrava@ensiie.fr) et Yannick Zakowski
+(yannick.zakowski@inria.fr) pour sélection.
+
+Dates importantes
+-----------------
+
+22 décembre 2026 : date limite d'inscription aux journées
+22 décembre 2026 : date limite de proposition d'artefacts
+26 janvier au 29 janvier 2027 : journées
+
+Exposés invités
+---------------
+
+Programme en cours de constitution, à retrouver sur
+https://jfla.eu/jfla2027.html
+
+* Thomas Koehler (CNRS)
+Graphes d'équivalence et saturation d'égalité
+
+* TBA
+Les contributions scientifiques de Christine Paulin
+
+* David Pichardie (Meta)
+When Proofs Get Cheap: What Changes for Program Verification?
+
+* Catherine Dubois (ENSIIE)
+TBA
+
+Comité de programme
+-------------------
+
+Yannick Zakowski, Inria Paris (Président)
+Stefania Dumbrava, ENSIIE/Télécom SudParis (Co-présidente)
+Thibaut Balabonski, LMF, Université Paris-Saclay
+Aurèle Barrière, LIP, CNRS, Inria Lyon
+Martin Bodin, LIG, Inria Grenoble
+Basile Clément, OCamlPro
+Guilhème Jaber, LS2N, Nantes Université
+Adrienne Lancelot, Università di Bologna, Inria Sophia-Antipolis
+Vincent Laporte, Inria Nancy
+Nicolas Magaud, Université de Strasbourg
+Micaela Mayero, LIPN, Université Sorbonne Paris Nord
+Guillaume Melquiond, LIP, Inria Lyon
+David Pichardie, Meta FAIR, ENS Rennes
+Gabriel Radanne, LIP, Inria Lyon
+Mihaela Sighireanu, LMF, Université Paris-Saclay, ENS Paris-Saclay
+Matthieu Sozeau, LS2N, Inria Nantes
+Sophie Tourret, LORIA, Inria Nancy

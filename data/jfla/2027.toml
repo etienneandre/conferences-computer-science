@@ -35,3 +35,9 @@ notes = "Presentations preferably given in French."
 [[cfp]]
 file = "cfp/JFLA-2027.txt"
 stage = "initial"
+
+[[cfp]]
+file = "cfp/JFLA-2027-participation.txt"
+retrieved = 2026-11-29
+kind      = "participation"
+
