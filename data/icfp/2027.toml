@@ -1,0 +1,34 @@
+edition = 32
+title   = "32nd ACM SIGPLAN International Conference on Functional Programming"
+url     = "https://icfp27.sigplan.org/"
+
+[event]
+start = 2027-09-26
+end   = 2027-10-01
+city  = "Nijmegen, The Netherlands"
+
+[submission]
+tz           = "AoE"
+paper        = [2027-02-25]
+extensions = false
+rebuttal_start = 2027-04-19
+rebuttal_end = 2027-04-22
+notification = [2027-06-11]
+# format       = "25 pages ACM Small + bibliography (full paper or Functional Pearl); 12 pages + bibliography (Experience Report)"
+
+[review]
+blind = "double"
+award = "Each year, as part of the process of determining which papers to publish, the ICFP PC also selects distinguished papers that they think provide the best balance of importance, exposition, and novelty."
+# https://www.icfpconference.org/TheFunctioningofICFP.pdf
+
+[proceedings]
+publisher = "ACM"
+license = "cc-by"
+
+[review.gender.chairs]
+men   = 1
+women = 0
+
+#[review.gender.speakers]
+#men   = 2
+#women = 1

@@ -1,0 +1,18 @@
+acronym = "ICFP"
+name = "International Conference on Functional Programming"
+homepage = "https://www.icfpconference.org/"
+
+[links]
+dblp = "icfp"
+wikipedia = "International_Conference_on_Functional_Programming"
+
+[core]
+id = "1037"
+
+[[core.history]]
+from = 2008
+rank = "A*"
+
+[[core.history]]
+from = 2021
+rank = "A"

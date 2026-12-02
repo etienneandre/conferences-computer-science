@@ -2,6 +2,7 @@
 # Review: complete_since is unset, meaning coverage is unknown.
 acronym = "CONCUR"
 name = "International Conference on Concurrency Theory"
+homepage = "https://concurrency-theory.org/events/concur/"
 
 [core]
 id = "973"
