@@ -4,7 +4,11 @@ acronym = "ABZ"
 name = "International Conference on Rigorous State Based Methods"
 
 [core]
-rank = "absent"  # TODO: verify
+id = "882"
+
+[[core.history]]
+from = 2008
+rank = "C"
 
 [links]
 dblp = "zum"
