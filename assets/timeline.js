@@ -71,22 +71,77 @@
       if (i % step) return;
       var at = pct(ts);
       if (at < 0 || at > 100) return;
-      var tick = el('span', 'timeline-tick', MONTHS[new Date(ts).getUTCMonth()]);
+      var when = new Date(ts);
+      var tick = el('span', 'timeline-tick', MONTHS[when.getUTCMonth()]);
       tick.style.left = at + '%';
+      tick.dataset.m = when.getUTCMonth();
+      tick.dataset.y = String(when.getUTCFullYear());
       axis.appendChild(tick);
     });
     if (nowTs != null) {
-      /* A month tick under the "today" label is unreadable, and today is the
-         more useful of the two. */
-      var here = pct(nowTs);
-      axis.querySelectorAll('.timeline-tick').forEach(function (t) {
-        if (Math.abs(parseFloat(t.style.left) - here) < 5) t.remove();
-      });
+      /* Which month label it displaces is settled by `clearToday`, once the
+         axis is laid out and the boxes can be measured. */
       var now = el('span', 'timeline-now', 'today');
-      now.style.left = here + '%';
+      now.style.left = pct(nowTs) + '%';
       axis.appendChild(now);
     }
     return axis;
+  }
+
+  /* A month label sitting under "today" is unreadable, and today is the more
+     useful of the two, so one of them goes. Measured rather than taken as a
+     fixed share of the span: on the eighteen-month strip a percentage is
+     worth a whole month either side and takes the neighbours down with it —
+     which in December costs exactly the January the year label is for. */
+  function clearToday(axis) {
+    var now = axis.querySelector('.timeline-now');
+    if (!now) return;
+    var box = now.getBoundingClientRect();
+    axis.querySelectorAll('.timeline-tick').forEach(function (tick) {
+      var here = tick.getBoundingClientRect();
+      if (here.right > box.left - 4 && here.left < box.right + 4) tick.remove();
+    });
+  }
+
+  /* December and January carry their year, two digits, on a line of its own
+     above the month. A strip thirty rows tall is read at the bottom, where
+     the axis is a screenful away and "Jan" does not say which January.
+
+     Stacked rather than written into the label, for two reasons. Widening
+     one label in a row of centred ones collides with its neighbours — at
+     desk width the eighteen-month strip has no room at all — and stacking
+     costs the same width whatever the year. And "Jan 27", on an axis of
+     dates, reads as the twenty-seventh. */
+  function yearLabels(axis) {
+    axis.querySelectorAll('.timeline-tick').forEach(function (tick) {
+      if (tick.dataset.m !== '0' && tick.dataset.m !== '11') return;
+      if (tick.querySelector('.timeline-year')) return;
+      tick.classList.add('is-year');
+      tick.appendChild(el('b', 'timeline-year',
+                          '’' + tick.dataset.y.slice(2)));
+    });
+  }
+
+  /* How far the month rules have to fall to reach the last row. Measured
+     rather than declared: the two strips have different right-hand columns
+     and the row count is whatever the data gives. */
+  function gridlines(table) {
+    var axis = table.querySelector('.timeline-axis');
+    if (!axis) return;
+    var drop = table.getBoundingClientRect().bottom
+             - axis.getBoundingClientRect().bottom;
+    axis.style.setProperty('--tl-grid', Math.max(0, Math.round(drop)) + 'px');
+  }
+
+  /* Both of these need the strip to be in the document and laid out, so they
+     run once it is, and again on every redraw. */
+  function dress(table) {
+    var axis = table.querySelector('.timeline-axis');
+    if (axis) {
+      clearToday(axis);        // first: it frees labels the year rides on
+      yearLabels(axis);
+    }
+    gridlines(table);
   }
 
   function build(holder, data) {
@@ -221,6 +276,7 @@
     });
 
     holder.appendChild(table);
+    dress(table);
 
     var legend = el('p', 'timeline-legend');
     /* Each entry is a marker and one text node: two flex items, never three,
@@ -321,6 +377,7 @@
     });
 
     holder.appendChild(table);
+    dress(table);
 
     var legend = el('p', 'timeline-legend');
     legend.innerHTML =

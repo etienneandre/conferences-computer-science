@@ -655,11 +655,32 @@ footer .disclaimer { color: var(--ink-soft); }
    how far off — so the month ticks above line up with the markers below. */
 .timeline-holder { padding: .2rem 0 .4rem; }
 .timeline-axis {
-  position: relative; height: 1.1em; margin: 0 5rem .3rem 8.5rem;
+  /* Two lines: the months, and above them the year where it turns over. */
+  position: relative; height: 2.1em; margin: 0 5rem .3rem 8.5rem;
   border-bottom: 1px solid var(--rule);
   font: 400 .68rem var(--font-data); color: var(--ink-faint);
 }
 .timeline-tick { position: absolute; bottom: .15em; transform: translateX(-50%); }
+/* A hairline dropped from each month label to the foot of the strip. The
+   front page runs to thirty rows, and by the bottom of it the axis is a
+   screenful away with nothing left to read a position against. Faintest
+   rule in the palette and one pixel wide: it should be found when looked
+   for and ignored otherwise. The height comes from the script, which is the
+   only thing that knows how many rows there are. */
+.timeline-tick::after {
+  content: ""; position: absolute; left: 50%; top: 100%;
+  width: 1px; height: var(--tl-grid, 0);
+  background: var(--rule-soft); pointer-events: none;
+}
+/* December and January say which year, on a line above the month so the
+   label keeps the width of every other one and cannot collide with its
+   neighbours. The rule under a year is a shade stronger: a year boundary is
+   worth more to the eye than a month. */
+.timeline-year {
+  position: absolute; bottom: 1.2em; left: 50%; transform: translateX(-50%);
+  font-weight: 500; color: var(--ink-soft);
+}
+.timeline-tick.is-year::after { background: var(--rule); }
 .timeline-row {
   display: flex; align-items: center; gap: 0;
   border-bottom: 1px solid var(--rule-soft);
