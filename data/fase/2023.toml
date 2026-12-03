@@ -21,7 +21,7 @@ license = "cc-by"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = "Optional artifact evaluation"
+artifact = "After notification, authors of accepted papers may optionally submit an artefact for evaluation by the artefact evaluation committee (AEC)."
 award = false  # NOTE: because absent from the call
 
 [extra]

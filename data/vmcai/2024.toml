@@ -21,7 +21,7 @@ license = "pay-profit"
 [review]
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
-artifact = "Optional artifact evaluation"
+artifact = "VMCAI 2024 allows authors to submit an artifact along with a paper. Authors are strongly encouraged to make their tools publicly available and submit an artifact."
 award = false  # NOTE: because absent from the call
 
 [stats]

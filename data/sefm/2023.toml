@@ -21,7 +21,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = true
+artifact = "This edition of SEFM introduces an artefact evaluation (AE). Submission of an artefact is optional for regular papers and mandatory for tool papers."
 award = false  # NOTE: because absent from the call
 
 [stats]

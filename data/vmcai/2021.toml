@@ -21,7 +21,7 @@ license = "pay-profit"
 [review]
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
-artifact = "Optional artifact evaluation"
+artifact = "VMCAI 2021 allows authors to submit an artifact along a paper. Submitting an artifact is encouraged but not required. The artifact will be evaluated in parallel with the submission by the artifact evaluation committee (AEC)."
 award = false  # NOTE: because absent from the call
 
 [extra]

@@ -21,7 +21,7 @@ license = "cc-by"
 [review]
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
-artifact = "Optional artifact evaluation"
+artifact = "To improve reproducibility of results and to encourage reuse, authors of accepted papers with a computational component will be invited to submit their code and/or their data to an optional artifact evaluation process."
 award = false  # NOTE: because absent from the call
 
 [extra]

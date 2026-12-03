@@ -22,7 +22,7 @@ publisher = "Springer LNCS IFIP"
 license = "pay-profit-embargo"
 
 [review]
-artifact = true
+artifact = "Regular papers may be combined with an artefact submission. Companion artefacts to regular submissions will be reviewed by the Artefact Evaluation Committee, but the acceptance of the paper is decoupled from the acceptance of the artefact. For tool papers, the tool artefact must be submitted separately for evaluation."
 award = "The best paper of Forte will be awarded as Forte 2025 best paper, and will concur to win the best DisCoTec paper award."
 
 [stats]

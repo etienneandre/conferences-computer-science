@@ -22,7 +22,7 @@ license = "acm"
 [review]
 blind = "lightweight-double"
 rebuttal = true
-artifact = true
+artifact = "FormaliSE 2022 for the first time includes a dedicated Artifact Evaluation (AE) procedure. Submission of an artifact is optional but encouraged for all papers where it can support the results presented in the paper; the results of the evaluation may be taken into consideration for the paper acceptance decision."
 award = false  # NOTE: because absent from the call
 
 [[cfp]]

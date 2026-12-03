@@ -21,7 +21,7 @@ license = "free"
 [review]
 blind = "double"
 rebuttal = true
-artifact = true
+artifact = "Authors should indicate with their initial submission if an artifact exists, describe its nature and limitations, and indicate if it will be submitted for evaluation. Accepted papers that fail to provide an artifact will be requested to explain the reason they cannot support replication."
 award = false  # NOTE: because absent from the call
 
 [extra]

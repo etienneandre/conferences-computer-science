@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 award = false  # NOTE: because absent from the call
+artifact = true
 
 [extra]
 notes = "A selection of best papers is planned to be invited after the conference to be extended and submitted to a special issue of a major international journal. Artifact evaluation."

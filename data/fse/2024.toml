@@ -24,7 +24,7 @@ license = "acm"
 [review]
 blind = "double"
 rebuttal = true
-artifact = true
+artifact = "Authors of accepted papers will be given an opportunity (and encouragement) to submit their data and tools to the separate FSE'24 artifact evaluation committee."
 award = false  # NOTE: because absent from the call
 
 [extra]

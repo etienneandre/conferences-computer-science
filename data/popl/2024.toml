@@ -22,7 +22,7 @@ license = "cc-by"
 [review]
 blind = "double"
 rebuttal = true
-artifact = "Optional artifact evaluation"
+artifact = "Authors of conditionally accepted papers will be invited to formally submit supporting materials to the Artifact Evaluation process. Artifact submission is strongly encouraged but voluntary and will not influence the final decision regarding the papers."
 award = "At most 10% of the accepted papers of POPL 2024 will be designated as Distinguished Papers. This award highlights papers that the Program Committee thinks should be read by a broad audience due to their relevance, originality, significance, and clarity."
 
 [extra]

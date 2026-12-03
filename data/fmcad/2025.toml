@@ -24,7 +24,7 @@ license = "cc-by"
 [review]
 blind = "single"
 rebuttal = true
-artifact = "Optional artifact evaluation"
+artifact = "FMCAD 2025 introduces optional artifact evaluation to enhance transparency and the usability of research outcomes. Artifact evaluation will be integrated into the main review process, with one selected program committee member assessing the quality of the artifact alongside the paper."
 award = false  # NOTE: because absent from the call
 
 [extra]

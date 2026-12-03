@@ -21,7 +21,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = "Optional artifact evaluation"
+artifact = "Authors of accepted papers will be invited to submit possible artefacts associated with their paper for evaluation, and based on the level of reproducibility they will be awarded one or more badges. Artefact submission is optional and the result of the artefact evaluation will not alter the paper's acceptance decision."
 award = false  # NOTE: because absent from the call
 
 [extra]

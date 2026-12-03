@@ -22,7 +22,7 @@ license = "acm"
 [review]
 blind = "double"
 rebuttal = true
-artifact = true
+artifact = "We expect replicability studies to clearly point out the artifacts the study is built on, and to submit those artifacts to artifact evaluation."
 award = false  # NOTE: because absent from the call
 
 [extra]

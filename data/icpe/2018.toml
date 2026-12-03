@@ -20,7 +20,7 @@ license = "acm"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = "Optional artifact evaluation"
+artifact = "Authors of accepted research papers are invited to submit an artifact to the ACM/SPEC ICPE 2018 Artifact Track."
 award = "The highest quality papers, judged by multiple relevant factors, will be recognized with an award."
 
 [extra]

@@ -21,6 +21,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 award = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Best papers invited in a special issue of a safety-related international journal. 2018 SPECIAL THEME: Cross and intra domain reuse of engineering and certification artefacts: challenges and opportunities."

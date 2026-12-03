@@ -22,7 +22,7 @@ license = "acm"
 
 [review]
 rebuttal = true
-artifact = true
+artifact = "Repeatability evaluation: papers that pass the repeatability evaluation process will receive the \"artifact evaluated\" badge and there will be a Best RE Award."
 award = "HSCC will have an ACM SIGBED Best Paper Award, all regular papers will be automatically eligible for this award."
 
 [extra]

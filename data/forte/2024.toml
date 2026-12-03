@@ -23,7 +23,7 @@ doi = "10.1007/978-3-031-95497-9"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = true
+artifact = "Regular papers may be combined with an artefact submission. Companion artefacts to regular submissions will be reviewed by the Artefact Evaluation Committee, but the acceptance of the paper is decoupled from the acceptance of the artefact. For tool papers, the tool artefact must be submitted separately for evaluation."
 award = false  # NOTE: because absent from the call
 
 [extra]

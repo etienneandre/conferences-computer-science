@@ -23,7 +23,7 @@ license = "cc-by"
 
 [review]
 rebuttal = true
-artifact = true
+artifact = "For the first time, FoSSaCS welcomes voluntary submissions of artefacts such as formalized proofs for evaluation after paper acceptance; the outcome will not change the paper acceptance decision."
 award = false  # NOTE: because absent from the call
 
 [stats]

@@ -23,6 +23,7 @@ license = "free-copy"
 
 [review]
 rebuttal = true
+artifact = false
 
 [extra]
 notes = "Double blind. Rebuttal phase: 5-9 December 2022. All deadlines UTC-12."

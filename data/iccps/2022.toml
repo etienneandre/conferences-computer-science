@@ -22,7 +22,7 @@ license = "acm"
 [review]
 blind = "lightweight-double"
 rebuttal = false  # NOTE: because absent from the call
-artifact = true
+artifact = "Authors of accepted papers will have an opportunity to have their research artifacts evaluated for reproducibility of results."
 award = "A distinguished paper award will be presented."
 
 [extra]

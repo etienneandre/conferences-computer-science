@@ -19,7 +19,7 @@ publisher = "LIPIcs"
 license = "cc-by"
 
 [review]
-artifact = "Optional artifact evaluation"
+artifact = "To improve reproducibility of results, authors of accepted papers with a computational component will be invited to submit their code and/or their data to an optional artifact evaluation process."
 
 [extra]
 notes = "No deadline extension for any reason. Deadline AoE. Artifact evaluation process."

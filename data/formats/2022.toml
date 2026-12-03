@@ -21,7 +21,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = true
+artifact = "FORMATS is encouraging authors to submit artifacts where appropriate. Artifacts will be submitted and evaluated only for papers accepted for publication, by the Artifact Evaluation Committee, and those that are accepted will receive a repeatability badge."
 award = "The best paper of the conference will be awarded the Oded Maler Award in Timed Systems."
 
 [extra]

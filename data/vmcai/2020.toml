@@ -22,7 +22,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = true
+artifact = "VMCAI 2020 is introducing the possibility to submit an artifact along a paper. Submitting an artifact is encouraged but not required. The artifact will be evaluated in parallel with the submission."
 award = false  # NOTE: because absent from the call
 
 [extra]
