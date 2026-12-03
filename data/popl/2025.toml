@@ -18,6 +18,7 @@ notification = [2024-11-07]
 [proceedings]
 publisher = "PACMPL"
 license = "cc-by"
+url = "https://dl.acm.org/do/10.1145/event-18027/abs/"
 
 [review]
 blind = "double"
@@ -26,7 +27,7 @@ artifact = "Authors of conditionally accepted papers will be invited to formally
 award = "At most 10% of the accepted papers of POPL 2025 will be designated as Distinguished Papers. This award highlights papers that the Review Committee thinks should be read by a broad audience due to their relevance, originality, significance, and clarity."
 
 [extra]
-notes = "Double blind submission. Artifact evaluation. Authors are asked (but not required) to pay US$400 for journal open-access publication. At most 10% of the accepted papers of POPL 2024 will be designated as Distinguished Papers"
+notes = "Artifact evaluation. Authors are asked (but not required) to pay US$400 for journal open-access publication."
 
 [[cfp]]
 file = "cfp/POPL-2025.txt"

@@ -12,12 +12,15 @@ city = "London, England"
 tz = "AoE"
 format = "25 pages PACMPL + references"
 abstract = [2023-07-11]
+rebuttal_start = 2023-09-11
+rebuttal_end = 2023-09-14
 paper = [2023-07-11]
 notification = [2023-10-02]
 
 [proceedings]
 publisher = "PACMPL"
 license = "cc-by"
+url = "https://dl.acm.org/do/10.1145/event-17617/abs/"
 
 [review]
 blind = "double"
@@ -26,7 +29,7 @@ artifact = "Authors of conditionally accepted papers will be invited to formally
 award = "At most 10% of the accepted papers of POPL 2024 will be designated as Distinguished Papers. This award highlights papers that the Program Committee thinks should be read by a broad audience due to their relevance, originality, significance, and clarity."
 
 [extra]
-notes = "Rebuttal: 11-14 September 2023. Double blind submission. Authors are asked (but not required) to pay US$400 for journal open-access publication. At most 10% of the accepted papers of POPL 2024 will be designated as Distinguished Papers"
+notes = "Authors are asked (but not required) to pay US$400 for journal open-access publication."
 
 [[cfp]]
 file = "cfp/POPL-2024.txt"
