@@ -21,6 +21,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+award = "best paper award / best student paper award"
 
 [extra]
 notes = "A selection of best papers will be invited to be extended and submitted to a special issue of a Bioinformatics journal. Reproducibility recommended."

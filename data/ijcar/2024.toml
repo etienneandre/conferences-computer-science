@@ -21,6 +21,7 @@ license = "cc-by"
 [review]
 rebuttal = "Rebuttal period."
 artifact = false  # NOTE: because absent from the call
+award = "BEST PAPER AWARD / best student paper award"
 
 [extra]
 colocated = "Merger conference of CADE, FroCoS and TABLEAUX."

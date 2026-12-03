@@ -22,6 +22,7 @@ license = "pay"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "Best Paper Award"
 
 [extra]
 notes = "Part of ESWEEK 2022. Selected papers will be invited for publication in a special issue of ACM Transactions on Embedded Computing Systems. 1-2 papers selected for the Best Paper Award."

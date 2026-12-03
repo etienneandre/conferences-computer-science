@@ -26,6 +26,7 @@ license = "pay"
 blind = "double"
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
+award = "Best paper and best student paper awards"
 
 [extra]
 notes = "Postponed due to the events (demonstrations) in Hong-Kong: moved from 3-6 December 2019 to 18-21 February 2020 in York, then eventually cancelled with papers online. Rebuttal: 15-19 July 2019."

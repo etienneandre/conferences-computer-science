@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
+award = "Best paper award / best student paper award"
 
 [extra]
 notes = "Pre-submission shepherding program for first-time submitters. Authors of selected papers will be invited to submit an extended version to a special issue of the newly founded Springer journal ‘Process Science’."

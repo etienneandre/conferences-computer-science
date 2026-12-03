@@ -23,6 +23,7 @@ license = "cc-by"
 [review]
 blind = "lightweight-double"
 artifact = false  # NOTE: because absent from the call
+award = "best paper awards"
 
 [stats]
 accepted  = 37

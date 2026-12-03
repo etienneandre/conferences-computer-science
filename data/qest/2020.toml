@@ -23,6 +23,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+award = "best paper award"
 
 [extra]
 notes = "Accepted tool descriptions will appear in the conference proceedings."

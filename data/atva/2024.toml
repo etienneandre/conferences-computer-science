@@ -30,6 +30,7 @@ submitted = 73
 blind = "double"
 artifact = "Artifact evaluation (optional for regular papers, mandatory for tool)."
 rebuttal = true
+award = "distinguished paper award"
 
 [extra]
 colocated = "Co-located with APLAS 2024."

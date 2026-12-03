@@ -24,6 +24,7 @@ doi = "10.1109/PRDC63035.2024"
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "Best Paper Award / Best Student Paper Award"
 
 # [stats]
 # "In the final program, we accepted 14 full research papers and 2 short research papers"

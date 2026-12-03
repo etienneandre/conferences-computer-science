@@ -22,6 +22,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+award = "Best paper award"
 
 [extra]
 notes = "Special track papers on Formal Methods for Blockchain-based Smart Contracts, and special issue in STTT in 2020"

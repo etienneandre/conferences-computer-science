@@ -24,6 +24,7 @@ license = "acm"
 blind = "double"
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
+award = "ACM SIGBED HSCC Best Paper Award"
 
 [extra]
 notes = "Firm deadline. Part of CPS-IoT Week. Double-blind reviewing process. Several best paper awards. Rebuttal phase: 15-17 December 2021. Regular papers and tool/case study papers can both be long or short."

@@ -23,6 +23,7 @@ license = "pay-profit-embargo"
 
 [review]
 artifact = true
+award = "Best Paper Award"
 
 [stats]
 accepted  = 13

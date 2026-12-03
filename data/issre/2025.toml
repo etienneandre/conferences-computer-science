@@ -25,6 +25,7 @@ license = "pay"
 blind = "double"
 rebuttal = true
 artifact = "Optional artifact evaluation"
+award = "Best Research Paper Award"
 
 [extra]
 notes = "Double-blind. Rebuttal: 30th June-5 July 2025. Early decisions: 30th June."

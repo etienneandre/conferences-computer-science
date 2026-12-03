@@ -27,6 +27,7 @@ blind = "double"
 gender_balance = "male-only"
 artifact = "Artifact evaluation (optional for regular papers, mandatory for tool)."
 rebuttal = true
+award = "distinguished paper award"
 
 [extra]
 colocated = "Colocated with APLAS"

@@ -22,6 +22,7 @@ license = "pay"
 [review]
 blind = "double"
 rebuttal = true
+award = "Best Research Paper Award"
 
 [extra]
 notes = "Double-blind. Rebuttal: 5-7 July 2022."
