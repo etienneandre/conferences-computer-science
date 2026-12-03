@@ -1,0 +1,39 @@
+edition = 50
+title   = "50th ACM SIGPLAN Symposium on Principles of Programming Languages"
+url     = "https://popl23.sigplan.org/"
+
+[event]
+start          = 2023-01-15
+end            = 2023-01-21
+city           = "Boston, Massachusetts, USA"
+venue          = "Boston Park Plaza"
+colocated_with = ["vmcai/2023"]
+
+[submission]
+tz             = "AoE"
+format         = "25 pages ACM + references"
+paper          = [2022-07-07]
+rebuttal_start = 2022-09-06
+rebuttal_end   = 2022-09-09
+notification   = [2022-09-27]
+camera_ready   = [2022-11-10]
+
+[proceedings]
+publisher = "PACMPL"
+license   = "cc-by"
+
+[review]
+blind    = "double"
+rebuttal = true
+artifact = "Optional, for conditionally accepted papers."
+award    = "At most 10% of the accepted papers are designated as Distinguished Papers."
+chairs   = ["Amal Ahmed"]
+speakers = ["Viktor Vafeiadis"]
+
+[review.gender.chairs]
+men   = 0
+women = 1
+
+[review.gender.speakers]
+men   = 1
+women = 0
