@@ -9,7 +9,19 @@ city = "Lisbon, Portugal"
 
 [submission]
 format = "23 pages (+ references)"
+
+[[submission.round]]
+name = "Round 1"
+paper = [2022-10-28]
+rebuttal_start = 2022-12-07
+rebuttal_end = 2022-12-09
+notification = [2022-12-22]
+
+[[submission.round]]
+name = "Round 2"
 paper = [2023-04-14]
+rebuttal_start = 2023-06-14
+rebuttal_end = 2023-06-16
 notification = [2023-06-30]
 
 [proceedings]
@@ -18,6 +30,7 @@ license = "free"
 
 [review]
 blind = "double"
+rebuttal = true
 award = false  # NOTE: because absent from the call
 
 [extra]

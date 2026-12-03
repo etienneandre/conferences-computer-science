@@ -11,8 +11,20 @@ city = "Vienna, Austria"
 [submission]
 tz = "AoE"
 format = "10 pages ACM (+ 2 pages references)"
+
+[[submission.round]]
+name = "Round 1"
 paper = [2023-12-15]
+rebuttal_start = 2024-02-07
+rebuttal_end = 2024-02-09
 notification = [2024-03-02]
+
+[[submission.round]]
+name = "Round 2"
+paper = [2024-04-12]
+rebuttal_start = 2024-06-11
+rebuttal_end = 2024-06-13
+notification = [2024-07-03]
 
 [proceedings]
 publisher = "ACM"

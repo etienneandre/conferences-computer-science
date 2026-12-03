@@ -10,9 +10,22 @@ city = "Pisa, Italy"
 
 [submission]
 format = "20 pages LNCS"
+
+[[submission.round]]
+name = "1st Round"
+paper = [2025-01-30]
+notification = [2025-03-27]
+
+[[submission.round]]
+name = "2nd Round"
 abstract = [2025-05-29]
 paper = [2025-05-29]
 notification = [2025-07-24]
+
+[[submission.round]]
+name = "3rd Round"
+paper = [2025-08-14]
+notification = [2025-10-09]
 
 [proceedings]
 publisher = "Springer LNCS"

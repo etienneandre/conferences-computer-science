@@ -10,9 +10,18 @@ city = "Dortmund, Germany"
 
 [submission]
 format = "10 pages ACM 2 columns (+ references)"
+extensions = false
+
+[[submission.round]]
+name = "First round"
+abstract = [2022-09-18]
+paper = [2022-09-22]
+notification = [2022-11-10]
+
+[[submission.round]]
+name = "Second round"
 abstract = [2023-01-23]
 paper = [2023-01-25]
-extensions = false
 notification = [2023-03-04]
 
 [proceedings]

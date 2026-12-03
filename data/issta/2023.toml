@@ -10,8 +10,20 @@ city = "Seattle, Washington, USA"
 
 [submission]
 format = "10 pages ACM (+ 2 pages references)"
+
+[[submission.round]]
+name = "First round"
 paper = [2022-11-10]
+rebuttal_start = 2022-12-20
+rebuttal_end = 2022-12-22
 notification = [2023-01-16]
+
+[[submission.round]]
+name = "Second round"
+paper = [2023-02-16]
+rebuttal_start = 2023-04-11
+rebuttal_end = 2023-04-13
+notification = [2023-05-03]
 
 [proceedings]
 publisher = "ACM"

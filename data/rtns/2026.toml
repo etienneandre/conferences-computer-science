@@ -11,8 +11,21 @@ city = "Toulouse, France"
 [submission]
 tz = "AoE"
 format = "20 pages LNCS + references"
+
+[[submission.round]]
+name = "1st round"
+paper = [2026-02-05]
+notification = [2026-03-18]
+
+[[submission.round]]
+name = "2nd round"
 paper = [2026-06-04]
 notification = [2026-07-17]
+
+[[submission.round]]
+name = "3rd round"
+paper = [2026-08-20]
+notification = [2026-09-28]
 
 [proceedings]
 publisher = "Springer LNCS"

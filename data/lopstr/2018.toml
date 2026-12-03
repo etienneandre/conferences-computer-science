@@ -10,9 +10,18 @@ city = "Frankfurt, Germany"
 
 [submission]
 format = "15 pages Springer + Appendix"
-abstract = [2018-03-25, 2018-04-08, 2018-06-26]
-paper = [2018-04-01, 2018-04-08, 2018-04-15, 2018-06-30]
-notification = [2018-06-01, 2018-07-30]
+
+[[submission.round]]
+name = "First round"
+abstract = [2018-03-25, 2018-04-08]
+paper = [2018-04-01, 2018-04-08, 2018-04-15]
+notification = [2018-06-01]
+
+[[submission.round]]
+name = "Second round"
+abstract = [2018-06-26]
+paper = [2018-06-30]
+notification = [2018-07-30]
 
 [proceedings]
 publisher = "Springer LNCS"

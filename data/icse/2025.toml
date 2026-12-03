@@ -11,9 +11,22 @@ city = "Ottawa, Ontario, Canada"
 [submission]
 tz = "AoE"
 format = "10 pages ACM + 2p references"
+
+[[submission.round]]
+name = "First submission cycle"
 abstract = [2024-03-15]
 paper = [2024-03-22]
+rebuttal_start = 2024-06-11
+rebuttal_end = 2024-06-13
 notification = [2024-07-05]
+
+[[submission.round]]
+name = "Second submission cycle"
+abstract = [2024-07-26]
+paper = [2024-08-02]
+rebuttal_start = 2024-10-08
+rebuttal_end = 2024-10-10
+notification = [2024-11-01]
 
 [proceedings]
 publisher = "ACM"
