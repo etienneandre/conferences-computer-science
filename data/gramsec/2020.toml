@@ -1,7 +1,7 @@
 # migrated from data.php line 12581
 edition = 7
 title = "7th International Workshop on Graphical Models for Security"
-url = "http://gramsec.uni.lu/"
+url = "https://gramsec.uni.lu/"
 
 [event]
 start = 2020-06-22
@@ -11,11 +11,12 @@ online = true
 [submission]
 format = "18 pages LNCS + references (regular) / 10 pages (short)"
 paper = [2020-04-01, 2020-04-24, 2020-05-04]
-notification = [2020-05-29]
+notification = [2020-05-29,2020-06-01]
 
 [proceedings]
 publisher = "Springer LNCS"
 license = "pay-profit"
+doi = "10.1007/978-3-030-62230-5"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
