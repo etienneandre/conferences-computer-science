@@ -17,6 +17,9 @@ paper = [2025-05-30]
 publisher = "informal"
 license = "free-copy"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Co-located with CAV 2025. Submissions can overlap with previously published work and will be judged based on their relevance to the topic of the workshop."
 

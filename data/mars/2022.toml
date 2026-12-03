@@ -19,6 +19,9 @@ notification = [2022-02-14, 2022-02-19]
 publisher = "EPTCS"
 license = "cc-by-nd"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "In addition to the workshop proceedings, the formal models presented at the workshop will be archived in the MARS Repository."
 

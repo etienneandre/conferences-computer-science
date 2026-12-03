@@ -17,6 +17,9 @@ notification = [2020-03-31]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Excellent papers may be invited to special journal issues"
 

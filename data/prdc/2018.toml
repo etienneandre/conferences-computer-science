@@ -18,6 +18,9 @@ notification = [2018-08-15, 2018-08-31]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "One outstanding paper will be selected to receive the Best Paper Award. Also featuring: fast abstract, industry track, poster (different deadlines)."
 

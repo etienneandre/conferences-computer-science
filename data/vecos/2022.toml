@@ -21,6 +21,9 @@ notification = [2022-06-13, 2022-07-11]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 colocated = "Part of the Computational Logic Autumn Summit (CLAS 2022)."
 journal = "Authors of selected papers will be invited to submit extended article versions to a special issue of an index journal (ISSE or IJCCBS)."

@@ -19,6 +19,9 @@ notification = [2025-05-29]
 publisher = "ACM"
 license = "acm"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Also journal-first, demo papers, doctoral symposium…."
 

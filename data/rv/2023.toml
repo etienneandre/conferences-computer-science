@@ -19,6 +19,9 @@ notification = [2023-06-30, 2023-07-07]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "The Program Committee of RV 2023 will give a Springer-sponsored Best Paper Award to one eligible regular paper."
 

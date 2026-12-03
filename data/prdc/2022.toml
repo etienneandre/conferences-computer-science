@@ -22,6 +22,7 @@ license = "pay"
 [review]
 award = "One outstanding paper will be selected to receive the Best Paper Award."
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Also featuring: fast abstract, industry track, poster (different deadlines)."

@@ -22,6 +22,7 @@ submitted = 4
 
 [review]
 award = "The paper with the most promising benchmark results receives a prize of 500€ sponsored by Robert Bosch GmbH, Germany. The winner is preselected by the program committee and determined by an audience voting."
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Co-located with ADHS 2021."

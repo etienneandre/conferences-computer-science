@@ -18,6 +18,9 @@ notification = [2018-02-19]
 publisher = "EPTCS"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "The models related to the submission, if in machine readable form, will be archived in a repository."
 

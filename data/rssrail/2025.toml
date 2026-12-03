@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 gender_balance = "mixed"
 award = "Best Student Paper Award."
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 journal = "As for previous editions, one or more special issues are planned for extended versions of selected papers from RSSRail 2025."

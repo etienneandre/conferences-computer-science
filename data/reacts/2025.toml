@@ -20,6 +20,9 @@ notification = [2025-09-22]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 submitted = 8 #  4 to be accepted as regular papers and 4 to be accepted as short paper
 accepted  = 8

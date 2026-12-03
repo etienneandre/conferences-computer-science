@@ -18,6 +18,9 @@ notification = [2021-05-14, 2021-05-20]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "Selection of the best papers in a special issue of the International Journal on Software Tools for Software Technology Transfer (STTT)."
 

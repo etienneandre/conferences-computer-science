@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 blind = "double"
 award = "During the conference, the Programme Committee Chairs will present an award to the authors of the submission selected as the FM 2023 Best Paper."
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 women = 1

@@ -19,6 +19,9 @@ notification = [2023-08-10]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Optional EAPLS Artefact Badging. A special issue of the Formal Aspects of Computing journal is planned for extended versions of selected papers from iFM 2023."
 

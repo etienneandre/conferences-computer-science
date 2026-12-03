@@ -20,6 +20,9 @@ notification = [2023-06-30]
 publisher = "ACM/IEEE"
 license = "acm"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 accepted  = 21
 submitted = 90

@@ -19,6 +19,9 @@ notification = [2024-09-20]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "Extended versions of selected contributions will be published in a special issue of the Journal of Applied Logics"
 

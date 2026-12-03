@@ -18,6 +18,7 @@ notification = [2025-07-07, 2025-07-14]
 publisher = "informal"
 
 [review]
+rebuttal = false  # NOTE: because absent from the call
 [review.gender.chairs]
 men   = 2
 women = 0

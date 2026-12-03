@@ -15,6 +15,7 @@ paper = [2023-01-23, 2023-01-30]
 notification = [2023-03-06]
 
 [review]
+rebuttal = false  # NOTE: because absent from the call
 [review.gender.chairs]
 men   = 2
 women = 0

@@ -18,6 +18,9 @@ notification = [2017-09-01, 2017-09-08]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "A special issue of Science of Computer Programming (Elsevier) will publish the best papers."
 

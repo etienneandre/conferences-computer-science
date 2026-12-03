@@ -20,6 +20,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Ten best selected papers based on the review process will be invited to submit extended versions to the special issue of the Journal of Systems Architecture (JSA) on Real-Time Distributed Computing."

@@ -16,6 +16,9 @@ notification = [2025-05-13, 2025-05-19]
 publisher = "ACM"
 license = "free-copy"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Satellite event of Petri Nets 2025. Online workshop proceedings. Very good contributions can be nominated for a volume of the journal sub-line of LNCS entitled \"Transactions on Petri Nets and Other Models of Concurrency\" (ToPNoC)."
 

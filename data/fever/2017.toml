@@ -15,6 +15,9 @@ notification = [2017-05-30]
 [proceedings]
 none = true
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Papers can be ongoing or already accepted elsewhere."
 

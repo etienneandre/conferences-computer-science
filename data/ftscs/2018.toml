@@ -16,6 +16,9 @@ notification = [2018-10-05]
 publisher = "Springer CCIS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 accepted  = 10
 submitted = 22

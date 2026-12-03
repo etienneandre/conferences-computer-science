@@ -19,6 +19,9 @@ notification = [2023-09-22]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Always in India. Also features a PhD poster session. 2 more days to edit the paper past the deadline in 2012 and 2016."
 

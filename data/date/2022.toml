@@ -20,6 +20,9 @@ extensions=false
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Double blind submissions. 4 tracks, 28 topics."
 

@@ -17,6 +17,9 @@ notification = [2023-10-13, 2023-10-30]
 [proceedings]
 publisher = "informal"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "No formal proceedings (PDF on Web page). Work in progress and concurrent submissions allowed. We plan to arrange a special issue of the Journal of Logical and Algebraic Methods in Programming (JLAMP) devoted to the best contributions to the workshop."
 

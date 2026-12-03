@@ -24,6 +24,7 @@ license   = "cc-by"
 [review]
 chairs   = ["Roland Meyer", "Uwe Nestmann"]
 speakers = ["Hongseok Yang", "Azadeh Farzan", "Madan Musuvathi", "Jean-François Raskin"]
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 2

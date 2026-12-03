@@ -15,6 +15,9 @@ notification = [2019-06-10, 2019-07-01]
 
 [proceedings]
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Satellite of ETFA"
 

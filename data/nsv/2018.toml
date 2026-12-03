@@ -16,6 +16,9 @@ notification = [2018-05-15,2018-05-25]
 publisher = "Elsevier ENTCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "A workshop of FLoC 2018."
 

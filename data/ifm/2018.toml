@@ -19,6 +19,9 @@ notification = [2018-06-14]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Page limits include bibliography and any appendices."
 

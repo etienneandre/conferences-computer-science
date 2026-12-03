@@ -19,6 +19,7 @@ license = "pay"
 
 [review]
 award = "Best Paper Award and Best Student Paper Awards."
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Conference officers will select outstanding papers for publication in three journals."

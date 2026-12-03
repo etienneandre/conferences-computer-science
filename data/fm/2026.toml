@@ -25,6 +25,7 @@ ai = "banned"
 blind = "single"
 artifact = "Artifact evaluation."
 award = "Best paper award."
+rebuttal = false  # NOTE: because absent from the call
 
 [stats]
 [[stats.track]]

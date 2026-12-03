@@ -20,6 +20,9 @@ notification = [2020-09-14]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Also features a PhD poster session."
 

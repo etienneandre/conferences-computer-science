@@ -21,6 +21,7 @@ license = "cc-by"
 [review]
 blind = "double"
 artifact = "To improve the results’ reproducibility and encourage reuse, authors of accepted papers with a computational component will be invited to submit their code and/or their data to an optional artifact evaluation process."
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Shadow TPC evaluation process."

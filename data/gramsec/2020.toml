@@ -17,6 +17,9 @@ notification = [2020-05-29]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Co-located with CSF 2020."
 

@@ -16,6 +16,9 @@ notification = [2017-10-17, 2017-10-31]
 publisher = "ACM SIGBED Review"
 license = "acm"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Authors retain copyright. Satellite of RTSS."
 

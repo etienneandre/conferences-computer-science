@@ -20,6 +20,7 @@ license = "free"
 
 [review]
 award = "The best JRWRTC paper will be awarded during the conference."
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

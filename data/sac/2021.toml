@@ -20,6 +20,7 @@ license = "acm"
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "44 tracks, student abstracts, Student Research Competition, etc. WARNING: double-blind."

@@ -24,6 +24,7 @@ accepted  = 180
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "35 tracks, student abstracts, Student Research Competition, etc."

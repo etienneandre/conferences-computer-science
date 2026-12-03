@@ -18,6 +18,9 @@ notification = [2024-07-08]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Part of ESWEEK 2024. Selected papers will be invited for publication in a special issue of ACM Transactions on Embedded Computing Systems. 1-2 papers selected for the Best Paper Award."
 

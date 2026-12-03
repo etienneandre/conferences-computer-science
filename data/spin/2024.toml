@@ -26,6 +26,7 @@ doi = "10.1007/978-3-031-66149-5"
 blind = "single"
 artifact = "Optional artifact evaluation"
 award = "A Best Paper award will be announced and handed out at the conference"
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 2

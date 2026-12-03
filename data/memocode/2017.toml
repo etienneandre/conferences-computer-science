@@ -18,6 +18,9 @@ notification = [2017-07-10]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Co-located with FMCAD. Selected papers will be invited for publication in a special issue of ACM Transactions on Embedded Computing Systems."
 

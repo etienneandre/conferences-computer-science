@@ -23,6 +23,7 @@ license = "pay-profit"
 gender_balance = "mixed"
 artifact = "For all papers with experimental results, we strongly recommend providing reviewers with an artifact that they can use to reproduce results, e.g., via a paper website."
 award = "the paper with the best contributions to Software Science and Technology will be honoured with the EASST ERCIM award."
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Part of CONFEST with CONCUR and QEST+FORMATS"

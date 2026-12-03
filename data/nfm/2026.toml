@@ -25,6 +25,7 @@ accepted  = 25 # NOTE 25 papers including 23 regular papers and 2 short paper
 [review]
 blind = "single"
 artifact = "Courageous authors, who want to delve in open source software being applied in real NASA missions, and find possible connections to, and applications of Formal Methods, are invited to visit the open source repositories for two frameworks for programming flight software."
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 3

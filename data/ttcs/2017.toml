@@ -19,6 +19,9 @@ notification = [2017-06-26]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Bi-annual conference series."
 

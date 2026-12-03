@@ -17,6 +17,9 @@ notification = [2017-05-20]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "A workshop of CAV 2017."
 

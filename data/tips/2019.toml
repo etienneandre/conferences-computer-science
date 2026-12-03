@@ -15,6 +15,9 @@ notification = [2019-06-12]
 [proceedings]
 none = true
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Co-located with CONCUR and FORMATS."
 

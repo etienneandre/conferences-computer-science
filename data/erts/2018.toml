@@ -16,6 +16,9 @@ notification = [2017-11-24]
 
 [proceedings]
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Notification after abstract submission: September 22nd 2017."
 

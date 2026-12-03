@@ -20,6 +20,7 @@ license = "pay"
 
 [review]
 blind = "single"
+rebuttal = false  # NOTE: because absent from the call
 [review.gender.chairs]
 women = 1
 men   = 1

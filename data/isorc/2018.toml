@@ -17,6 +17,9 @@ notification = [2018-03-16]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "Best papers from ISORC 2018 will be invited for submission to a Special Issue of an IEEE / ACM Journal."
 

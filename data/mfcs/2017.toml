@@ -19,6 +19,9 @@ notification = [2017-06-12]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Appendix allowed."
 

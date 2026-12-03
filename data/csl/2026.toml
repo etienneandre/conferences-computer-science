@@ -22,6 +22,7 @@ license = "cc-by"
 [review]
 blind = "double"
 award = "Helena Rasiowa Award for the best student paper."
+rebuttal = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 43

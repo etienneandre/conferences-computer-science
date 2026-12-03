@@ -24,6 +24,7 @@ blind = "lightweight-double"
 gender_balance = "mixed"
 artifact = "We also encourage authors of the accepted papers to participate in Artifact Evaluation."
 award = "Best Paper Award, Best Artifact Award, Best Poster/Demo Award"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Some nominated papers will be invited for submission of extensions of their work to a special issue of ACM Transactions on Cyber-Physical Systems."

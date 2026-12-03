@@ -22,6 +22,7 @@ license = "pay-profit"
 blind = "single"
 gender_balance = "mixed"
 artifact = "Authors are strongly encouraged to make their tools publicly available and submit an artifact."
+rebuttal = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 20

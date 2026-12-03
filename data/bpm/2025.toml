@@ -21,6 +21,7 @@ license = "pay-profit"
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Double-blind. Authors of selected papers will be invited to submit an extended version to a special issue of the newly founded Springer journal Process Science."

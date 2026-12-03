@@ -21,6 +21,7 @@ license = "pay-profit"
 
 [review]
 gender_balance = "male-only"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)"

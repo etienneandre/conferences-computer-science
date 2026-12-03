@@ -20,6 +20,9 @@ notification = [2020-07-01]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Special track on \"Formal Methods for Security in IoT\" and special issue in STTT in 2020"
 

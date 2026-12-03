@@ -17,6 +17,9 @@ notification = [2019-09-14]
 publisher = "ThinkMind"
 license = "free-copy"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "More paper categories (poster, extended abstracts, presentations, demos, doctoral forum…). Authors of selected papers will be invited to submit extended versions to a IARIA Journal."
 

@@ -37,6 +37,7 @@ license = "cc-by"
 
 [review]
 award = "Honorary award for the best technical presentation, announced in the closing session."
+rebuttal = false  # NOTE: because absent from the call
 
 
 [review.gender.chairs]

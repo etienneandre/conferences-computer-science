@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 gender_balance = "mixed"
 award = "best paper award and best student paper award"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Co-located with the Federated Logic Conference (FLoC 2026)"

@@ -18,6 +18,9 @@ notification = [2023-04-22]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [[cfp]]
 file = "cfp/SAFECOMP-2023.txt"
 stage = "initial"

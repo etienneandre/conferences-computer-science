@@ -18,6 +18,9 @@ notification = [2025-07-15, 2025-07-22]
 publisher = "EPTCS"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "Selected papers will be invited to submit an extended version to the journal Scientific Annals of Computer Science."
 

@@ -17,6 +17,7 @@ notification = [2021-07-16]
 
 [review]
 award = "During the conference, the Programme Committee Chairs will present an award to the authors of the submission selected as the FM 2021 Best Paper.."
+rebuttal = false  # NOTE: because absent from the call
 
 
 [proceedings]

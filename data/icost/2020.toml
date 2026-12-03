@@ -17,6 +17,9 @@ notification = [2020-03-23]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Double blind submission. Abstract not required."
 

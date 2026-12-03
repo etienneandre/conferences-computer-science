@@ -19,6 +19,9 @@ notification = [2018-02-28]
 publisher = "Elsevier"
 license = "free-copy"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 accepted  = 50
 submitted = 72

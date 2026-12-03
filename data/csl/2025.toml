@@ -21,6 +21,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Helena Rasiowa Award for the best student paper."

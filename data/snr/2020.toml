@@ -16,6 +16,9 @@ notification = [2020-07-15, 2020-07-31]
 publisher = "EPTCS"
 license = "free"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "co-located with CPS-IoT Week."
 

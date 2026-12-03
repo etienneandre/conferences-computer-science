@@ -21,6 +21,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/APSEC-2024.txt"

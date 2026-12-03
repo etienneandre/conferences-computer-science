@@ -19,6 +19,9 @@ notification = [2018-05-06]
 publisher = "IEEE Computer Society"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 rate = 38.0
 # TODO: verify — extracted from the cross-year acceptance string.

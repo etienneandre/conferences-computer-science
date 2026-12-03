@@ -19,6 +19,9 @@ notification = [2026-12-01]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [review.gender.chairs]
 men   = 6
 women = 0

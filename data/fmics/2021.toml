@@ -20,6 +20,9 @@ notification = [2021-06-28]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Special track papers on Formal Methods for Blockchain-based Smart Contracts, and special issue in STTT in 2020"
 

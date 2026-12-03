@@ -16,6 +16,9 @@ notification = [2018-05-15]
 publisher = "EPTCS"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Affiliated with FLoC 2018."
 

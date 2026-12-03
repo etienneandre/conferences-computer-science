@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 artifact = "Optional artifact evaluation (artifact submission deadline: 4 February 2027), strongly encouraged for full tool papers"
 award = "A Best Paper award will be announced and handed out at the conference."
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

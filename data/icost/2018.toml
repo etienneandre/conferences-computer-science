@@ -17,6 +17,9 @@ notification = [2018-04-02, 2018-04-16]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "The theme chosen for 2018 will focus on Urban Living Environment and inclusion of frail people in our societies. Warning: double blind submission! Abstract not required."
 

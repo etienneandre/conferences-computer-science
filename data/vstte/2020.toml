@@ -21,6 +21,7 @@ license = "pay-profit"
 doi = "10.1007/978-3-030-63618-0"
 
 [review]
+rebuttal = false  # NOTE: because absent from the call
 [review.gender.chairs]
 men   = 1
 women = 2

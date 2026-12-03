@@ -19,6 +19,9 @@ notification = [2024-05-10]
 publisher = "EPTCS"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 accepted  = 10
 submitted = 20

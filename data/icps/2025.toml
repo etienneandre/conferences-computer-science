@@ -17,6 +17,9 @@ notification = [2025-03-24]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Two-round submission."
 

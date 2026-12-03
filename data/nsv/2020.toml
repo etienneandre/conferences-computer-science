@@ -17,6 +17,9 @@ notification = [2020-05-23]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 rate = 57.0
 # TODO: verify — extracted from the cross-year acceptance string.

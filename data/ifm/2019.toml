@@ -19,6 +19,9 @@ notification = [2019-09-16]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Page limits include bibliography and any appendices. A special journal issue is planned for extended versions of selected papers from iFM 2019 (to be confirmed)."
 

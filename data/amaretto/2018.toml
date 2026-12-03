@@ -18,6 +18,7 @@ publisher = "SCITEPRESS"
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Satellite of MODELSWARD."

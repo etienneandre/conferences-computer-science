@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 environment = "Upon request, up to five papers can be accepted by the PC for which no presence on site is required."
 blind = "single"
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 women = 1

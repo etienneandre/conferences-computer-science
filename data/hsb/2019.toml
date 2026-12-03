@@ -17,6 +17,9 @@ notification = [2019-02-15, 2019-02-24]
 publisher = "Springer LNCS/LNBI"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "ETAPS workshop. Tool papers require the submission of an executable artifact that contains clear instructions for the reviewer on how to run the tool."
 

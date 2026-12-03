@@ -18,6 +18,9 @@ notification = [2018-09-10, 2018-09-23]
 [proceedings]
 publisher = "informal"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Firm deadline but eventually postponed by 14 days."
 

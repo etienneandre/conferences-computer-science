@@ -18,6 +18,9 @@ notification = [2018-11-15, 2018-11-22]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Co-located with POPL. Sponsor travel and other costs for students to attend VMCAI."
 

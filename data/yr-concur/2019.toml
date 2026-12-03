@@ -16,6 +16,9 @@ notification = [2019-07-19]
 [proceedings]
 publisher = "informal"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Platform for PhD students and young researchers who recently completed their doctoral studies. No formal proceedings, can be submitted elsewhere."
 

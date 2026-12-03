@@ -19,6 +19,7 @@ notification = [2013-03-01]
 
 [review]
 blind = "single"
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Selected papers from the congress submissions (after peer review) will be included in a monograph. WARNING: some PC members were never contacted during reviewing process."

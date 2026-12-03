@@ -19,6 +19,9 @@ notification = [2019-06-14]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Colocated with FORMATS 2019 and FMICS 2019, and several workshops and tutorials. A special issue dedicated to selected papers from CONCUR 2019 will appear in Logical Methods in Computer Science."
 

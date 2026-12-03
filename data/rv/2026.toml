@@ -22,6 +22,7 @@ license = "pay-profit"
 gender_balance = "mixed"
 award = "Springer-sponsored Best Paper Award to one eligible regular paper and a Formal Methods Europe-sponsored Best Tool Award to one eligible tool demonstration paper."
 blind = "single"
+rebuttal = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/RV-2026.txt"

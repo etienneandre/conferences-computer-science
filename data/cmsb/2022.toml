@@ -19,6 +19,9 @@ notification = [2022-06-10]
 publisher = "Springer LNCS/LNBI"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "A selection of best papers will be invited to be extended and submitted to a special issue of a Bioinformatics journal. Reproducibility recommended."
 

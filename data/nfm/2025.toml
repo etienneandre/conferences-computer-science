@@ -22,6 +22,7 @@ license = "pay-profit"
 blind = "single"
 gender_balance = "mixed"
 award = "Best Paper Award, sponsored by Springer"
+rebuttal = false  # NOTE: because absent from the call
 
 [stats]
 submitted = 65

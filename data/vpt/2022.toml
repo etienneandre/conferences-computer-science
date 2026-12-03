@@ -17,6 +17,9 @@ notification = [2022-02-14]
 publisher = "EPTCS"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 colocated = "Satellite of ETAPS 2022."
 

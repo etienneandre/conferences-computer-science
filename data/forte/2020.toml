@@ -19,6 +19,9 @@ notification = [2020-04-10]
 publisher = "Springer LNCS IFIP"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 accepted  = 11
 submitted = 25

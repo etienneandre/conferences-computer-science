@@ -19,6 +19,9 @@ notification = [2017-05-29]
 publisher = "Springer LNCS"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "Authors of selected papers will be invited to submit extended article versions to a special issue of Innovations in Systems and Software Engineering: A NASA Journal or of International Journal of Critical Computer-Based Systems."
 

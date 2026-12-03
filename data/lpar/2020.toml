@@ -18,6 +18,9 @@ notification = [2020-04-08]
 publisher = "EasyChair EPiC"
 license = "free"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [[cfp]]
 file = "cfp/LPAR-2020-extended.txt"
 stage = "extended"

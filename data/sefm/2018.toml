@@ -18,6 +18,9 @@ notification = [2018-04-09]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Part of STAF 2018. Appendix: 2 pages allowed (not integrated in the proceedings)."
 

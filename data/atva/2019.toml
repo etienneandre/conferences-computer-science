@@ -24,6 +24,7 @@ rate = 42.0
 
 [review]
 artifact = "ATVA 2019 will have an artifact evaluation stage."
+rebuttal = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/ATVA-2019.txt"

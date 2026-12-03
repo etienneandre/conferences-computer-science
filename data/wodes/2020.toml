@@ -19,6 +19,7 @@ license = "pay-profit"
 
 [review]
 award = "Best student paper award."
+rebuttal = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/WODES-2020.pdf"

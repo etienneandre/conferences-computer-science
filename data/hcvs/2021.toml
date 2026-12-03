@@ -17,6 +17,9 @@ notification = [2021-02-27]
 publisher = "EPTCS"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Affiliated with ETAPS 2021."
 

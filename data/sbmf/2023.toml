@@ -18,6 +18,9 @@ notification = [2023-09-08, 2023-09-15]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 accepted  = 9
 submitted = 16

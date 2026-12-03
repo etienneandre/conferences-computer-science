@@ -24,6 +24,7 @@ doi = "10.1007/978-3-032-27879-1"
 blind = "single"
 award = "Best paper award"
 competition = "Hosts the model checking contest"
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

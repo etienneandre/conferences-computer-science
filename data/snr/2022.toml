@@ -16,6 +16,9 @@ notification = [2022-08-12]
 publisher = "EPTCS"
 license = "free"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 colocated = "co-located with CONFEST"
 

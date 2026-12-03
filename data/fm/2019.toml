@@ -17,6 +17,7 @@ notification = [2019-06-11]
 
 [review]
 award = "During the conference, the Programme Committee Chairs will present an award to the authors of the submission selected as the FM 2019 Best Paper."
+rebuttal = false  # NOTE: because absent from the call
 
 
 [proceedings]

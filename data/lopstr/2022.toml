@@ -19,6 +19,9 @@ notification = [2022-06-20]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "co-located with PPDP 2022 as part of CLAS 2022. A best paper award will be granted, which will include a 1000€ prize provided by Springer. After the symposium, a selection of the best papers will be invited for submission to a special issue of the Fundamenta Informaticae journal ."
 

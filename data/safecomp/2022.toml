@@ -18,6 +18,9 @@ notification = [2022-04-29]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "The theme for 2022 is New Frontiers of Safety Assurance."
 

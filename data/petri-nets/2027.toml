@@ -22,6 +22,7 @@ license = "pay-profit"
 blind = "single"
 award = "Best paper award"
 competition = "Hosts the model checking contest"
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 2

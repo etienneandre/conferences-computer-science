@@ -20,6 +20,9 @@ publisher = "Springer LNCS"
 license = "pay-profit"
 doi = "10.1007/978-3-031-77019-7"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 submitted = 46
 accepted  = 21

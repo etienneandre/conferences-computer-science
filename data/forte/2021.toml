@@ -19,6 +19,9 @@ notification = [2021-04-02]
 publisher = "Springer LNCS IFIP"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 colocated = "A DisCoTec Member Conference" # TODO
 journal = "The best papers will be invited after the conference to contribute to a special issue of LMCS."

@@ -19,6 +19,9 @@ notification = [2020-08-29]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Colocated with LICS 2020 and ICALP 2020 In 2020, special session on Artificial Intelligence Meets Formal Methods (AI+FM). Also a journal-first papers track (different deadlines)."
 

@@ -25,6 +25,7 @@ blind = "single"
 gender_balance = "mixed"
 artifact = "Mandatory for tool papers, optional otherwise."
 award = "We are considering awards for best papers and best artifacts."
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 journal = "We are working on a special issue in a Q1 journal. A selection of the best papers will be invited to submit an extended version of their work to a special issue in an internationally recognized journal."

@@ -17,6 +17,9 @@ notification = [2018-05-15]
 none = true
 # license = "free"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "This year focus: We encourage submissions proposing novel models or combining existing models for analyzing real-time and performance properties for such heterogeneous systems. Also features the WATERS industrial challenge (formerly FMTV), this year by Dassault Aviation."
 

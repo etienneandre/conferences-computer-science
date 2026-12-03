@@ -19,6 +19,9 @@ notification = [2022-07-24]
 publisher = "EPTCS"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Authors of the best papers will be invited to submit a revised version of their work to a special issue of Logical Methods in Computer Science."
 

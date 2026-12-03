@@ -19,6 +19,9 @@ notification = [2022-09-05]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Co-located with Formal Methods in Computer-Aided Design 2022 (FMCAD 2022)."
 

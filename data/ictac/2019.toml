@@ -19,6 +19,9 @@ notification = [2019-07-21]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "The ICTAC committee will evaluate and select the best paper award winner. The winner will receive a cash award. After the conference, authors of the best contributions are invited to submit a revised and extended version to a special issue, to be published in Elsevier’s Theoretical Computer Science."
 

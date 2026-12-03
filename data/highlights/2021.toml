@@ -17,6 +17,9 @@ notification = [2021-06-18]
 [proceedings]
 publisher = "informal"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Short presentations, no formal proceedings, single author. We encourage you to attend and present your best work, be it already published or not, at the Highlights conference"
 

@@ -17,6 +17,9 @@ notification = [2022-03-30]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [[cfp]]
 file = "cfp/ICOST-2022-extended.txt"
 stage = "extended"

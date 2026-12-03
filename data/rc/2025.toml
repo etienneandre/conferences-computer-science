@@ -21,6 +21,7 @@ doi = "10.1007/978-3-031-97063-4"
 
 [review]
 blind = "single"
+rebuttal = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

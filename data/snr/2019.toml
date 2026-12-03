@@ -16,6 +16,9 @@ notification = [2019-02-08]
 publisher = "ACM/IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "co-located with CPS-IoT Week."
 

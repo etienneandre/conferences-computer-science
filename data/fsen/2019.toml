@@ -19,6 +19,9 @@ notification = [2018-12-18]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [stats]
 submitted = 47
 accepted  = 17 # NOTE: 14 regular + 3 short

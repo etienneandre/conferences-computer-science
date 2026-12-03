@@ -19,6 +19,9 @@ notification = [2023-09-08]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Fully virtual conference. Free registration. Special issue in Science of Computer Programming. Special track: “Formal Methods at Large” in 2023."
 

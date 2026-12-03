@@ -16,6 +16,9 @@ notification = [2019-10-04]
 publisher = "Springer CCIS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "An ICFEM 2019 Satellite Event. Work in progress will not be published in the post-proceedings."
 

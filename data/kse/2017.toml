@@ -17,6 +17,9 @@ notification = [2017-07-30]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Notification extension: 5+4 days in 2015 (with notification on the initial notification date…), 7 days (2016). Accepted papers with high quality will be invited to submit to a special issue of KSE 2016 in high quality scientific journals."
 

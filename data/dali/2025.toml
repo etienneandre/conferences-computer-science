@@ -18,6 +18,9 @@ notification = [2025-07-15, 2025-07-25]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "A special issue of the event with extended papers will be published in Journal of Logical and Algebraic Methods in Programming (Elsevier)."
 

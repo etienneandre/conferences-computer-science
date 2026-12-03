@@ -28,6 +28,7 @@ submitted = 33
 [review]
 award = "The top two best papers of the conference will be selected for the QEST Award and the FORMATS Oded Maler Award."
 artifact = "Optional artifact evaluation."
+rebuttal = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Part of CONFEST 2024"

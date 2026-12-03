@@ -20,6 +20,9 @@ notification = [2019-11-07]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Sponsor travel and other costs for students to attend VMCAI."
 

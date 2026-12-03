@@ -20,6 +20,9 @@ notification = [2018-06-07]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Colocated at CONFESTA with QEST 2018, SETTA 2018 and several workshops and tutorials. Extended selected papers will appear in Journal of Computer and System Sciences."
 

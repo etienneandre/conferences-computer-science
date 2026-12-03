@@ -15,6 +15,9 @@ notification = [2022-10-10]
 
 [proceedings]
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 colocated = "Satellite of RTSS 2022"
 notes = "Authors of accepted papers will be requested to prepare a poster for the workshop."

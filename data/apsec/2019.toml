@@ -19,6 +19,9 @@ notification = [2019-09-12]
 publisher = "IEEE Conference Publishing Services"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "A selective set of accepted papers will be invited by the Program Committee to submit an extended version for publication in the special issue of Elsevier’s Journal of Systems and Software."
 

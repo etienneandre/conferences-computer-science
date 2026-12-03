@@ -17,6 +17,9 @@ notification = [2023-05-05]
 [proceedings]
 publisher = "CEUR-WS"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Some of the best papers will be invited for publication in LNCS \"Transactions on Petri Nets and Other Models of Concurrency\" (ToPNoC)."
 

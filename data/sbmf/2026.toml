@@ -20,6 +20,7 @@ publisher = "Springer LNCS"
 license = "pay-profit"
 
 [review]
+rebuttal = false  # NOTE: because absent from the call
 [review.gender.chairs]
 women = 1
 men   = 1

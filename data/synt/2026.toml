@@ -17,6 +17,9 @@ notification = [2026-05-14]
 publisher = "informal"
 license = "free"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 colocated = "Co-located with FLoC 2026"
 

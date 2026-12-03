@@ -19,6 +19,9 @@ notification = [2024-11-19]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Double blind. 4 tracks."
 

@@ -21,6 +21,7 @@ doi = "10.1145/3672608"
 
 [review]
 blind = "double"
+rebuttal = false  # NOTE: because absent from the call
 
 [stats]
 submitted = 939

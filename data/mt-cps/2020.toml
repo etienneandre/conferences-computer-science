@@ -16,6 +16,9 @@ notification = [2020-03-08]
 publisher = "informal"
 license = "free"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Part of CPS-IoT Week 2020"
 

@@ -21,6 +21,9 @@ notification = [2020-06-14, 2020-06-28]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+rebuttal = false  # NOTE: because absent from the call
+
 [extra]
 journal = "A special issue dedicated to selected papers from CONCUR 2020 will appear in Logical Methods in Computer Science."
 
