@@ -22,6 +22,7 @@ license = "acm"
 [review]
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Double-blind submissions. Deadlines AoE."

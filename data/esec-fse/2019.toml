@@ -17,6 +17,9 @@ notification = [2019-05-27]
 publisher = "ACM"
 license = "acm"
 
+[review]
+award = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Open science policy. Double-blind. Also tutorials, doctoral symposium, tool demos and others. Author response period: April 26 — 29, 2019."
 

@@ -24,6 +24,7 @@ blind = "single"
 gender_balance = "mixed"
 rebuttal = "Yes"
 artifact = "FMCAD 2025 introduced optional artifact evaluation to enhance transparency and the usability of research outcomes, which will again be featured at FMCAD 2026"
+award = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "co-located with VSTTE 2026, with shared tutorial and joint program elements"

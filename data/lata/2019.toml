@@ -22,6 +22,7 @@ license = "pay-profit"
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "A special issue of a journal will be later published containing peer-reviewed substantially extended versions of some of the papers contributed to the conference."

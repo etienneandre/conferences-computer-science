@@ -24,6 +24,7 @@ license = "cc-by"
 [review]
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Author Response: 25-27 June 2024."

@@ -21,6 +21,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+award = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 16

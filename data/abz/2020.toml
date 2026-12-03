@@ -21,6 +21,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "ABZ 2020 will have a main conference track, a case study track, tutorials and workshops. Cancelled in 2020 (Covid19): papers published in 2020 and talks postponed to 2021."

@@ -20,6 +20,7 @@ license = "free"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Co-located with IJCAR and FSCD, and part of <a href=\"https://lipn.univ-paris13.fr/summer-of-love-2020/\">Paris Nord Summer of LoVe 2020</a>. Informal proceedings (earlier / concurrent / later submission allowed). Live complexity and termination competition during the workshop. Every one or two years. CANCELLED."

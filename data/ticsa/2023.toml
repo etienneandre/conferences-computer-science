@@ -21,6 +21,7 @@ license = "free-copy"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 journal = "After workshop, submission of 12-page papers. To be published in EPTCS workshop series."

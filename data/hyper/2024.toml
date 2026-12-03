@@ -21,6 +21,7 @@ license = "free-copy"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "co-located with CAV 2024"

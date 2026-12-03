@@ -25,6 +25,7 @@ blind = "double"
 gender_balance = "mixed"
 artifact = "Artifact evaluation, replicability studies."
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Co-located with FSE 2025."

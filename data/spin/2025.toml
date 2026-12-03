@@ -25,6 +25,7 @@ doi = "10.1007/978-3-032-06847-7"
 blind = "single"
 artifact = "Optional artifact evaluation, mandatory for tool papers"
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

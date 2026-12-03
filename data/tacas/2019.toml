@@ -24,6 +24,7 @@ license = "cc-by"
 
 [review]
 rebuttal = false
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Each individual author is limited to a maximum of three submissions as an author or co-author. ETAPS: Multi-conference including ESOP, FASE, FOSSACS, POST, TACAS, etc."

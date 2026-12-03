@@ -23,6 +23,7 @@ blind = "single"
 gender_balance = "male-only"
 artifact = "For papers reporting experimental results, authors are encouraged to make their data available with their submission."
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Also presentation-only contributions."

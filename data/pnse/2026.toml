@@ -20,6 +20,7 @@ publisher = "CEUR-WS"
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 journal = """

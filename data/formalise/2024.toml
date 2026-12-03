@@ -23,6 +23,7 @@ doi = "10.1145/3644033"
 blind = "lightweight-double"
 artifact = "Optional artifact evaluation"
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [stats]
 submitted = 41

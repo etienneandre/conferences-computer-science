@@ -21,6 +21,7 @@ blind = "single"
 environment = "The Highlights Extended Stay Support Scheme (HESSS) helps participants find collaborators and organise visits in the vicinity of HIGHLIGHTS."
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Followed by the Highlights’ Collaborative Research Week (CREW)"

@@ -24,6 +24,7 @@ license = "cc-by"
 
 [review]
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Each individual author is limited to a maximum of three submissions as an author or co-author. ETAPS: Multi-conference including ESOP, FASE, FOSSACS, TACAS, etc. Rebuttal for selected papers: 7 December 00:01 AoE - 9 December 23:59 AoE 2021."

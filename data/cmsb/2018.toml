@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 journal = "A selection of papers will be invited to be extended an submitted to a special issue of the journal IEEE/ACM Transactions on Computational Biology and Bioinformatics."

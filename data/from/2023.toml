@@ -21,6 +21,7 @@ license = "cc-by"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "In conjunction with ILDS Coq and Lean Autumn School 2023."

@@ -25,6 +25,7 @@ license = "pay-profit"
 [review]
 rebuttal = true
 artifact = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "A DisCoTec Member Conference" # TODO

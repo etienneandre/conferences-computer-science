@@ -23,6 +23,7 @@ doi = ["10.1007/978-3-030-83903-1" , "10.1007/978-3-030-83906-2"]
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 17

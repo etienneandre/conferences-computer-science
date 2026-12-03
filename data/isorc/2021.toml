@@ -24,6 +24,7 @@ license = "pay"
 blind = "double"
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/ISORC-2021.txt"

@@ -26,6 +26,7 @@ license = "free"
 blind = "double"
 artifact = "Open artifacts encouraged though not mandatory"
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Also a doctoral symposium, tutorials, demos, and other events."

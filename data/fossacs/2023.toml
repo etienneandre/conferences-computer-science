@@ -24,6 +24,7 @@ license = "cc-by"
 [review]
 rebuttal = true
 artifact = true
+award = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 26

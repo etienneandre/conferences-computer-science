@@ -23,6 +23,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Rebuttal period: 11 January 00h01 to 14th January 23h59 AoE."

@@ -23,6 +23,7 @@ license = "acm"
 blind = "double"
 rebuttal = true
 artifact = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Double blind. Author Response Period (23-25 March 2022)."

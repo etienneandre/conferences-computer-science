@@ -24,6 +24,7 @@ license = "pay"
 blind = "double"
 artifact = "Optional Artifact Evaluation process for accepted papers that assesses the reproducibility of the work."
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

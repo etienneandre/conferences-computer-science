@@ -21,6 +21,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "A special issue of Science of Computer Programming (Elsevier) will publish the best papers."

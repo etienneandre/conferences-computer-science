@@ -25,6 +25,7 @@ license = "cc-by"
 blind = "single"
 rebuttal = true
 artifact = "Optional artifact evaluation"
+award = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Co-located with VSTTE 2025"

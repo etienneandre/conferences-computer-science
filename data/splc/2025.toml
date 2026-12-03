@@ -22,6 +22,7 @@ license = "acm"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Also journal-first, demo papers, doctoral symposium…."

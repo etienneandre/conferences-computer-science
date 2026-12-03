@@ -24,6 +24,7 @@ blind = "single"
 gender_balance = "mixed"
 artifact = "Artifact evaluation (optional for regular)"
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/SEFM-2026.txt"

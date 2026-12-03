@@ -21,6 +21,7 @@ license = "acm"
 [review]
 blind = "double"
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Double blind. Author Response Period (7-9 February 2024). Second round of submissions later in 2024"

@@ -24,6 +24,7 @@ license = "cc-by"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Authors of the best papers will be invited to submit a revised version of their work to a special issue of Logical Methods in Computer Science. This year, GANDALF will be organised together with the 3rd Workshop on Artificial Intelligence and fOrmal VERification, Logic, Automata, and sYnthesis (OVERLAY 2021)"

@@ -21,6 +21,7 @@ license = "acm"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Firm deadline. Two tracks: theory and application. Part of Cyber Physical Systems (CPS) Week."

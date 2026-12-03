@@ -20,6 +20,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "The theme chosen for 2018 will focus on Urban Living Environment and inclusion of frail people in our societies. Warning: double blind submission! Abstract not required."

@@ -23,6 +23,7 @@ license = "pay-profit"
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [stats]
 submitted = 46

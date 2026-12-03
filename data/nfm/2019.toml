@@ -22,6 +22,7 @@ license = "pay-profit"
 # NOTE: extracted from legacy "39% (20 long + 8 short / 54 long + 18 short) in 2019, "
 [review]
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [stats]
 [[stats.track]]

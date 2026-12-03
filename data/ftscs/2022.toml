@@ -19,6 +19,7 @@ license = "pay"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "An OOPSLA/SPLASH 2022 workshop. Work in progress will not be published in the post-proceedings."

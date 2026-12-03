@@ -22,6 +22,7 @@ license = "free"
 blind = "double"
 rebuttal = true
 artifact = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Part of SPLASH 2024."

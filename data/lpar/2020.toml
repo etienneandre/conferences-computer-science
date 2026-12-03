@@ -20,6 +20,7 @@ license = "free"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/LPAR-2020-extended.txt"

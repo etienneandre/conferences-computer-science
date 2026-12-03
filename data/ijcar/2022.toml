@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Part of FLoC 2022. Rebuttal: 20-22 April 2022. Every two years."

@@ -25,6 +25,7 @@ doi = "10.1109/FormaliSE66629.2025"
 blind = "lightweight-double"
 artifact = "Optional artifact evaluation"
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [stats]
 submitted = 48

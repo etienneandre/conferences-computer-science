@@ -25,6 +25,7 @@ license = "acm"
 blind = "double"
 rebuttal = true
 artifact = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Open science policy. Also tutorials, doctoral symposium, tool demos and others. Author response period: 11-13 December 2023."

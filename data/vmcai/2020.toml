@@ -23,6 +23,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Sponsor travel and other costs for students to attend VMCAI."

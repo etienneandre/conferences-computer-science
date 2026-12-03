@@ -23,6 +23,7 @@ license = "cc-by"
 blind = "single"
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Author Response: June 29 - July 2, 2023. A small number of outstanding FMCAD submissions will be considered for inclusion in a Special Issue of the journal on Formal Methods in System Design (FMSD)."

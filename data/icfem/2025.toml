@@ -24,6 +24,7 @@ doi = "10.1007/978-981-95-4213-0"
 artifact = false
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 chairs   = ["Étienne André", "Jingyi Wang", "Naijun Zhan"]
 speakers = ["Jifeng He", "Jim Woodcock", "Mariëlle Stoelinga", "Yongwang Zhao"]

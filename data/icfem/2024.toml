@@ -23,6 +23,7 @@ license = "pay-profit"
 blind = "single"
 artifact = false
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 chairs   = ["Kazuhiro Ogata", "Meng Sun", "Dominique Méry"]
 speakers = ["Mike Hinchey", "Naijun Zhan", "Mark Lawford"]

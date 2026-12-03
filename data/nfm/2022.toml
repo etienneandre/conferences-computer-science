@@ -24,6 +24,7 @@ doi = "10.1007/978-3-031-06773-0"
 artifact = "Authors are encouraged, but not strictly required, to submit artifacts that support the conclusions of their work"
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 3

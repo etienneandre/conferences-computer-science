@@ -21,6 +21,7 @@ publisher = "informal"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Firm deadline but eventually postponed by 14 days."

@@ -23,6 +23,7 @@ license = "cc-by"
 
 [review]
 rebuttal = true
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "ETAPS: Multi-conference including CC, ESOP, FASE, FOSSACS, TACAS, etc. Single-blind, with a rebuttal phase. Rebuttal phase: 7 December 00:01 AoE - 9 December 23:59 AoE 2021. A selection of the best papers at FoSSaCS 2021 will be considered for submission to a special issue of Logical Methods in Computer Science (LMCS)."

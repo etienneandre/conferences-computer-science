@@ -21,6 +21,7 @@ license = "free"
 competition = "Live complexity and termination competition during the workshop. In 2025, the Termination Competition will run during WST."
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Co-located with 14th Intl. Workshop on Confluence (IWC)."

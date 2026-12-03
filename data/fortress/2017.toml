@@ -18,6 +18,7 @@ notification = [2017-06-10, 2017-07-01]
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Satellite of RTCSA"

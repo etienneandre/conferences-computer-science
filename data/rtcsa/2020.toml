@@ -20,6 +20,7 @@ license = "pay"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = false  # NOTE: because absent from the call
 
 [extra]
 notes = "3 tracks: embedded systems, real-time systems, and IoT, CPS, AND EMERGING APPLICATIONS."
