@@ -1,0 +1,44 @@
+edition = 31
+title   = "31st ACM SIGPLAN International Conference on Functional Programming"
+url     = "https://icfp26.sigplan.org/"
+
+[event]
+start = 2026-08-24
+end   = 2026-08-29
+city  = "Indianapolis, Indiana, USA"
+
+[submission]
+tz           = "AoE"
+paper        = [2026-02-19]
+extensions = false
+rebuttal_start = 2026-04-20
+rebuttal_end = 2026-04-23
+notification = [2026-06-10]
+format       = "25 pages ACM Small + bibliography (full paper or Functional Pearl); 12 pages + bibliography (Experience Report)"
+
+[review]
+blind = "double"
+award = "Each year, as part of the process of determining which papers to publish, the ICFP PC also selects distinguished papers that they think provide the best balance of importance, exposition, and novelty."
+# https://www.icfpconference.org/TheFunctioningofICFP.pdf
+
+[proceedings]
+publisher = "ACM"
+license = "cc-by"
+url = "https://dl.acm.org/toc/pacmpl/2026/10/ICFP"
+
+[review.gender.chairs]
+men   = 1
+women = 0
+
+[review.gender.speakers]
+men   = 2
+women = 1
+
+[stats]
+submitted = 114
+accepted  = 38
+
+# This issue of the PACMPL journal publishes 38 articles that were submitted in response to a call for papers seeking contributions on all practical and theoretical investigations of programming languages, systems, and environments. The scope includes all languages that encourage functional programming, including both purely application and imperative languages, as well as languages with objects, concurrency, or parallelism. The articles were selected by means of a rigorous reviewing process from 114 submissions that were submitted by the February 2026 deadline for this issue. Three submissions were marked as “experience reports” and 23 as “functional pearls”
+
+[[cfp]]
+file = "cfp/ICFP-2026.txt"
