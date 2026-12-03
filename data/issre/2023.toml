@@ -14,6 +14,8 @@ format = "10 pages IEEE + 2 references (research / experience reports) / 6-10 pa
 abstract = [2023-05-22, 2023-06-01]
 paper = [2023-06-01, 2023-06-07]
 notification = [2023-07-29]
+rebuttal_start = 2023-07-05
+rebuttal_end = 2023-07-07
 
 [proceedings]
 publisher = "IEEE"  # TODO: verify

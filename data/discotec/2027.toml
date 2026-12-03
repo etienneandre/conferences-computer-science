@@ -9,6 +9,7 @@ city = "Augsburg, Germany"
 
 [review]
 artifact = true
+rebuttal = false
 
 [[cfp]]
 file = "cfp/DisCoTec-2027.txt"

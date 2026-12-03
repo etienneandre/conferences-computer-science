@@ -12,6 +12,8 @@ city = "Caen, France"
 format = "12 pages LIPIcs (+ ref + appendix)"
 paper = [2017-09-25]
 notification = [2017-12-11]
+rebuttal_start = 2017-11-20
+rebuttal_end = 2017-11-23
 
 [proceedings]
 publisher = "LIPIcs"

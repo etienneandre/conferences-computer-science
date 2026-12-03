@@ -23,6 +23,7 @@ license = "cc-by"
 [review]
 artifact = false  # NOTE: because absent from the call
 award = "best paper awards"
+rebuttal = true
 
 [stats]
 accepted  = 37

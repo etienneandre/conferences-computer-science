@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 artifact = false  # NOTE: because absent from the call
+rebuttal = true
 
 [extra]
 notes = "Light double-blind reviewing process. Best paper award. Rebuttal: 7-9 July 2025."

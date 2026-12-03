@@ -13,6 +13,8 @@ format = "10 pages IEEE 2 columns (+ 1-2 pages appendix)"
 paper = [2018-05-31]
 notification = [2018-08-03]
 extensions = false
+rebuttal_start = 2018-07-16
+rebuttal_end = 2018-07-20
 
 [proceedings]
 publisher = "IEEE"
@@ -20,6 +22,7 @@ license = "pay"
 
 [review]
 artifact = false  # NOTE: because absent from the call
+rebuttal = true
 
 [extra]
 notes = "Rebuttal: 16-20 July 2018."

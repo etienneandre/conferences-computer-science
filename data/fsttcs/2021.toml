@@ -13,6 +13,8 @@ tz = "AoE"
 format = "12 pages in LIPIcs (excluding bibliography) + unlimited appendix"
 paper = [2021-07-19]
 notification = [2021-09-20]
+rebuttal_start = 2021-08-31
+rebuttal_end = 2021-09-01
 
 [proceedings]
 publisher = "LIPIcs"

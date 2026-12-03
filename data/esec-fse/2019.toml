@@ -19,6 +19,7 @@ license = "acm"
 
 [review]
 award = false  # NOTE: because absent from the call
+rebuttal = true
 
 [extra]
 notes = "Open science policy. Double-blind. Also tutorials, doctoral symposium, tool demos and others. Author response period: April 26 — 29, 2019."

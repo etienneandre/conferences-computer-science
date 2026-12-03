@@ -25,6 +25,7 @@ license = "pay-profit"
 blind = "single"
 artifact = "Other submission category are proposed, and an Artefact Evaluation Committee will review submitted artefacts."
 award = "Best paper award"
+rebuttal = false
 
 [review.gender.chairs]
 men   = 1
