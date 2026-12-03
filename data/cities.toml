@@ -1145,6 +1145,13 @@ lat = 13.0827
 lon = 80.2707
 continent = "AS"
 
+["Indianapolis, Indiana, USA"]
+country = "US"
+display = "Indianapolis"
+lat = 39.768611
+lon = -86.158056
+continent = "NA"
+
 ["Innsbruck, Austria"]
 country = "AT"
 display = "Innsbruck"
