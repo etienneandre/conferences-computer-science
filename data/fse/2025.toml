@@ -24,6 +24,7 @@ license = "acm"
 [review]
 blind = "double"
 rebuttal = true
+artifact = true
 
 [extra]
 colocated = "Co-located with ISSTA 2025."

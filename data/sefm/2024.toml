@@ -21,6 +21,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = true
 
 [stats]
 accepted  = 23

@@ -24,6 +24,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = true
+artifact = true
 
 [extra]
 colocated = "A DisCoTec Member Conference" # TODO

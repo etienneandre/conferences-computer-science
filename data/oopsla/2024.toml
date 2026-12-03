@@ -21,6 +21,7 @@ license = "free"
 [review]
 blind = "double"
 rebuttal = true
+artifact = true
 
 [extra]
 colocated = "Part of SPLASH 2024."

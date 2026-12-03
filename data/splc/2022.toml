@@ -20,6 +20,7 @@ license = "acm"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = true
 
 [extra]
 notes = "There will be two best paper awards. Optional artifact evaluation. Negotiating a special issue with a top-tier journal."

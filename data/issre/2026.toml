@@ -25,6 +25,7 @@ license = "pay"
 blind = "double"
 award = "ISSRE is pleased to announce the IEEE Best Research Paper Award, awarded every year to the best paper in the Research Track."
 rebuttal = true
+artifact = "Optional artifact evaluation"
 
 [extra]
 journal = "Authors of accepted papers will be invited to submit an extended version of their work to the IEEE Transactions on Reliability Special Section on Software Reliability Engineering: Emerging Trends, AI-Driven Methods, and Industrial Practices."

@@ -24,6 +24,7 @@ license = "cc-by"
 [review]
 blind = "single"
 rebuttal = true
+artifact = "Optional artifact evaluation"
 
 [extra]
 colocated = "Co-located with VSTTE 2025"

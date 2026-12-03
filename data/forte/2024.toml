@@ -23,6 +23,7 @@ doi = "10.1007/978-3-031-95497-9"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = true
 
 [extra]
 colocated = "A DisCoTec Member Conference" # TODO

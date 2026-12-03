@@ -21,6 +21,7 @@ blind = "double"
 award = "Each year, as part of the process of determining which papers to publish, the ICFP PC also selects distinguished papers that they think provide the best balance of importance, exposition, and novelty."
 # https://www.icfpconference.org/TheFunctioningofICFP.pdf
 rebuttal = true
+artifact = "Optional artifact evaluation"
 
 [proceedings]
 publisher = "ACM"

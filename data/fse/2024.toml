@@ -24,6 +24,7 @@ license = "acm"
 [review]
 blind = "double"
 rebuttal = true
+artifact = true
 
 [extra]
 notes = "Open science policy. Also tutorials, doctoral symposium, tool demos and others. Author response period: 11-13 December 2023."

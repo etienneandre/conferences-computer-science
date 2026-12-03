@@ -21,6 +21,7 @@ license = "cc-by"
 [review]
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
+artifact = "Optional artifact evaluation"
 
 [extra]
 notes = "No deadline extension for any reason. No hard page limit. Double blind. Artifact evaluation process."

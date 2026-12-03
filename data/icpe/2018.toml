@@ -20,6 +20,7 @@ license = "acm"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = "Optional artifact evaluation"
 
 [extra]
 journal = "After the conference, there will be a call for a special issue of a journal."

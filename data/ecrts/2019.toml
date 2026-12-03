@@ -18,6 +18,9 @@ notification = [2019-03-26]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+artifact = "Optional artifact evaluation"
+
 [extra]
 notes = "No deadline extension for any reason. Deadline AoE. Artifact evaluation process."
 

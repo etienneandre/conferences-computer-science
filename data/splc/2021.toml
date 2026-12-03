@@ -18,6 +18,9 @@ notification = [2021-06-04]
 publisher = "ACM"
 license = "acm"
 
+[review]
+artifact = true
+
 [extra]
 notes = "There will be two best paper awards. Optional artifact evaluation."
 

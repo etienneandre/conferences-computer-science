@@ -21,6 +21,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = "Optional artifact evaluation"
 
 [extra]
 notes = "Optional EAPLS Artefact Badging. A special issue of the Formal Aspects of Computing journal is planned for extended versions of selected papers from iFM 2023."

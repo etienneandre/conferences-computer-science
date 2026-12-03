@@ -23,6 +23,7 @@ license = "cc-by"
 
 [review]
 rebuttal = true
+artifact = true
 
 [stats]
 accepted  = 26

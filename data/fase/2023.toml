@@ -21,6 +21,7 @@ license = "cc-by"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = "Optional artifact evaluation"
 
 [extra]
 notes = "Special issues of the Springer journal Formal Methods in System Design (FMSD) and Int. J. on Software Tools for Technology Transfer (STTT) are planned for FASE 2022. Authors of the best papers that fall within the scope of the journal will be invited to submit significantly extended papers for journal review. Grace period: 10 days (2022)"

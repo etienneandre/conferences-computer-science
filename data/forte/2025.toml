@@ -21,6 +21,9 @@ notification = [2025-03-28, 2025-04-04]
 publisher = "Springer LNCS IFIP"
 license = "pay-profit-embargo"
 
+[review]
+artifact = true
+
 [stats]
 accepted  = 13
 submitted = 23

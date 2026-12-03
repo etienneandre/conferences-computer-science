@@ -7,6 +7,9 @@ start = 2027-06-14
 end   = 2027-06-18
 city = "Augsburg, Germany"
 
+[review]
+artifact = true
+
 [[cfp]]
 file = "cfp/DisCoTec-2027.txt"
 stage = "initial"
