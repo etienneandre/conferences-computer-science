@@ -21,6 +21,7 @@ publisher = "Springer LNCS"
 license = "pay-profit"
 
 [review]
+blind = "lightweight-double"
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
 award = "DISTINGUISHED PAPERS AWARDS"
