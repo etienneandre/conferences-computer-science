@@ -20,6 +20,7 @@ notification = [2027-06-28]
 
 [review]
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 award = "The programme committee will select a paper in which at least one author is a junior researcher"
 

@@ -25,6 +25,7 @@ license = "pay-profit"
 award = "APLAS 2024 continues the tradition of the best paper award."
 blind = "lightweight"
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/APLAS-2024.txt"

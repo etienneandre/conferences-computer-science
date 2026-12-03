@@ -22,6 +22,7 @@ license = "pay"
 [review]
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/APSEC-2023.txt"

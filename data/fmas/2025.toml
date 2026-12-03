@@ -24,6 +24,7 @@ license = "cc-by"
 award = "FMAS 2025 will honour the best paper selected with respect to reviews, programme committee discussions, and conference presentations with an award."
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

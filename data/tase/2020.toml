@@ -20,6 +20,7 @@ license = "pay"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [stats]
 rate = 35.0

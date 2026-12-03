@@ -29,6 +29,7 @@ blind = "single"
 gender_balance = "mixed"
 award = "CONCUR Test-of-Time award, Best Paper award, and Best Student Paper award in 2026."
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

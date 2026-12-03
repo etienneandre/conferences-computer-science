@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = "A special issue of the event with extended papers will be published in Journal of Logical and Algebraic Methods in Programming (Elsevier)."

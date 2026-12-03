@@ -20,6 +20,9 @@ notification = [2023-06-28]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+artifact = false  # NOTE: because absent from the call
+
 [stats]
 accepted  = 37
 submitted = 98

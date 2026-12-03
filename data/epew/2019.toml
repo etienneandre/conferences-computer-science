@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Best papers will be invited to submit their extended work to the Special Issue “Queue and Stochastic Models for Operations Research” of the Mathematics journal."

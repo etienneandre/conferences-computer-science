@@ -17,6 +17,7 @@ notification = [2023-03-03]
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 [review.gender.chairs]
 men   = 2
 women = 0

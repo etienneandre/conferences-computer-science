@@ -18,6 +18,7 @@ license = "acm"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Authors retain copyright. Satellite of RTSS."

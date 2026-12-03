@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 gender_balance = "mixed"
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "ICTAC 2026 will be preceded by the ICTAC Postgraduate School on Formal Methods for Building Mission-Critical Systems"

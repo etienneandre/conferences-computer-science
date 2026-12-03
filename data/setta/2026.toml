@@ -28,6 +28,7 @@ license = "pay-profit"
 [review]
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Selected papers will be invited for extended versions in a reputable journal special issue."

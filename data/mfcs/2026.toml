@@ -24,6 +24,7 @@ blind = "single"
 award = "Papers authored only by students should be marked as such at the time of submission in order to be eligible for the best student paper award."
 environment = "NEW in 2026: Up to 10 papers will be accepted by the program committee, for which no presence onsite is required."
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "The conference will be preceded, on August 23, by the Young Research Forum Workshop intended for students and postdocs."

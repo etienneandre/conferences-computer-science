@@ -23,6 +23,7 @@ blind = "double"
 gender_balance = "male-only"
 award = "A selection of papers will be recognized as Outstanding Papers and highlighted on the symposium website."
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Part of ESWEEK 2026"

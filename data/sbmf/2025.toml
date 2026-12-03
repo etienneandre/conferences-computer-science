@@ -21,6 +21,7 @@ doi = "10.1007/978-3-032-12086-1"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 13

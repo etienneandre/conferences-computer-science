@@ -19,6 +19,7 @@ none = true
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Co-located with ECRTS. The authors of the paper that will present the most interesting open problem will be rewarded with an IPad sponsored by Inria."

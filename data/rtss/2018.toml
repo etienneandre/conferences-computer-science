@@ -18,6 +18,9 @@ extensions = false
 publisher = "IEEE"
 license = "pay"
 
+[review]
+artifact = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Rebuttal: 16-20 July 2018."
 

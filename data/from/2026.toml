@@ -21,6 +21,7 @@ license = "cc-by"
 [review]
 gender_balance = "male-only"
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = """

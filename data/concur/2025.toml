@@ -27,6 +27,7 @@ license = "cc-by"
 blind = "single"
 gender_balance = "mixed"
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 36

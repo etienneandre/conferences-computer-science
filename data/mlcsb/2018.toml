@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "A journal Special Issue, with extended and revised versions of selected papers, is currently under negotiation."

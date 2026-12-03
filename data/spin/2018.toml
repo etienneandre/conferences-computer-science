@@ -21,6 +21,7 @@ license = "pay-profit"
 [review]
 award = "Best Paper awards will be given and announced at the conference."
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 # NOTE: Doubtful: "Collocated with ISSTA 2017. "

@@ -25,6 +25,7 @@ license   = "cc-by"
 [review]
 rebuttal = true
 award    = "Best Paper Award and Best Student Paper Award."
+artifact = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 # Cezary Kaliszyk, Martina Seidl

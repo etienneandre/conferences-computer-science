@@ -30,6 +30,7 @@ submitted = 236
 blind = "double"
 award = "An award in honor of the late Stephen C. Kleene will be given for the best student paper(s), as judged by the program committee. Around 10% of accepted papers will be selected as distinguished papers."
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Full versions of up to three accepted papers, to be selected by the program committee, will be invited for submission to the Journal of the ACM. Additional selected papers will be invited to a special issue of Logical Methods in Computer Science."

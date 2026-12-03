@@ -17,6 +17,7 @@ notification = [2022-10-10]
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 colocated = "Satellite of RTSS 2022"

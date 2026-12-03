@@ -18,6 +18,7 @@ license = "free"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Satellite event of CAV. Extended versions of selected full workshop papers will form the basis of a special issue of Acta Informatica."

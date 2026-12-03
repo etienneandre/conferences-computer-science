@@ -24,6 +24,7 @@ license = "cc-by"
 blind = "lightweight-double"
 gender_balance = "mixed"
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Track A focuses on algorithms, data structures and complexity. Track B focuses on automata, logic, semantics, and theory of programming."

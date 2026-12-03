@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Key theme in 2025: \"Managing safety in an era of a software-defined computing continuum\"."

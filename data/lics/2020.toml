@@ -28,6 +28,7 @@ license = "acm"
 blind = "double"
 award = "An award in honor of the late Stephen C. Kleene will be given for the best student paper(s), as judged by the program committee."
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Papers authored or co-authored by members of the program committee are not allowed." # TODO

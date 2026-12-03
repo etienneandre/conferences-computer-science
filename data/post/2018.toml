@@ -24,6 +24,7 @@ license = "cc-by"
 [review]
 blind = "double"
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Double-blind"

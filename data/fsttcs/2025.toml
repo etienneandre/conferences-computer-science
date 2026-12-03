@@ -25,6 +25,7 @@ license = "cc-by"
 [review]
 blind = "double"
 gender_balance = "mixed"
+artifact = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/FSTTCS-2025.txt"

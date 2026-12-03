@@ -26,6 +26,7 @@ gender_balance = "mixed"
 environment = "Remote presentation allowed. Free online participation."
 award = "FMAS 2026 will honor the best paper selected with respect to reviews, program committee discussions, and conference presentations with an award."
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 0

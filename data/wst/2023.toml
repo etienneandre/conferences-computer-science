@@ -19,6 +19,7 @@ license = "free"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Co-located with 12th International Workshop on Confluence (IWC 2023). Informal proceedings (earlier / concurrent / later submission allowed). Live complexity and termination competition during the workshop. Every one or two years."

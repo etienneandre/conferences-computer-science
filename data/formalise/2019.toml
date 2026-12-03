@@ -20,6 +20,7 @@ license = "acm"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/FORMALISE-2019.txt"

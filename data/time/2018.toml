@@ -20,6 +20,7 @@ license = "cc-by"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Authors of selected papers will be invited to submit an extended version of their contribution to a special issue of the journal Theoretical Computer Science."

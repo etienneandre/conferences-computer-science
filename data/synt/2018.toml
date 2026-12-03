@@ -18,6 +18,7 @@ license = "cc-by"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Satellite event of FLoC. Extended versions of a selection of accepted submissions will form the basis of a special issue of Acta Informatica, to be published after the workshop."

@@ -23,6 +23,7 @@ doi = "10.1007/978-3-032-20440-0"
 blind = "single"
 gender_balance = "male-only"
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [stats]
 accepted  = 13

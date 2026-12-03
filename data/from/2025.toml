@@ -20,6 +20,7 @@ license = "cc-by"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Selected papers will be invited to submit an extended version to the journal Scientific Annals of Computer Science."

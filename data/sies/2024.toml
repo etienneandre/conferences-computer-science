@@ -22,6 +22,7 @@ blind = "double"
 gender_balance = "mixed"
 award = "3 outstanding papers"
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = "SIES 2024 will have two special issues: one in the Journal of Systems Architecture (JSA) and one in Leibniz Transactions on Embedded Systems (LITES)."

@@ -22,6 +22,7 @@ notification = [2027-04-15]
 award = "An award in honor of the late Stephen C. Kleene will be given for the best student paper(s), as judged by the program committee. Around 10% of accepted papers will be selected as distinguished papers."
 blind = "single"
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [review.gender.chairs]
 men   = 1

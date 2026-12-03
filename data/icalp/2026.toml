@@ -31,6 +31,7 @@ Presburger award,
 EATCS distinguished dissertation award,
 best papers for Track A and Track B,
 best student papers for Track A and Track B."""
+artifact = false  # NOTE: because absent from the call
 
 [stats]
 [[stats.track]]

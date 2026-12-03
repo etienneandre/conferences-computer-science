@@ -18,6 +18,7 @@ notification = [2019-11-10]
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Notification after abstract submission: September 18th 2019."

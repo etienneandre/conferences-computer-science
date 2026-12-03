@@ -16,6 +16,7 @@ notification = [2019-06-21]
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "The Journal of Computer Languages will invite selected papers from the workshop to submit extended versions to the journal."

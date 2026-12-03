@@ -23,6 +23,7 @@ license = "cc-by"
 [review]
 blind = "lightweight-double"
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Lightweight double-blind. Rebuttal period: 21-23 November 2023. PC members are excluded from submitting. Track A focuses on algorithms, data structures and complexity. Track B focuses on automata, logic, semantics, and theory of programming."

@@ -24,6 +24,7 @@ license = "cc-by"
 blind = "lightweight-double"
 environment = "For authors who cannot present their paper in person, a possibility for remote presentation will be offered."
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "Track A focuses on algorithms, data structures and complexity. Track B focuses on automata, logic, semantics, and theory of programming."

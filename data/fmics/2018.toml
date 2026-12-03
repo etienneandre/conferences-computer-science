@@ -22,6 +22,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Selected participants will be invited to submit an extended version of their papers in a special issue of the journal of STTT after the workshop."

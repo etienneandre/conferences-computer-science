@@ -18,6 +18,9 @@ notification = [2025-07-18]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+artifact = false  # NOTE: because absent from the call
+
 [extra]
 notes = "Light double-blind reviewing process. Best paper award. Rebuttal: 7-9 July 2025."
 

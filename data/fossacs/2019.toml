@@ -25,6 +25,7 @@ license = "cc-by"
 
 [review]
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "ETAPS: Multi-conference including CC, ESOP, FASE, FOSSACS, POST, TACAS, etc. Rebuttal phase: 11-14 January 2019."

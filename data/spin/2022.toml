@@ -21,6 +21,7 @@ license = "pay-profit"
 [review]
 award = "Best Paper awards will be given and announced at the conference."
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 journal = "Traditionally, a selection of papers were invited to a special issue of the International Journal on Software Tools for Technology Transfer (STTT)."

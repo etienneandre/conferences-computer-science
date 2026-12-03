@@ -22,6 +22,7 @@ license = "acm"
 [review]
 blind = "lightweight-double"
 rebuttal = true
+artifact = false  # NOTE: because absent from the call
 
 [[cfp]]
 file = "cfp/FORMALISE-2021.txt"

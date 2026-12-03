@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
+artifact = false  # NOTE: because absent from the call
 
 [extra]
 notes = "ABZ 2021 will have a main conference track, a case study track, a doctoral symposium, tutorials and workshops."
