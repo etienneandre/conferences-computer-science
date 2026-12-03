@@ -17,6 +17,9 @@ notification = [2019-05-14]
 publisher = "ACM SIGBED Review"
 license = "acm"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "In conjunction with ECRTS."
 

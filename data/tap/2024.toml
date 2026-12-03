@@ -21,6 +21,7 @@ license = "pay-profit"
 
 [review]
 artifact = "Authors are encouraged (but not required) to make the relevant artifacts available to the reviewers (and whenever possible publicly)."
+blind = "single"
 
 [extra]
 colocated = "Part of FM 2024."

@@ -19,6 +19,9 @@ notification = [2023-07-29]
 publisher = "IEEE"  # TODO: verify
 license = "pay"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Double-blind. Rebuttal: 5-7 July 2022."
 

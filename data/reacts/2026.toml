@@ -19,6 +19,7 @@ publisher = "Springer LNCS"
 license = "pay-profit"
 
 [review]
+blind = "single"
 [review.gender.chairs]
 women = 0
 men   = 2

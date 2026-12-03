@@ -17,6 +17,9 @@ notification = [2013-03-01]
 # publisher = "Springer"
 # license = "pay-profit"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "Selected papers from the congress submissions (after peer review) will be included in a monograph. WARNING: some PC members were never contacted during reviewing process."
 

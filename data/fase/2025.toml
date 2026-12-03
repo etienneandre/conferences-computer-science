@@ -20,6 +20,9 @@ notification = [2024-12-20]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Part of ETAPS 2025. Optional artifact submission. Selected papers from the FASE 2025 proceedings will be invited to submit an extended version to the Elsevier journal Science of Computer Programming (SCP)."
 

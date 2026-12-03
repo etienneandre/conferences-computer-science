@@ -19,6 +19,9 @@ notification = [2024-09-16]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Always in India. Double blind. Also features a PhD poster session. 2 more days to edit the paper past the deadline in 2012 and 2016."
 

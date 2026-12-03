@@ -19,6 +19,9 @@ notification = [2025-07-18]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Double-blind. Rebuttal: 30th June-5 July 2025. Early decisions: 30th June."
 

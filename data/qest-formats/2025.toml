@@ -20,6 +20,9 @@ notification = [2025-05-24, 2025-05-31]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "Part of CONFEST 2025. Optional artifact evaluation. A selection of the best papers will be invited to submit an extended version of their work to special issues in internationally recognized journals."
 

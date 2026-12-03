@@ -19,6 +19,9 @@ notification = [2024-10-27]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Helena Rasiowa Award for the best student paper."
 

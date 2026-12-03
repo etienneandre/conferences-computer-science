@@ -17,6 +17,9 @@ notification = [2018-06-11]
 publisher = "ACM"
 license = "acm"
 
+[review]
+blind = "lightweight-double"
+
 [extra]
 notes = "Lightweight double-blind review process. Also tutorials, doctoral symposium, tool demos and others. Author response period: May 7 — May 10, 2018."
 

@@ -17,6 +17,9 @@ notification = [2022-11-19, 2022-12-05]
 publisher = "ACM"
 license = "acm"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "39 tracks, student abstracts, Student Research Competition, etc. WARNING: double-blind."
 

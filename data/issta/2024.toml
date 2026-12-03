@@ -18,6 +18,9 @@ notification = [2024-03-02]
 publisher = "ACM"
 license = "acm"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Double blind. Author Response Period (7-9 February 2024). Second round of submissions later in 2024"
 

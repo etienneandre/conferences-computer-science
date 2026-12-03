@@ -22,6 +22,7 @@ license = "cc-by"
 
 [review]
 award = "FMAS 2025 will honour the best paper selected with respect to reviews, programme committee discussions, and conference presentations with an award."
+blind = "single"
 
 [review.gender.chairs]
 men   = 1

@@ -18,6 +18,9 @@ notification = [2019-11-25]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "A special issue of a journal will be later published containing peer-reviewed substantially extended versions of some of the papers contributed to the conference."
 

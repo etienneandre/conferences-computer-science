@@ -19,6 +19,9 @@ notification = [2023-06-19]
 publisher = "ACM"
 license = "acm"
 
+[review]
+blind = "single"
+
 [extra]
 colocated = "co-located with the 19th International Workshop on OpenMP."
 journal = "The best papers of the conference will be considered for inclusion in a special issue of Elsevier’s Parallel Computing."

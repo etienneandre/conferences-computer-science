@@ -21,6 +21,9 @@ notification = [2023-06-30, 2023-09-05]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "One outstanding paper will be selected to receive the Best Paper Award. Also featuring: fast abstract, industry track, poster (different deadlines)."
 

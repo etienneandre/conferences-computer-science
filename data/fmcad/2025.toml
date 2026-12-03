@@ -22,6 +22,7 @@ publisher = "TU Wien Academic Press / ACM/IEEE"
 license = "cc-by"
 
 [review]
+blind = "single"
 
 [extra]
 colocated = "Co-located with VSTTE 2025"

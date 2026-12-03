@@ -18,6 +18,9 @@ notification = [2023-12-13]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+blind = "lightweight-double"
+
 [extra]
 notes = "Lightweight double-blind. Rebuttal period: 21-23 November 2023. PC members are excluded from submitting. Track A focuses on algorithms, data structures and complexity. Track B focuses on automata, logic, semantics, and theory of programming."
 

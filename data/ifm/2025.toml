@@ -23,6 +23,7 @@ doi = "10.1007/978-3-032-10794-7"
 [review]
 artifact = "Optional EAPLS Artefact Badging."
 award = "Best paper award."
+blind = "single"
 
 [review.gender.chairs]
 men   = 1

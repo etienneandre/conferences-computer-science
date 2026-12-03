@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 artifact = "Authors are strongly encouraged to make their tools publicly available and submit an artifact."
+blind = "single"
 
 [stats]
 accepted  = 17

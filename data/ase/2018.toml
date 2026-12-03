@@ -19,6 +19,9 @@ notification = [2018-07-03]
 publisher = "ACM"
 license = "acm"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Double-blind submissions. Deadlines AoE."
 

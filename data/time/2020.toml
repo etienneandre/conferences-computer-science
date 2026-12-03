@@ -17,6 +17,9 @@ notification = [2020-06-21, 2020-07-05]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "Authors of selected papers will be invited to submit an extended version of their contribution to a special issue of a high quality journal to be yet decided."
 

@@ -19,6 +19,9 @@ notification = [2018-01-25]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Double-blind"
 

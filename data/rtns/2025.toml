@@ -20,6 +20,7 @@ license = "pay-profit"
 
 [review]
 award = "Best papers and best student papers awards will be presented at the conference, along with an award for the best presentation"
+blind = "double"
 
 [extra]
 journal = "Authors of outstanding papers will be invited to submit an extended version of their work for a special issue of Springer Real-Time Systems journal"

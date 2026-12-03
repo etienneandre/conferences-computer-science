@@ -20,6 +20,9 @@ notification = [2021-03-29, 2021-04-09]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+blind = "double"
+
 [[cfp]]
 file = "cfp/ISORC-2021.txt"
 stage = "initial"

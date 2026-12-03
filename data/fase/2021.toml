@@ -19,6 +19,9 @@ notification = [2020-12-23]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
+[review]
+blind = "double"
+
 [stats]
 accepted  = 16
 submitted = 51

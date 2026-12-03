@@ -18,6 +18,9 @@ notification = [2022-01-17]
 publisher = "ACM"
 license = "acm"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Firm deadline. Part of CPS-IoT Week. Double-blind reviewing process. Several best paper awards. Rebuttal phase: 15-17 December 2021. Regular papers and tool/case study papers can both be long or short."
 

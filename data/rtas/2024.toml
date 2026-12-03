@@ -18,6 +18,9 @@ notification = [2024-01-19]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Two tracks (Systems, Architecture and Applications / Applied Methodologies and Foundations). Part of the Cyber-Physical Systems Week. Firm deadline in 2016, 2017, 2018, 2020, 2023. Double-blind. Rebuttal: 8-12 January 2024"
 

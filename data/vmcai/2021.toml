@@ -18,6 +18,9 @@ notification = [2020-11-06, 2020-11-10]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "Co-located with POPL. VMCAI 2021 allows authors to submit an artifact along a paper."
 

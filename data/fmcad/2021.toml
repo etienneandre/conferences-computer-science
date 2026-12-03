@@ -21,6 +21,9 @@ notification = [2021-07-02, 2021-07-09]
 publisher = "TU Wien Academic Press / ACM/IEEE"
 license = "cc-by"
 
+[review]
+blind = "single"
+
 [extra]
 colocated = "Co-located with FMCAD 2021: VSTTE 2021"
 journal = "A small number of outstanding FMCAD submissions will be considered for inclusion in a Special Issue of the journal on Formal Methods in System Design (FMSD)."

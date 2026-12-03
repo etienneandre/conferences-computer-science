@@ -20,6 +20,9 @@ notification = [2024-06-21]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+blind = "lightweight-double"
+
 [stats]
 accepted  = 37
 submitted = 80

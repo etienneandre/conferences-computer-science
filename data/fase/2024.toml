@@ -21,6 +21,9 @@ notification = [2023-12-21]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "Part of ETAPS 2024."
 

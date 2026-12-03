@@ -19,6 +19,9 @@ notification = [2018-03-31]
 publisher = "IEEE"
 license = "pay"
 
+[review]
+blind = "lightweight-double"
+
 [stats]
 accepted  = 25
 submitted = 72

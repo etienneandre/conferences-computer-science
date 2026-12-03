@@ -22,6 +22,7 @@ license = "cc-by"
 
 [review]
 artifact = "Voluntary Artifact"
+blind = "double"
 
 [review.gender.chairs]
 men   = 0

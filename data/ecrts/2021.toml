@@ -18,6 +18,9 @@ notification = [2021-04-22]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+blind = "double"
+
 [extra]
 notes = "No deadline extension for any reason. No hard page limit. Double blind. Artifact evaluation process."
 

@@ -19,6 +19,9 @@ notification = [2024-08-05]
 publisher = "Springer LNCS"
 license = "pay-profit"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "Optional EAPLS Artefact Badging. A special issue of the Formal Aspects of Computing journal is planned for extended versions of selected papers from iFM 2024."
 

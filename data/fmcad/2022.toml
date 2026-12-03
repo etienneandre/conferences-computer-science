@@ -19,6 +19,9 @@ notification = [2022-07-01]
 publisher = "TU Wien Academic Press / ACM/IEEE"
 license = "cc-by"
 
+[review]
+blind = "single"
+
 [extra]
 notes = "Author Response: June 22-24, 2022. A small number of outstanding FMCAD submissions will be considered for inclusion in a Special Issue of the journal on Formal Methods in System Design (FMSD)."
 
