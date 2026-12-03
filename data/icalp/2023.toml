@@ -22,6 +22,7 @@ publisher = "LIPIcs"
 license = "cc-by"
 
 [review]
+blind = "lightweight-double"
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
 award = "best student paper awards"

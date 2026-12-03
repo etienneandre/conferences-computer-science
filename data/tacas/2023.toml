@@ -23,6 +23,7 @@ publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
 [review]
+blind = "double"
 rebuttal = true
 
 [extra]

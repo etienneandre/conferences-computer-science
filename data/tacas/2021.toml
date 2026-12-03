@@ -23,6 +23,7 @@ publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
 [review]
+blind = "single"
 rebuttal = true
 award = false  # NOTE: because absent from the call
 
