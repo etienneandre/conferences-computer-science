@@ -22,7 +22,7 @@ license = "pay"
 [review]
 blind = "double"
 artifact = false  # NOTE: because absent from the call
-award = "Best paper and best student paper awards / best student paper award"
+award = "Best paper and best student paper awards will be presented at the conference, along with an award for the best presentation. Submissions are eligible for the best student paper award provided that the first author is a student as of the submission deadline."
 rebuttal = true
 
 [extra]

@@ -27,6 +27,7 @@ doi = "10.1007/978-3-032-22730-0"
 blind = "double"
 artifact = "Artifact evaluation."
 rebuttal = true
+award = "From these distinguished papers, the EAPLS, EASST, and EATCS, and the Best Tool Paper Award committees will select the best ETAPS papers."
 
 [review.gender.chairs]
 men   = 1

@@ -20,6 +20,7 @@ license = "acm"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "The SIGAPP Student Travel Award Program (STAP) was established to provide financial support for SIGAPP student members to attend SAC to present their accepted work."
 
 [extra]
 notes = "44 tracks, student abstracts, Student Research Competition, etc. WARNING: double-blind reviews! Deadline extension: 10+7 days (2016, with notification extension by 10 days without announcement); 14 days (2017), 10 days (2018), 14 days including notification (2019)."

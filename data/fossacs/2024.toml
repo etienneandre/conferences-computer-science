@@ -23,6 +23,7 @@ license = "cc-by"
 [review]
 blind = "single"
 rebuttal = true
+award = "The strongest papers from the four conferences will be nominated for the ETAPS best paper awards of EAPLS, EASST, and EATCS, and the SCP best tool paper award."
 
 [extra]
 notes = "Part of ETAPS 2024. Single-blind, with a rebuttal phase. Rebuttal phase: 5-7 December 2023. Authors of best papers will be invited to submit extended versions of their papers to Logical Methods in Computer Science."

@@ -17,6 +17,9 @@ notification = [2020-09-07]
 publisher = "IEEE Conference Publishing Services"
 license = "pay"
 
+[review]
+award = "Conference officers will select papers for the Best Paper Award and Best Student Paper Awards."
+
 [extra]
 notes = "Double blind. SERA 2015 cancelled due to security concerns in Tunisia. SERA 2020 postponed due to the coronavirus outbreak."
 

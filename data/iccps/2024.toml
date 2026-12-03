@@ -23,7 +23,7 @@ license = "acm"
 blind = "lightweight-double"
 rebuttal = false  # NOTE: because absent from the call
 artifact = true
-award = "Best Paper Award"
+award = "One of the accepted papers will be selected to win the Best Paper Award."
 
 [extra]
 notes = "Light-weight double-blind. Firm deadline (2018-2022). Two tracks: theory and application. Part of Cyber Physical Systems (CPS) Week. A distinguished paper award will be presented. A subset of accepted papers will be solicited for a Special issue of a related journal. One paper will be nominated for a Research Highlight in the Communications of the ACM. Firm deadlines in (at least) 2019-2022."

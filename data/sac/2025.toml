@@ -23,6 +23,7 @@ doi = "10.1145/3672608"
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "Student Research Competition: the SRC committee will evaluate and select first, second, and third place winners, who will receive cash awards and SIGAPP recognition certificates."
 
 [stats]
 submitted = 939

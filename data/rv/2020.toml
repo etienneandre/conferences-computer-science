@@ -21,7 +21,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "Springer-sponsored best paper award"
+award = "The Program Committee of RV 2020 will give a Springer-sponsored best paper award to the eligible regular papers."
 
 [extra]
 journal = "The Program Committee of RV 2019 will give a best paper award, and a selection of accepted regular papers will be invited to appear in a special journal issue."

@@ -23,7 +23,7 @@ license = "cc-by"
 [review]
 blind = "lightweight-double"
 artifact = false  # NOTE: because absent from the call
-award = "best paper awards"
+award = "In 2024, CONCUR Test-of-Time and best paper awards will be given for the fourth time."
 rebuttal = true
 
 [stats]

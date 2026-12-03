@@ -21,6 +21,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "The Program Committee of RV 2025 will give a sponsored Best Paper Award to one eligible regular paper."
 
 [extra]
 notes = "Also a call for tutorials. The Program Committee of RV 2025 will give a sponsored Best Paper Award to one eligible regular paper."

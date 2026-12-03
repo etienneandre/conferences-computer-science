@@ -24,7 +24,7 @@ license = "pay"
 [review]
 blind = "double"
 rebuttal = true
-award = "Best Research Paper Award"
+award = "ISSRE is pleased to announce the Best Research Paper Award, attributed every year to the best paper in the Research Track."
 
 [extra]
 notes = "Double-blind. Rebuttal: 5-7 July 2022."

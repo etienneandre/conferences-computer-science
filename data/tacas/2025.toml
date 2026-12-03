@@ -25,6 +25,7 @@ license = "cc-by"
 [review]
 blind = "double"
 rebuttal = true
+award = "From these distinguished papers, the EAPLS, EASST, and EATCS, and the Best Tool Paper Award committees will select the best ETAPS papers."
 
 [extra]
 notes = "Part of ETAPS 2025. Double-blind. Rebuttal for selected papers: 3-5 December 2024. Artifact evaluation."

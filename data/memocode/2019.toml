@@ -22,7 +22,7 @@ license = "pay"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "Best Paper Award"
+award = "The Program Committee will select 1-2 papers for the Best Paper Award of MEMOCODE'19."
 
 [extra]
 notes = "Co-located with FMCAD."

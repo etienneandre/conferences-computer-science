@@ -23,7 +23,7 @@ license = "acm"
 [review]
 rebuttal = true
 artifact = true
-award = "ACM SIGBED Best Paper Award"
+award = "HSCC will have an ACM SIGBED Best Paper Award, all regular papers will be automatically eligible for this award."
 
 [extra]
 notes = "Part of Cyber Physical Systems (CPS) Week. No deadline extension possible. Authors of distinguished papers may be invited to submit an extended version of their work for possible publication in a Special issue of a leading journal. Light double-blind reviewing process. Several best paper awards. Rebuttal phase: 4 to 6th December 2019"

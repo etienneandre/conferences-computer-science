@@ -27,6 +27,7 @@ ai = "banned"
 blind = "double"
 artifact = "Mandatory Artifact Submission"
 rebuttal = true
+award = "From these distinguished papers, the EAPLS, EASST, and EATCS, and the Best Tool Paper Award committees will select the best ETAPS papers."
 
 [review.gender.chairs]
 men   = 5

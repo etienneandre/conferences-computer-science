@@ -22,7 +22,7 @@ license = "cc-by"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "best student paper award"
+award = "The Helena Rasiowa Award is the best student paper award for the CSL conference series, starting from CSL 2022."
 
 [stats]
 accepted  = 34

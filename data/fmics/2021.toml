@@ -22,7 +22,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-award = "Best paper award"
+award = "A Springer-sponsored award will be presented to the authors of the submission selected by the Program Committee as the FMICS 2021 Best Paper."
 
 [extra]
 notes = "Special track papers on Formal Methods for Blockchain-based Smart Contracts, and special issue in STTT in 2020"

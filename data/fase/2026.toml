@@ -27,6 +27,7 @@ blind = "double"
 artifact = "Optional artifact submission."
 competition = "FASE 2026 hosts the 8th edition of the Competition on Software Testing (Test-Comp 2026)."
 rebuttal = true
+award = "From these distinguished papers, the EAPLS, EASST, and EATCS, and the Best Tool Paper Award committees will select the best ETAPS papers."
 
 [stats]
 [[stats.track]]

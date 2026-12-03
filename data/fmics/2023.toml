@@ -24,6 +24,7 @@ license = "pay-profit"
 [review]
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
+award = "An award will be presented to the authors of the submission selected by the Program Committee as the FMICS 2023 Best Paper."
 
 [stats]
 accepted  = 14

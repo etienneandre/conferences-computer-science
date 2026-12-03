@@ -23,6 +23,7 @@ license = "pay"
 [review]
 artifact = false  # NOTE: because absent from the call
 rebuttal = true
+award = "A selection of papers will receive recognition as outstanding papers, and will be highlighted as such in the conference proceedings. Best paper and best student paper awards will be presented at the conference, along with an award for the best presentation."
 
 [extra]
 notes = "Rebuttal: 16-20 July 2018."

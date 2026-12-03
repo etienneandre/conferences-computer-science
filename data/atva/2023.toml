@@ -29,7 +29,7 @@ submitted = 115
 artifact = false
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
-award = "best paper award"
+award = "A best paper award will be given to an outstanding paper; the award will come with a 1000€ cash prize provided by Springer."
 
 [review.gender.chairs]
 women = 0

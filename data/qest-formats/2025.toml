@@ -23,6 +23,7 @@ license = "pay-profit"
 [review]
 blind = "single"
 rebuttal = false  # NOTE: because absent from the call
+award = "We are considering awards for best papers and best artifacts."
 
 [extra]
 notes = "Part of CONFEST 2025. Optional artifact evaluation. A selection of the best papers will be invited to submit an extended version of their work to special issues in internationally recognized journals."

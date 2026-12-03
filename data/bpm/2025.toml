@@ -22,7 +22,7 @@ license = "pay-profit"
 [review]
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
-award = "best student paper award"
+award = "Student papers must be presented at the conference by a student author to be eligible for the best student paper award."
 
 [extra]
 notes = "Double-blind. Authors of selected papers will be invited to submit an extended version to a special issue of the newly founded Springer journal Process Science."

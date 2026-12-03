@@ -23,7 +23,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-award = "FMICS 2022 Best Paper Award"
+award = "We will present an FMICS 2022 Best Paper Award selected by the Program Committee, sponsored by Springer."
 
 [stats]
 accepted  = 13

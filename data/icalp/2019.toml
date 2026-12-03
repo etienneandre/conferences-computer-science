@@ -22,7 +22,7 @@ license = "cc-by"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "Best Paper Awards / best paper and best student paper awards / best student paper award"
+award = "As in previous editions of ICALP, there will be best paper and best student paper awards for each track of the conference."
 
 [extra]
 notes = "Best paper and best student paper awards for each track (3) of the conference. Deadlines are firm."

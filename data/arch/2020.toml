@@ -19,6 +19,7 @@ license = "free"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "The paper with the most promising benchmark results receives a prize of 500 Euros."
 
 [stats]
 accepted  = 6

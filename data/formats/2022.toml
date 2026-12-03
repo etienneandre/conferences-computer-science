@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = true
+award = "The best paper of the conference will be awarded the Oded Maler Award in Timed Systems."
 
 [extra]
 notes = "One week deadline extension in 2012, none in 2013, one week in 2014, one week in 2015 (+4 days to edit the paper), one week in 2016, one week in 2017, 12+7 days in 2018, 7 days in 2019, 14+10 days in 2020, 14+13 days in 2021, 14 days in 2022. Best paper award in the honor of Oded Maler (since 2018)."

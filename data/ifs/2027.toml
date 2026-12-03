@@ -23,6 +23,7 @@ license = "cc-by"
 [review]
 artifact = "Voluntary Artifact"
 blind = "double"
+award = "From these distinguished papers, the EAPLS, EASST, and EATCS, and the Best Tool Paper Award committees will select the best ETAPS papers."
 
 [review.gender.chairs]
 men   = 0

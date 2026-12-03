@@ -25,7 +25,7 @@ license = "pay"
 blind = "double"
 rebuttal = true
 artifact = "Optional artifact evaluation"
-award = "Best Research Paper Award"
+award = "ISSRE is pleased to announce the Best Research Paper Award, attributed every year to the best paper in the Research Track."
 
 [extra]
 notes = "Double-blind. Rebuttal: 30th June-5 July 2025. Early decisions: 30th June."

@@ -24,6 +24,7 @@ license = "cc-by"
 [review]
 blind = "double"
 rebuttal = true
+award = "The strongest papers from the four conferences will be nominated for the ETAPS best paper awards of EAPLS, EASST, and EATCS, and the SCP best tool paper award."
 
 [extra]
 notes = "Part of ETAPS 2024. Double-blind. Rebuttal for selected papers: 5-7 December 2023. Artifact evaluation."

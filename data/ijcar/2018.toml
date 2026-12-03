@@ -20,7 +20,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-award = "Best paper award"
+award = "IJCAR 2018 will recognize the most outstanding submission with a best paper award at the conference."
 
 [extra]
 notes = "IJCAR 2018 will recognize the most outstanding submission with a best paper award at the conference. Woody Bledsoe Travel Awards will be available to support selected students in attending the conference. Every two years."

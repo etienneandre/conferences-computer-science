@@ -21,7 +21,7 @@ license = "cc-by"
 [review]
 rebuttal = "Rebuttal period."
 artifact = false  # NOTE: because absent from the call
-award = "BEST PAPER AWARD / best student paper award"
+award = "IJCAR 2024 will recognize the most outstanding submissions with a best paper award and a best student paper award at the conference."
 
 [extra]
 colocated = "Merger conference of CADE, FroCoS and TABLEAUX."

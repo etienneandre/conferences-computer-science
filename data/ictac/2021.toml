@@ -21,6 +21,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "The ICTAC committee will evaluate and select the best paper award winner. The winner will receive a cash award."
 
 [extra]
 notes = "The ICTAC committee will evaluate and select the best paper award winner. The winner will receive a cash award. Theoretical Computer Science special issue."

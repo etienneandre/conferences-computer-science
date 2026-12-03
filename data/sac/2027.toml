@@ -21,6 +21,7 @@ license = "free"
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "Student Research Competition: winners will receive cash awards and SIGAPP recognition certificates."
 
 [extra]
 notes = "39 tracks, student abstracts, Student Research Competition, etc."

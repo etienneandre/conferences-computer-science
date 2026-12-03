@@ -23,6 +23,7 @@ license = "cc-by"
 blind = "double"
 rebuttal = true
 artifact = "Optional artifact evaluation"
+award = "At most 10% of the accepted papers of POPL 2024 will be designated as Distinguished Papers. This award highlights papers that the Program Committee thinks should be read by a broad audience due to their relevance, originality, significance, and clarity."
 
 [extra]
 notes = "Rebuttal: 11-14 September 2023. Double blind submission. Authors are asked (but not required) to pay US$400 for journal open-access publication. At most 10% of the accepted papers of POPL 2024 will be designated as Distinguished Papers"

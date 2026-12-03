@@ -22,7 +22,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "Outstanding Paper award"
+award = "All accepted papers will be considered for an Outstanding Paper award."
 
 [stats]
 accepted  = 19

@@ -25,7 +25,7 @@ license = "cc-by"
 blind = "lightweight-double"
 rebuttal = true
 artifact = false  # NOTE: because absent from the call
-award = "best student paper awards"
+award = "Papers authored only by students should be marked as such upon submission in order to be eligible for the best student paper awards of the track."
 
 [extra]
 notes = "Double-blind. Rebuttal: March 22-25 2023. Best paper and best student paper awards for each track (3) of the conference. Deadlines are firm (6 days in 2020 due to relocation)."

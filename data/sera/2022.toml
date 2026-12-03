@@ -20,7 +20,7 @@ license = "pay"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "Best Paper Award / Best Student Paper Awards"
+award = "Conference officers will select papers for the Best Paper Award and Best Student Paper Awards."
 
 [extra]
 notes = "Double blind. SERA 2015 cancelled due to security concerns in Tunisia. SERA 2020 postponed due to the coronavirus outbreak. Conference officers will select outstanding papers for publication in some journals."

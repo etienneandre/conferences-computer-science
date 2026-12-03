@@ -19,7 +19,7 @@ publisher = "IEEE"  # TODO: verify
 license = "pay"
 
 [review]
-award = "best paper award"
+award = "There will be a best paper award given to a paper in the main research track."
 
 [extra]
 notes = "Authors will have a chance to rebut the reviews within 800 words over the period of July 10th to July 12th."

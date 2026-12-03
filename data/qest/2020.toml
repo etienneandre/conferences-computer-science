@@ -23,7 +23,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-award = "best paper award"
+award = "Full papers will participate in the competence for the best paper award, elected by the programme committee."
 
 [extra]
 notes = "Accepted tool descriptions will appear in the conference proceedings."

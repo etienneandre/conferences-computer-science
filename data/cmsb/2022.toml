@@ -21,7 +21,7 @@ license = "pay-profit"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-award = "best paper award / best student paper award"
+award = "CMSB 2022 will offer two awards: the best paper award and the best student paper award."
 
 [extra]
 notes = "A selection of best papers will be invited to be extended and submitted to a special issue of a Bioinformatics journal. Reproducibility recommended."

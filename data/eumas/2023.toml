@@ -23,7 +23,7 @@ license = "pay-profit"
 blind = "double"
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "Best Paper Award / Best Student Paper Award"
+award = "The Best Paper Award will be accompanied by a monetary prize of 500 euros, while the Best Student Paper Award will receive 250 euros."
 
 [extra]
 notes = "EUMAS welcomes both original, unpublished papers, as well as papers that have been published in a relevant conference, conference or journal. The best original papers will be invited for a special issue in the Journal of Autonomous Agents and Multiagent Systems (JAAMAS)."

@@ -25,7 +25,7 @@ license = "pay"
 [review]
 blind = "double"
 rebuttal = true
-award = "Best Research Paper Award"
+award = "ISSRE is pleased to announce the Best Research Paper Award, attributed every year to the best accepted paper in the Research Track."
 
 [extra]
 notes = "Rebuttal: 7-9 July 2022. Moved from Wuhan (China) to Coimbra, Portugal in 2020 due to coronavirus."

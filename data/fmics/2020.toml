@@ -23,7 +23,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = "BEST PAPER AWARD"
+award = "A Springer-sponsored award will be presented to the authors of the submission selected by the Program Committee as the FMICS 2020 Best Paper."
 
 [extra]
 notes = "Special track on \"Formal Methods for Security in IoT\" and special issue in STTT in 2020"

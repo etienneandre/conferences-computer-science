@@ -22,6 +22,7 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
+award = "A monetary award sponsored by Springer will be given to the authors of the submission selected by the Program Committee as the best paper of FMICS 2024."
 
 [stats]
 accepted  = 14
