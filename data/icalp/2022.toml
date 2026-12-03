@@ -15,6 +15,8 @@ format = "15 pages LIPIcs + ref"
 paper = [2022-02-10]
 extensions = false
 notification = [2022-04-11]
+rebuttal_start = 2022-03-21
+rebuttal_end = 2022-03-23
 
 [proceedings]
 publisher = "LIPIcs"
@@ -23,6 +25,7 @@ license = "cc-by"
 [review]
 award = "Best paper and best student paper awards for each track (3) of the conference."
 blind = "lightweight-double"
+rebuttal = true
 
 [extra]
 notes = "Rebuttal: March 21-23 2022."

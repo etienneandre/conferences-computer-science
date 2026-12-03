@@ -15,6 +15,8 @@ format = "10 pages IEEE + 2 appendix/ref (research / experience reports) / 6-10 
 abstract = [2020-05-18, 2020-05-26]
 paper = [2020-05-25, 2020-06-02]
 notification = [2020-07-30]
+rebuttal_start = 2020-07-16
+rebuttal_end = 2020-07-18
 
 [proceedings]
 publisher = "IEEE"  # TODO: verify
@@ -22,6 +24,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Rebuttal: 16-18 July 2020. Moved from Wuhan (China) to Coimbra, Portugal and then online in 2020 due to coronavirus."

@@ -16,6 +16,8 @@ format = "10 pages IEEE (regular) / 6 pages (practical experience reports), excl
 abstract = [2023-04-27, 2023-07-15]
 paper = [2023-05-04, 2023-07-21]
 notification = [2023-06-30, 2023-09-05]
+rebuttal_start = 2023-08-23
+rebuttal_end = 2023-08-25
 
 [proceedings]
 publisher = "IEEE"
@@ -23,6 +25,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "One outstanding paper will be selected to receive the Best Paper Award. Also featuring: fast abstract, industry track, poster (different deadlines)."

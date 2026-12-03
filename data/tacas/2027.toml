@@ -26,6 +26,7 @@ license = "cc-by"
 ai = "banned"
 blind = "double"
 artifact = "Mandatory Artifact Submission"
+rebuttal = true
 
 [review.gender.chairs]
 men   = 5

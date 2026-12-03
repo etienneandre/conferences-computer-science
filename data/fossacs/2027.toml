@@ -26,6 +26,7 @@ license = "cc-by"
 [review]
 blind = "double"
 artifact = "Artifact evaluation."
+rebuttal = true
 
 [review.gender.chairs]
 men   = 1

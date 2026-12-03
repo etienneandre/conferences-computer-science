@@ -20,6 +20,9 @@ notification = [2023-12-21]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
 
+[review]
+rebuttal = true
+
 [extra]
 notes = "Part of ETAPS 2024. Single-blind, with a rebuttal phase. Rebuttal phase: 5-7 December 2023. Authors of best papers will be invited to submit extended versions of their papers to Logical Methods in Computer Science."
 

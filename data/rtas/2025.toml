@@ -26,6 +26,7 @@ blind = "double"
 gender_balance = "mixed"
 artifact = "There will be an optional artifact evaluation process for accepted papers that assesses the reproducibility of the work."
 award = "Best paper, best student paper, best reviewer."
+rebuttal = true
 
 [extra]
 colocated = "Part of CPS-IoT Week."

@@ -22,6 +22,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Part of ETAPS 2025. Optional artifact submission. Selected papers from the FASE 2025 proceedings will be invited to submit an extended version to the Elsevier journal Science of Computer Programming (SCP)."

@@ -28,6 +28,7 @@ doi = "10.4230/LIPIcs.CONCUR.2026"
 blind = "single"
 gender_balance = "mixed"
 award = "CONCUR Test-of-Time award, Best Paper award, and Best Student Paper award in 2026."
+rebuttal = true
 
 [review.gender.chairs]
 men   = 1

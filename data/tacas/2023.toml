@@ -15,10 +15,15 @@ tz = "AoE"
 format = "16 pages LNCS + bibliography (regular / regular tool / case study) / 6+6 pages (tool demo)"
 paper = [2022-10-13]
 notification = [2022-12-22]
+rebuttal_start = 2022-12-06
+rebuttal_end = 2022-12-08
 
 [proceedings]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "Part of ETAPS 2023, colocated with SPIN 2023. Rebuttal for selected papers: 6-8 December 2022."

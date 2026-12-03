@@ -26,6 +26,7 @@ doi = "10.1007/978-3-032-08707-2"
 blind = "double"
 gender_balance = "mixed"
 artifact = "Artifact evaluation (optional for regular papers, mandatory for tool)."
+rebuttal = true
 
 [stats]
 accepted  = 21

@@ -15,10 +15,15 @@ tz = "AoE"
 format = "16 pages LNCS + bibliography (regular / regular tool / case study) / 6+6 pages (tool demo)"
 paper = [2020-10-15]
 notification = [2020-12-23]
+rebuttal_start = 2020-12-07
+rebuttal_end = 2020-12-09
 
 [proceedings]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "Each individual author is limited to a maximum of three submissions as an author or co-author. ETAPS: Multi-conference including ESOP, FASE, FOSSACS, TACAS, etc. Rebuttal for selected papers: 7 December 00:01 AoE - 9 December 23:59 AoE 2021."

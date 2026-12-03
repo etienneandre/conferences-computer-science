@@ -23,6 +23,7 @@ license = "acm"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 colocated = "Co-located with ISSTA 2025."

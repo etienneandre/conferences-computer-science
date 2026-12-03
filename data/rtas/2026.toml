@@ -26,6 +26,7 @@ doi = "10.1109/RTAS68450.2026"
 blind = "double"
 gender_balance = "mixed"
 artifact = "Optional Artifact Evaluation (AE) to assess reproducibility."
+rebuttal = true
 
 [stats]
 # NOTE: 59 submissions to track 1, 49 submissions to track 2

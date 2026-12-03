@@ -12,6 +12,8 @@ city = "Daejeon, South Korea"
 format = "10 pages ACM (+ 2 pages references)"
 paper = [2022-01-28]
 notification = [2022-04-11]
+rebuttal_start = 2022-03-23
+rebuttal_end = 2022-03-25
 
 [proceedings]
 publisher = "ACM"
@@ -19,6 +21,7 @@ license = "acm"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Double blind. Author Response Period (23-25 March 2022)."

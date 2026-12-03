@@ -13,10 +13,15 @@ tz = "AoE"
 format = "12 pages LIPIcs (+ ref + appendix)"
 paper = [2022-09-25]
 notification = [2022-12-04]
+rebuttal_start = 2022-11-14
+rebuttal_end = 2022-11-16
 
 [proceedings]
 publisher = "LIPIcs"
 license = "cc-by"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "Double-blind. Rebuttal period: 14-16 November 2022. PC members are excluded from submitting."

@@ -13,6 +13,8 @@ tz = "AoE"
 format = "18 pages ACM + references (no appendix)"
 paper = [2026-01-29]
 notification = [2026-04-16]
+rebuttal_start = 2026-03-24
+rebuttal_end = 2026-03-26
 
 [proceedings]
 publisher = "PACMSE"
@@ -22,6 +24,7 @@ license = "cc-by"
 blind = "double"
 gender_balance = "mixed"
 artifact = "Artifact evaluation, replicability studies."
+rebuttal = true
 
 [extra]
 colocated = "Co-located with FSE 2025."

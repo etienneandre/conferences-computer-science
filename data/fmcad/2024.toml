@@ -14,10 +14,15 @@ format = "8 pages IEEE + references (regular) / 4 pages (short)"
 abstract = [2024-04-28, 2024-05-05]
 paper = [2024-05-05, 2024-05-12]
 notification = [2024-07-08]
+rebuttal_start = 2024-06-25
+rebuttal_end = 2024-06-27
 
 [proceedings]
 publisher = "TU Wien Academic Press / ACM/IEEE"
 license = "cc-by"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "Author Response: 25-27 June 2024."

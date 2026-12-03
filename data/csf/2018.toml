@@ -14,6 +14,8 @@ format = "12 pages IEEE (+ references + appendix)"
 abstract = [2018-01-30]
 paper = [2018-01-31]
 notification = [2018-03-31]
+rebuttal_start = 2018-03-14
+rebuttal_end = 2018-03-16
 
 [proceedings]
 publisher = "IEEE"
@@ -21,6 +23,7 @@ license = "pay"
 
 [review]
 blind = "lightweight-double"
+rebuttal = true
 
 [stats]
 accepted  = 25

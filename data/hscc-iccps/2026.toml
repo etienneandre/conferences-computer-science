@@ -27,6 +27,7 @@ doi = "10.1109/ICCPS68698.2026"
 blind = "double"
 artifact = "Authors of accepted papers are encouraged to participate in artifact evaluation."
 award = "Best paper awards for HSCC and ICCPS, Best Student Paper Award, Best Tool Paper Award"
+rebuttal = true
 
 [review.gender.chairs]
 men   = 2

@@ -23,6 +23,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Part of ETAPS 2024. Double-blind. Rebuttal for selected papers: 5-7 December 2023. Artifact evaluation."

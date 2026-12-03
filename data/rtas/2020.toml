@@ -13,6 +13,8 @@ format = "10 pages IEEE 2 columns (+ 1-2 pages appendix)"
 paper = [2019-10-23]
 notification = [2019-12-11]
 extensions = false
+rebuttal_start = 2019-11-27
+rebuttal_end = 2019-11-29
 
 [proceedings]
 publisher = "IEEE"
@@ -20,6 +22,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Two tracks (Real-Time/Embedded Systems / Real-Time Applied Methodologies and Foundations). Part of the Cyber-Physical Systems Week. Firm deadline in 2016, 2017, 2018. Double-blind. Rebuttal: 27-29 November 2019"

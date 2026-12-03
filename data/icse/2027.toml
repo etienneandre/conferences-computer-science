@@ -25,6 +25,7 @@ license = "free"
 [review]
 blind = "double"
 artifact = "Open artifacts encouraged though not mandatory"
+rebuttal = true
 
 [extra]
 notes = "Also a doctoral symposium, tutorials, demos, and other events."

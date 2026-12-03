@@ -21,6 +21,7 @@ notification = [2026-04-16]
 [review]
 award = "An award in honor of the late Stephen C. Kleene will be given for the best student paper(s), as judged by the program committee. Around 10% of accepted papers will be selected as distinguished papers."
 blind = "lightweight"
+rebuttal = true
 
 [review.gender.chairs]
 men   = 1

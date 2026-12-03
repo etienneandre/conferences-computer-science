@@ -17,6 +17,9 @@ notification = [2017-12-11]
 publisher = "LIPIcs"
 license = "cc-by"
 
+[review]
+rebuttal = true
+
 [extra]
 notes = "Rebuttal period: Nov 21-24, 2017. PC members are excluded from submitting."
 

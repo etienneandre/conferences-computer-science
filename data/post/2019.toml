@@ -16,6 +16,8 @@ format = "20 pages LNCS (+ 2 pages bibliography)"
 abstract = [2018-11-09]
 paper = [2018-11-16]
 notification = [2019-01-25]
+rebuttal_start = 2019-01-11
+rebuttal_end = 2019-01-14
 
 [proceedings]
 publisher = "Springer LNCS ARCoSS"
@@ -23,6 +25,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = " Rebuttal period: 11 January 00h01 to 14th January 23h59 AoE."

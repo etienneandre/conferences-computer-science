@@ -15,6 +15,8 @@ format = "10 pages IEEE + 2 references (research / experience reports) / 6-10 pa
 abstract = [2022-05-13]
 paper = [2022-05-20]
 notification = [2022-07-29]
+rebuttal_start = 2022-07-07
+rebuttal_end = 2022-07-09
 
 [proceedings]
 publisher = "IEEE"  # TODO: verify
@@ -22,6 +24,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Rebuttal: 7-9 July 2022. Moved from Wuhan (China) to Coimbra, Portugal in 2020 due to coronavirus."

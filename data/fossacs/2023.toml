@@ -14,10 +14,15 @@ tz = "AoE"
 format = "18 pages LNCS + bibliography"
 paper = [2022-10-13]
 notification = [2022-12-22]
+rebuttal_start = 2022-12-06
+rebuttal_end = 2022-12-08
 
 [proceedings]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
+
+[review]
+rebuttal = true
 
 [stats]
 accepted  = 26

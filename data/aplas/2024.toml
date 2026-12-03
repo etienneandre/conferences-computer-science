@@ -24,6 +24,7 @@ license = "pay-profit"
 [review]
 award = "APLAS 2024 continues the tradition of the best paper award."
 blind = "lightweight"
+rebuttal = true
 
 [[cfp]]
 file = "cfp/APLAS-2024.txt"

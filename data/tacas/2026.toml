@@ -28,6 +28,7 @@ doi = ["10.1007/978-3-032-22752-2", "10.1007/978-3-032-22749-2"]
 ai = "banned"
 blind = "double"
 artifact = "Artifact evaluation"
+rebuttal = true
 
 [review.gender.chairs]
 men   = 2

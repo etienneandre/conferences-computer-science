@@ -14,10 +14,15 @@ format = "15 pages LIPIcs + ref"
 paper = [2024-02-14]
 notification = [2024-04-14]
 extensions = false
+rebuttal_start = 2024-03-26
+rebuttal_end = 2024-03-29
 
 [proceedings]
 publisher = "LIPIcs"
 license = "cc-by"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "Co-located with LICS and FSCD. Double-blind. Rebuttal: March 26-29 2024. Best paper and best student paper awards for each track (3) of the conference. Deadlines are firm (6 days in 2020 due to relocation)."

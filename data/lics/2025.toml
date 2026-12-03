@@ -26,6 +26,7 @@ doi = "10.1109/LICS65433.2025"
 [review]
 blind = "double"
 award = "An award in honor of the late Stephen C. Kleene will be given for the best student paper(s), as judged by the program committee. Around 10% of accepted papers will be selected as distinguished papers."
+rebuttal = true
 
 [stats]
 submitted = 215

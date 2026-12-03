@@ -26,6 +26,7 @@ doi = "10.1007/978-3-032-22774-4"
 blind = "double"
 artifact = "Optional artifact submission."
 competition = "FASE 2026 hosts the 8th edition of the Competition on Software Testing (Test-Comp 2026)."
+rebuttal = true
 
 [stats]
 [[stats.track]]

@@ -25,6 +25,7 @@ license = "free"
 blind = "lightweight-double"
 artifact = "Authors of accepted Regular and Short papers are encouraged to submit supporting artifacts for voluntary, separate repeatability evaluation after paper notifications."
 award = "The merged 2027 conference will announce its exact award categories before the program is finalized."
+rebuttal = true
 
 [review.gender.chairs]
 men   = 3

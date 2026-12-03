@@ -14,10 +14,15 @@ format = "8 pages IEEE (regular) / 4 pages (short)"
 abstract = [2017-05-01]
 paper = [2017-05-08]
 notification = [2017-07-14]
+rebuttal_start = 2017-06-19
+rebuttal_end = 2017-06-23
 
 [proceedings]
 publisher = "ACM/IEEE"
 license = "acm"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "Author Response Period: 19-23 June, 2017."

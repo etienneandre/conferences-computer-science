@@ -14,6 +14,8 @@ format = "12 pages IEEE including references (research / experience reports) / 6
 abstract = [2024-05-03, 2024-05-15]
 paper = [2024-05-10, 2024-05-15]
 notification = [2024-07-26]
+rebuttal_start = 2024-07-05
+rebuttal_end = 2024-07-08
 
 [proceedings]
 publisher = "IEEE"
@@ -21,6 +23,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Double-blind. Rebuttal: 5-8 July 2024."

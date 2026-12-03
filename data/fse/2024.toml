@@ -14,6 +14,8 @@ format = "18 pages ACM (+ 4 pages references)"
 abstract = [2023-09-21]
 paper = [2023-09-28]
 notification = [2024-01-23]
+rebuttal_start = 2023-12-11
+rebuttal_end = 2023-12-13
 
 [proceedings]
 publisher = "ACM"
@@ -21,6 +23,7 @@ license = "acm"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Open science policy. Also tutorials, doctoral symposium, tool demos and others. Author response period: 11-13 December 2023."

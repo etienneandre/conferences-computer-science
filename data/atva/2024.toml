@@ -29,6 +29,7 @@ submitted = 73
 [review]
 blind = "double"
 artifact = "Artifact evaluation (optional for regular papers, mandatory for tool)."
+rebuttal = true
 
 [extra]
 colocated = "Co-located with APLAS 2024."

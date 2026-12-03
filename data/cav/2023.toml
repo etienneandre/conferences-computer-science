@@ -20,6 +20,7 @@ notification = [2023-04-25]
 [review]
 blind = "double"
 artifact = "Tool papers require a concurrent artifact submission together with the paper submission. Artifact evaluation occurs concurrently with the review process and the PC gets access to the artifact evaluation during the PC discussions."
+rebuttal = true
 
 [proceedings]
 publisher = "Springer LNCS"

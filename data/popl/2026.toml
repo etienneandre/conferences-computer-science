@@ -25,6 +25,7 @@ doi = "10.1145/3833372" # NOTE: editorial message, not whole volume
 blind = "double"
 artifact = "Authors of conditionally accepted papers will be invited to formally submit supporting materials to the Artifact Evaluation process."
 award = "At most 10% of the accepted papers of POPL 2026 will be designated as Distinguished Papers."
+rebuttal = true
 
 
 [review.gender.chairs]

@@ -14,10 +14,15 @@ tz = "AoE"
 format = "15 pages LNCS"
 paper = [2023-05-15, 2023-05-28]
 notification = [2023-06-24, 2023-07-21]
+rebuttal_start = 2023-07-12
+rebuttal_end = 2023-07-14
 
 [proceedings]
 publisher = "Springer LNCS"
 license = "pay-profit"
+
+[review]
+rebuttal = true
 
 [stats]
 accepted  = 14

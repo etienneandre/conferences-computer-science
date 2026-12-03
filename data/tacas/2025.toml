@@ -15,6 +15,8 @@ tz = "AoE"
 format = "16 pages LNCS + bibliography (regular / regular tool / case study) / 6+6 pages (tool demo)"
 paper = [2024-10-10]
 notification = [2024-12-20]
+rebuttal_start = 2024-12-03
+rebuttal_end = 2024-12-05
 
 [proceedings]
 publisher = "Springer LNCS ARCoSS"
@@ -22,6 +24,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Part of ETAPS 2025. Double-blind. Rebuttal for selected papers: 3-5 December 2024. Artifact evaluation."

@@ -19,6 +19,7 @@ rebuttal_end = 2027-06-12
 notification = [2027-06-28]
 
 [review]
+rebuttal = true
 
 award = "The programme committee will select a paper in which at least one author is a junior researcher"
 

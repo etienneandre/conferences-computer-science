@@ -13,6 +13,8 @@ tz = "AoE"
 format = "12-15 pages LIPIcs (+ ref + appendix)"
 paper = [2023-09-28]
 notification = [2023-12-13]
+rebuttal_start = 2023-11-21
+rebuttal_end = 2023-11-23
 
 [proceedings]
 publisher = "LIPIcs"
@@ -20,6 +22,7 @@ license = "cc-by"
 
 [review]
 blind = "lightweight-double"
+rebuttal = true
 
 [extra]
 notes = "Lightweight double-blind. Rebuttal period: 21-23 November 2023. PC members are excluded from submitting. Track A focuses on algorithms, data structures and complexity. Track B focuses on automata, logic, semantics, and theory of programming."

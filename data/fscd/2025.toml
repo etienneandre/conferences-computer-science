@@ -24,6 +24,7 @@ doi = "10.4230/LIPIcs.FSCD.2025"
 
 [review]
 award = "Best paper award by junior researchers."
+rebuttal = true
 [review.gender.chairs]
 men   = 0
 women = 1

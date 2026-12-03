@@ -14,6 +14,8 @@ format = "11 pages IEEE 2 columns (+ bibliography)"
 paper = [2024-05-23]
 notification = [2024-07-31]
 extensions = false
+rebuttal_start = 2024-07-12
+rebuttal_end = 2024-07-18
 
 [proceedings]
 publisher = "IEEE"
@@ -21,6 +23,7 @@ license = "pay"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Double blind. Rebuttal: 12-18 July 2024. All accepted papers will appear in the main program and proceedings. A selection of papers will receive recognition as outstanding papers and will be highlighted as such in the proceedings. Best paper and best student paper awards will be presented at the conference, along with an award for the best presentation."

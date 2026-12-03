@@ -22,6 +22,9 @@ notification = [2023-03-31, 2023-04-07]
 publisher = "Springer LNCS IFIP"
 license = "pay-profit"
 
+[review]
+rebuttal = true
+
 [extra]
 colocated = "A DisCoTec Member Conference" # TODO
 journal = "The best papers will be invited after the conference to contribute to a special issue of LMCS."

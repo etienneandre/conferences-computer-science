@@ -16,10 +16,15 @@ format = "15 pages LNCS + 2 pages bibliography"
 abstract = [2018-11-09]
 paper = [2018-11-16]
 notification = [2019-01-25]
+rebuttal_start = 2019-01-11
+rebuttal_end = 2019-01-14
 
 [proceedings]
 publisher = "Springer LNCS ARCoSS"
 license = "cc-by"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "ETAPS: Multi-conference including CC, ESOP, FASE, FOSSACS, POST, TACAS, etc. Rebuttal phase: 11-14 January 2019."

@@ -21,6 +21,7 @@ license = "acm"
 
 [review]
 blind = "lightweight-double"
+rebuttal = true
 
 [[cfp]]
 file = "cfp/FORMALISE-2022.txt"

@@ -26,6 +26,7 @@ license = "cc-by"
 [review]
 blind = "single"
 gender_balance = "mixed"
+rebuttal = true
 
 [stats]
 accepted  = 36

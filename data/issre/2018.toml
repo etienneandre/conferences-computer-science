@@ -14,10 +14,15 @@ format = "10 pages IEEE + 2 appendix/ref (research / experience reports) / 6 pag
 abstract = [2018-05-01]
 paper = [2018-05-05]
 notification = [2018-07-15]
+rebuttal_start = 2018-06-28
+rebuttal_end = 2018-07-01
 
 [proceedings]
 publisher = "IEEE"  # TODO: verify
 license = "pay"
+
+[review]
+rebuttal = true
 
 [extra]
 notes = "Authors will have a chance to rebut the reviews within 800 words over the period of 28th June to July 1st."

@@ -23,6 +23,7 @@ license = "cc-by-nd"
 [review]
 blind = "lightweight-double"
 gender_balance = "mixed"
+rebuttal = true
 
 [stats]
 accepted  = 72

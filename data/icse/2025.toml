@@ -22,6 +22,7 @@ doi = "10.1109/ICSE55347.2025"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "ICSE 2025 will follow a dual deadline structure introduced in 2024. Also a doctoral symposium, tutorials, demos, and other events. Author response period: 11-13 June 2024."

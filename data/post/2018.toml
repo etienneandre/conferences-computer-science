@@ -14,6 +14,8 @@ format = "20 pages LNCS (+ 2 pages bibliography)"
 abstract = [2017-11-22]
 paper = [2017-11-24]
 notification = [2018-01-25]
+rebuttal_start = 2018-01-12
+rebuttal_end = 2018-01-16
 
 [proceedings]
 publisher = "Springer LNCS ARCoSS"
@@ -21,6 +23,7 @@ license = "cc-by"
 
 [review]
 blind = "double"
+rebuttal = true
 
 [extra]
 notes = "Double-blind"

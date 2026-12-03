@@ -25,6 +25,7 @@ license = "cc-by"
 doi = "10.4230/LIPIcs.FSCD.2026"
 
 [review]
+rebuttal = true
 
 award = "Best paper award by junior researchers. FSCD test-of-time award 2026."
 [review.gender.chairs]

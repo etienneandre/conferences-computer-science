@@ -12,6 +12,8 @@ city = "Orlando, Florida, USA"
 format = "10 ACM SIG (+ 2 pages references)"
 paper = [2018-03-09]
 notification = [2018-06-11]
+rebuttal_start = 2018-05-07
+rebuttal_end = 2018-05-10
 
 [proceedings]
 publisher = "ACM"
@@ -19,6 +21,7 @@ license = "acm"
 
 [review]
 blind = "lightweight-double"
+rebuttal = true
 
 [extra]
 notes = "Lightweight double-blind review process. Also tutorials, doctoral symposium, tool demos and others. Author response period: May 7 — May 10, 2018."

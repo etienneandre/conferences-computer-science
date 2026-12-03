@@ -25,6 +25,7 @@ blind = "double"
 gender_balance = "mixed"
 artifact = "Compulsory for tools and case studies, optional for regular papers."
 award = "Best paper award, Test-Of-Time Award, best RE award"
+rebuttal = true
 
 [extra]
 colocated = "Part of CPS-IoT Week."
