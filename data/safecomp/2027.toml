@@ -1,0 +1,34 @@
+edition = 46
+title   = "46th International Conference on Computer Safety, Reliability and Security"
+url     = "https://safecomp2027.hosted.york.ac.uk/"
+
+[event]
+start = 2027-09-06
+end   = 2027-09-09
+city  = "York, England"
+venue = "Ron Cooke Hub, University of York"
+
+[submission]
+tz           = "AoE"
+format       = "14 pages LNCS including bibliography"
+abstract     = [2027-02-22]
+paper        = [2027-03-01]
+notification = [2027-05-16]
+camera_ready = [2027-06-01]
+
+ai_results = "banned"
+# Note: The use of generative AI to create papers and paper content is strictly prohibited, including for text, figures, and tables. LLMs may be used to check grammar, including wording and formatting changes to the text. Full transparency of the use of LLMs and generative AI in relation to the research presented should be provided as part of a methodology section.
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+
+[review]
+# chairs = ["Ibrahim Habli", "Ganesh Pai"] # TODO
+
+[review.gender.chairs]
+men   = 2
+women = 0
+
+[extra]
+notes = "Theme: innovation in safety assurance for complex autonomous systems. Workshops on 6 September."
