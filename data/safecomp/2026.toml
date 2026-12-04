@@ -1,0 +1,41 @@
+edition = 45
+title   = "45th International Conference on Computer Safety, Reliability and Security"
+url     = "https://safecomp2026.webs.upv.es/"
+
+[event]
+start = 2026-09-22
+end   = 2026-09-25
+city  = "Valencia, Spain"
+venue = "Universitat Politècnica de València"
+
+[submission]
+format       = "14 pages LNCS including references (research papers / practical experience reports and tool descriptions)"
+abstract     = [2026-02-23,2026-03-08]
+paper        = [2026-03-02,2026-03-15]
+notification = [2026-04-24, 2026-05-01]
+camera_ready = [2026-06-07]
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+doi       = "10.1007/978-3-032-34867-8"
+editors   = ["Elena Troubitsyna", "David de Andrés", "Friedemann Bitsch"]
+
+[review]
+chairs   = ["Elena Troubitsyna", "David de Andrés"]
+speakers = ["Carmen G. Almudéver", "Gianpiero Negri", "Leonidas Kosmidis"]
+
+[review.gender.chairs]
+men   = 1
+women = 1
+
+[review.gender.speakers]
+men   = 2
+women = 1
+
+[stats]
+submitted = 125
+accepted  = 23
+
+[extra]
+notes = "Theme: engineering safe and sustainable computing systems. Workshops on 22 September."

@@ -18,4 +18,4 @@ publisher = "Springer LNCS"
 license = "pay-profit"
 
 [extra]
-notes = "Best papers invited in a special issue of a safety-related international journal."
+journal = "Best papers invited in a special issue of a safety-related international journal."

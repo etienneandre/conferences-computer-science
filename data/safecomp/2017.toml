@@ -18,4 +18,5 @@ publisher = "Springer LNCS"
 license = "pay-profit"
 
 [extra]
-notes = "Best papers invited in a special issue of a safety-related international journal. 2017 SPECIAL THEME: Design, verification, and assurance of space systems."
+notes = "2017 SPECIAL THEME: Design, verification, and assurance of space systems."
+journal = "Best papers invited in a special issue of a safety-related international journal."

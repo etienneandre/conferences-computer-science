@@ -17,4 +17,4 @@ dblp = "safecomp"
 
 [legacy]
 # TODO: extract — cross-year prose kept once, verbatim.
-notes = "Deadline extension 10 days (2016, 2017), 14 days (2018), 10 days (2019), 17 days (2020), 7 days (2022, 2024)"
+notes = "Deadline extension: 7 days (2022)"

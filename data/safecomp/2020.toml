@@ -24,7 +24,7 @@ artifact = false  # NOTE: because absent from the call
 award = false  # NOTE: because absent from the call
 
 [extra]
-notes = "Best papers invited in a special issue of a safety-related international journal."
+journal = "Best papers invited in a special issue of a safety-related international journal."
 
 [[cfp]]
 file = "cfp/SAFECOMP-2020.pdf"
