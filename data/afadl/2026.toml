@@ -1,0 +1,32 @@
+edition = 25
+title   = "25e journées des Approches Formelles pour l’Assistance au Développement de Logiciels"
+url     = "https://scilog2026.fr/afadl"
+
+[event]
+start = 2026-06-02
+end   = 2026-06-03
+city  = "Lille, France"
+venue = "Polytech Lille"
+
+[submission]
+format       = "4-8 pages (original) / 2-4 pages (PhD, tools, projects, long abstract)"
+abstract     = [2026-03-27, 2026-04-03]
+paper        = [2026-04-03, 2026-04-10]
+notification = [2026-05-07]
+camera_ready = [2026-05-15, 2026-05-22]
+
+[review]
+chairs = ["Julien Brunel", "Delphine Longuet"]
+speakers = ["Elisa Gonzalez Boix", "Sylvain Conchon", "Thomas Degueule"]
+
+[review.gender.chairs]
+men   = 1
+women = 1
+
+[review.gender.speakers]
+men   = 2
+women = 1
+
+[extra]
+notes     = "In French."
+colocated = "Co-located with the GDR SciLog days (1-4 June 2026)."
