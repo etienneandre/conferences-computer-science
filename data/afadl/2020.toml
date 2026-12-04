@@ -6,7 +6,7 @@ url = "http://www.lirmm.fr/afadl2020/"
 [event]
 start = 2020-06-16
 end   = 2020-06-19
-city = "Vannes, France"
+city = "Vannes, Bretagne, France"
 
 [submission]
 format = "8 pages (original) / 4 pages (PhD) / 4 pages (tools) / 4 pages (projects) / 4 pages (long abstract)"
