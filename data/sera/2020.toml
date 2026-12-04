@@ -19,9 +19,10 @@ license = "pay"
 
 [review]
 award = "Conference officers will select papers for the Best Paper Award and Best Student Paper Awards."
+blind = "double"
 
 [extra]
-notes = "Double blind. SERA 2015 cancelled due to security concerns in Tunisia. SERA 2020 postponed due to the coronavirus outbreak."
+notes = "SERA 2020 postponed due to the coronavirus outbreak."
 
 [[cfp]]
 file = "cfp/SERA-2020.pdf"

@@ -16,14 +16,16 @@ notification = [2024-03-26, 2024-04-08]
 [proceedings]
 publisher = "IEEE Conference Publishing Services"
 license = "pay"
+doi = "10.1109/SERA61261.2024"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
 award = false  # NOTE: because absent from the call
+blind = "double"
 
 [extra]
-notes = "Double blind. SERA 2015 cancelled due to security concerns in Tunisia. SERA 2020 postponed due to the coronavirus outbreak. Conference officers will select outstanding papers for publication in some journals."
+journal = "Conference officers will select outstanding papers for publication in some journals."
 
 [[cfp]]
 file = "cfp/SERA-2024-extended.txt"

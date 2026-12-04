@@ -16,6 +16,7 @@ notification = [2025-03-21]
 [proceedings]
 publisher = "IEEE Conference Publishing Services"
 license = "pay"
+doi = "10.1109/SERA65747.2025"
 
 [review]
 award = "Best Paper Award and Best Student Paper Awards."

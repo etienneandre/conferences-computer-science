@@ -1,0 +1,128 @@
+25th International Conference on Software Engineering Research, Management and Applications, Co-located with AIML 2027, BCD 2027, and ICIS 2027
+
+May 26–28, 2027, University of Nevada, Las Vegas, USA
+
+Hybrid conference: in-person and online participation
+SERA website: https://acisinternational.org/conferences/sera-2027/
+Submission portal: https://easychair.org/conferences/?conf=sera2027
+Contact: acis.sera@acisinternational.org<mailto:acis.sera@acisinternational.org>
+INVITATION: We invite researchers, practitioners, educators, students, and industry professionals to submit original research to SERA 2027 and its three co-located IEEE/ACIS conferences. The conferences provide a shared international forum for presenting new research, exchanging ideas, discussing practical challenges, and building collaborations across software engineering, artificial intelligence, data-intensive computing, and computer and information science.
+PARTICIPATING CONFERENCES AND TOPICS
+SERA 2027: 25th International Conference on Software Engineering Research, Management and Applications
+Topics include:
+
+  *
+Software Engineering Foundations
+  *
+AI and Intelligent Software Engineering
+  *
+Security, Privacy, and Sustainability
+  *
+Software Systems and Emerging Applications
+  *
+Data, Algorithms, and Emerging Technologies
+
+Website: https://acisinternational.org/conferences/sera-2027/
+AIML 2027: 1st International Conference on Artificial Intelligence and Machine Learning
+Topics include:
+
+  *
+AI and Machine Learning Foundations
+  *
+Generative AI and Foundation Models
+  *
+Perception, Language, and Knowledge Intelligence
+  *
+Agentic AI, Robotics, and Autonomous Systems
+  *
+Trustworthy, Human-Centered, and Efficient AI
+  *
+AI Data, Evaluation, and Applications
+
+Website: https://acisinternational.org/conferences/aiml-2027/
+BCD 2027: 10th International Conference on Big Data, Cloud Computing, and Data Science
+Topics include:
+
+  *
+Big Data and Data Analytics
+  *
+Cloud, Edge, and Distributed Computing
+  *
+Artificial Intelligence and Machine Learning
+  *
+Data Science and Applications
+  *
+Security, Privacy, and Resilience
+
+Website: https://acisinternational.org/conferences/bcd-2027/
+ICIS 2027: 28th International Conference on Computer and Information Science
+Topics include:
+
+  *
+Computer Systems, Architecture, and Networks
+  *
+Intelligent Systems
+  *
+Programming Languages, Algorithms, and Foundations
+  *
+Data, Information, and Web Technologies
+  *
+Human-Centered and Intelligent Computing
+  *
+Information Systems, Security, and Digital Society
+  *
+Emerging and Interdisciplinary Computing
+  *
+Medical, Biomedical, and Healthcare Computing
+
+Website: https://acisinternational.org/conferences/icis-2027/
+IMPORTANT DATES
+
+  *
+Special session proposals: January 12, 2027
+  *
+Full paper submissions: February 26, 2027
+  *
+Acceptance notifications: April 5, 2027
+  *
+Camera-ready papers and registration: April 19, 2027
+  *
+Conference: May 26–28, 2027
+
+SUBMISSION INFORMATION
+Submission types include full papers, short papers, and invited special-session papers.
+
+  *
+Papers must use the IEEE conference template without changing the required margins or font sizes.
+  *
+Full papers may be up to 8 pages, including references.
+  *
+Short papers may be up to 4 pages, including references.
+  *
+Submissions must be original and may not be under review by another journal or refereed conference.
+  *
+Authors should select the conference that best matches their paper's primary research contribution.
+  *
+Place the appropriate identifier before the paper title: SERA2027:, AIML2027:, BCD2027:, or ICIS2027:.
+
+Submit through EasyChair:
+https://easychair.org/conferences/?conf=sera2027
+PUBLICATION AND AWARDS
+The conference proceedings will be published by IEEE Conference Publishing Services and submitted for indexing in EI, INSPEC, and DBLP.
+Outstanding papers may be invited for extended publication in:
+
+  *
+International Journal of Networked and Distributed Computing, Springer
+  *
+International Journal of Software Innovation, IGI Global
+  *
+International Journal of Big Data Intelligence and Applications, IGI Global
+  *
+Studies in Computational Intelligence, Springer
+
+Conference officers will select papers for the Best Paper Award. To qualify, the paper must be presented at the conference.
+
+We look forward to welcoming you to Las Vegas or online.
+Please share this call for papers with colleagues, researchers, students, and others who may be interested.
+SERA 2027 and Co-Located Conferences Organizing Committee
+IEEE/ACIS: https://acisinternational.org/conferences/sera-2027/

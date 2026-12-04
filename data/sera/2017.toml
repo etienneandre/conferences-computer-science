@@ -19,4 +19,5 @@ publisher = "IEEE Conference Publishing Services"
 license = "pay"
 
 [extra]
-notes = "SERA 2017 Proceedings will be published by CPS and will be submitted to be indexed by EI, INSPEC, and DBLP. Conference officers will select outstanding papers for possible publication in several journals. SERA 2015 cancelled due to security concerns in Tunisia."
+journal = "Conference officers will select outstanding papers for possible publication in several journals."
+notes = "SERA 2017 Proceedings will be published by CPS and will be submitted to be indexed by EI, INSPEC, and DBLP."

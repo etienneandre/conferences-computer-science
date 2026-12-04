@@ -1,0 +1,39 @@
+edition = 24
+title   = "24th IEEE/ACIS International Conference on Software Engineering Research, Management and Applications"
+url     = "https://acisinternational.org/conferences/sera-2026/"
+
+[event]
+start  = 2026-05-27
+end    = 2026-05-29
+city   = "Towson, Maryland, USA"
+venue  = "Towson University"
+hybrid = true
+
+[submission]
+format = "8 pages IEEE (full) / 4 pages (short), including references"
+
+[[submission.round]]
+name         = "First round"
+paper        = [2026-03-14]
+notification = [2026-04-04]
+camera_ready = [2026-04-25]
+
+[[submission.round]]
+name         = "Second round"
+paper        = [2026-03-31]
+notification = [2026-04-15]
+camera_ready = [2026-04-25]
+
+[review]
+speakers = ["Tokuro Matsuo", "Simon Xu"]
+
+[review.gender.speakers]
+men   = 2
+women = 0
+
+[proceedings]
+publisher = "IEEE Conference Publishing Services"
+license   = "pay"
+
+[extra]
+journal = "Conference officers will select outstanding papers for publication in four journals."

@@ -1,0 +1,36 @@
+edition = 25
+title   = "25th IEEE/ACIS International Conference on Software Engineering Research, Management and Applications"
+url     = "https://acisinternational.org/conferences/sera-2027/"
+
+[event]
+start  = 2027-05-26
+end    = 2027-05-28
+city   = "Las Vegas, Nevada, USA"
+venue  = "University of Nevada, Las Vegas (UNLV)"
+hybrid = true
+
+[submission]
+format       = "8 pages IEEE (full) / 4 pages (short), including references"
+paper        = [2027-02-26]
+notification = [2027-04-05]
+camera_ready = [2027-04-19]
+
+[proceedings]
+publisher = "IEEE Conference Publishing Services"
+license   = "pay"
+
+[review]
+blind  = "double"
+award  = "Best Paper Award."
+
+[extra]
+journal = "Conference officers will select outstanding papers for publication in four journals."
+
+[[cfp]]
+file = "cfp/SERA-2027.txt"
+stage = "initial"
+retrieved = 2026-11-13
+
+[[cfp]]
+file = "cfp/SERA-2027.pdf"
+stage = "initial"

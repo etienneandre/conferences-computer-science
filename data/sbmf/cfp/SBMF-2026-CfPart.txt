@@ -1,0 +1,9 @@
+We are pleased to invite you to the 29th Brazilian Symposium on Formal Methods (SBMF 2026) held in Rio de Janeiro, from December 1-4, 2026. Preceding SBMF will be the Brazilian Workshop on Logic (WBL 2026), also in Rio de Janeiro on December 1st.
+
+This year, SBMF offers a rich program, including technical sessions, talks by Prof. Ana Cavalcanti from the University of York and Antonio Filieri from AWS/Imperial College London. We will also have a special session featuring representatives from the formal methods industry.
+
+Please visit the conference website: https://sbmf2026.github.io/ for details on the SBMF program and registration information.
+
+We look forward to welcoming you to Rio de Janeiro!
+
+Hermann Haeusler, Genaína Rodrigues and Pedro Ribeiro.

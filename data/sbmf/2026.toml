@@ -22,7 +22,11 @@ license = "pay-profit"
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+
+chairs = ["Genaína Nunes Rodrigues", "Pedro Ribeiro"]
+speakers = ["Ana Cavalcanti", "Antonio Filieri"]
+
 [review.gender.chairs]
 women = 1
 men   = 1
@@ -41,3 +45,8 @@ stage = "initial"
 [[cfp]]
 file = "cfp/SBMF-2026-2026-08-03.txt"
 stage = "extended"
+
+[[cfp]]
+file = "cfp/SBMF-2026-CfPart.txt"
+kind = "participation"
+retrieved = 2026-11-13
