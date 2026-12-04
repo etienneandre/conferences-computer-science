@@ -1,0 +1,35 @@
+edition = 36
+title   = "36th Annual Symposium on Logic-Based Program Synthesis and Transformation"
+url     = "https://icfp26.sigplan.org/home/lopstr-ppdp-2026"
+
+[event]
+start          = 2026-08-27
+end            = 2026-08-29
+city           = "Indianapolis, Indiana, USA"
+venue          = "Indiana University Indianapolis"
+colocated_with = ["icfp/2026"]
+
+[submission]
+tz           = "AoE"
+format       = "15 pages Springer + references (long) / 8 pages + references (short) / 10 pages (system description)"
+abstract     = [2026-05-20]
+paper        = [2026-05-30, 2026-05-31]
+notification = [2026-06-26, 2026-07-03]
+camera_ready = [2026-07-08, 2026-07-24]
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+
+[review]
+award    = "There will be an award of EUR 1000 for the best paper LOPSTR+PPDP 2026, sponsored by Springer Nature"
+chairs   = ["William E. Byrd", "Theresa Swift"]
+speakers = ["Zoe Paraskevopoulou", "Stephanie Weirich", "Amr Sabry"]
+
+[review.gender.chairs]
+men   = 1
+women = 1
+
+[review.gender.speakers]
+men   = 1
+women = 2

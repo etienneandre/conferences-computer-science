@@ -4,7 +4,19 @@ acronym = "LOPSTR"
 name = "International Symposium on Logic-Based Program Synthesis and Transformation"
 
 [core]
-rank = "B"  # TODO: verify
+id = "1397"
+
+[[core.history]]
+from = 2008
+rank = "B"
+
+[[core.history]]
+from = 2023
+rank = "C"
+
+
+[links]
+dblp = "lopstr"
 
 [legacy]
 # TODO: extract — cross-year prose kept once, verbatim.
