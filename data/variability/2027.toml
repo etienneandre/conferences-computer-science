@@ -1,0 +1,46 @@
+edition = 2
+title   = "2nd International Conference on Software and Systems Reuse, Product Lines, and Configuration"
+url     = "https://conf.researchr.org/home/variability-2027"
+
+[event]
+start = 2027-09-28
+end   = 2027-10-02
+city  = "Budapest, Hungary"
+venue = "Danubius Hotel Helia"
+
+[submission]
+tz     = "AoE"
+format = "18 pages LNCS (full) / 6-8 pages (short), excluding references"
+
+[[submission.round]]
+name         = "Round 1"
+paper        = [2027-01-07]
+notification = [2027-03-01]
+camera_ready = [2027-04-01]
+
+[[submission.round]]
+name         = "Round 2"
+paper        = [2027-04-02]
+notification = [2027-06-01]
+camera_ready = [2027-07-15]
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+
+[review]
+blind  = "double"
+chairs = ["Nelly Bencomo", "Ferruccio Damiani"]
+
+[review.gender.chairs]
+men   = 1
+women = 1
+
+[extra]
+colocated   = "Co-located with MODELS 2027."
+journal = "Special section of the International Journal on Software and System Modeling (SoSyM)."
+
+[[cfp]]
+file = "cfp/VARIABILITY-2027.txt"
+stage = "initial"
+retrieved = 2026-12-09

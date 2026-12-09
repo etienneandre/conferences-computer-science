@@ -1,0 +1,67 @@
+edition = 1
+title   = "1st International Conference on Software and Systems Reuse, Product Lines, and Configuration"
+url     = "https://conf.researchr.org/home/variability-2026"
+
+[event]
+start = 2026-09-29
+end   = 2026-10-02
+city  = "Limassol, Cyprus"
+venue = "St. Raphael Resort and Marina"
+
+[submission]
+tz     = "AoE"
+format = "18 pages LNCS excluding references (full) / 6-8 pages excluding references (short)"
+
+[[submission.round]]
+name         = "Round 1"
+paper        = [2025-12-04, 2025-12-11]
+notification = [2026-02-16]
+camera_ready = [2026-04-01]
+
+[[submission.round]]
+name         = "Round 2"
+paper        = [2026-04-02, 2026-04-10]
+notification = [2026-06-01]
+camera_ready = [2026-07-15]
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit" # NOTE: unclear, proceedings seem to be available as of December 2026
+doi = ["10.1007/978-3-032-40763-4", "10.1007/978-3-032-40421-3"]
+
+[review]
+blind    = "double"
+award    = "Best research paper and best artifact paper awards (sponsored by Springer)."
+chairs   = ["Thorsten Berger", "Ina Schaefer"]
+speakers = ["Jean-Marc Jézéquel", "Sigrid Eldh"]
+
+[review.gender.chairs]
+men   = 1
+women = 1
+
+[review.gender.speakers]
+men   = 1
+women = 1
+
+[stats]
+submitted = 115
+note      = "115 submissions over 8 tracks; acceptances known only for the research and industry tracks."
+
+[[stats.track]]
+name      = "research"
+submitted = 63
+accepted  = 24
+
+[[stats.track]]
+name      = "industry"
+submitted = 4
+accepted  = 2
+
+[extra]
+notes = "First edition, merging SPLC, VaMoS and ICSR. Industry track, journal-first, workshops, doctoral symposium and showcases also run."
+journal = " Selected accepted papers will be invited to submit extended versions with at least 30% additional and original material, to be published in a special issue in a reputable Software Engineering journal (currently under negotiation)."
+
+[[cfp]]
+file = "cfp/VARIABILITY-2026.txt"
+stage = "initial"
+retrieved = 2026-12-09

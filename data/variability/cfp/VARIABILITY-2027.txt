@@ -1,0 +1,29 @@
+Call For Papers
+
+VARIABILITY invites high-quality contributions from researchers and practitioners in software engineering, systems engineering, and related disciplines focusing on a broad spectrum of methods, concepts, and tools for variability.
+Paper Types & Topics
+The general topics and the special theme for 2027 are detailed in the About tab. VARIABILITY 2027 welcomes two types of papers:
+
+    Full Papers (up to 18 pages excluding references): Research papers must present original, unpublished work with validated results through empirical evaluation, formal analysis, or implementation-based experiments. Submissions must clearly articulate the problem, its relevance, the proposed contribution, and the validation results.
+    Short Papers (6–8 pages excluding references): Short papers present early-stage research, novel ideas, or conceptual proposals that are not yet fully developed or validated but offer promising directions. These papers should articulate the vision, motivation, and potential impact.
+
+Submission Process
+
+All papers must be original and must not be under review elsewhere. Submissions follow a double-anonymous review process, in which authors are not identified to reviewers and reviewers are not identified to authors. Authors must therefore make every effort to comply with the double-anonymous policy. In particular:
+
+    Authors' names must not be mentioned in the submission.
+    All references to the authors' previous work should be in the third person.
+    Authors may upload preprints to arXiv or similar sites, but should not indicate that the manuscript was submitted to VARIABILITY 2027.
+    If data is made available to the program committee (via supplemental material or a link to a repository), it must not reveal the identity of the authors.
+
+Papers must be submitted electronically in PDF format through the VARIABILITY 2027 EasyChair submission site: https://easychair.org/conferences/?conf=variability2027.
+Formatting
+
+Accepted papers will appear in the VARIABILITY 2027 Proceedings, published as a Springer LNCS volume. Papers must use the Springer LNCS template. Springer also provides author guidelines that should be consulted for further details.
+Review Process & Evaluation Criteria
+
+Submissions will be reviewed by at least three experts and evaluated based on their novelty, relevance, rigor, transparency, and presentation.
+
+VARIABILITY 2027 will award the best research paper and the best artifact paper. Springer will sponsor the best paper award with an overall amount of €1000.
+
+Selected accepted papers will be invited to submit extended versions with at least 30% additional and original material, to be considered for publication in a special section of the International Journal on Software and System Modeling (SoSyM) .

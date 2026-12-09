@@ -1,0 +1,8 @@
+acronym      = "VARIABILITY"
+name         = "International Conference on Software and Systems Reuse, Product Lines, and Configuration"
+frequency    = "Annual"
+homepage     = "https://conf.researchr.org/home/variability-2026"
+predecessors = ["splc"]  # TODO: also merges VaMoS and ICSR (no series in the repo yet)
+
+[core]
+rank = "absent"
