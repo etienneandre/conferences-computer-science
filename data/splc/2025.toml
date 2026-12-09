@@ -2,7 +2,6 @@
 edition = 29
 title = "29th ACM International Systems and Software Product Line Conference"
 url = "https://2025.splc.net/"
-defunct = 2025
 
 [event]
 start = 2025-09-01

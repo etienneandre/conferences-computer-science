@@ -2,6 +2,7 @@
 # Review: complete_since is unset, meaning coverage is unknown.
 acronym = "SPLC"
 name = "ACM International Systems and Software Product Line Conference"
+defunct = 2025
 
 [core]
 id = "2282"
