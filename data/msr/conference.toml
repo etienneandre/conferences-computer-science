@@ -3,9 +3,11 @@
 acronym = "MSR"
 name = "15e colloque sur la Modélisation des Systèmes Réactifs"
 frequency = "Every 2 years."
+scope = "national"
+languages = ["fr", "en"]
 
 [core]
-rank = "absent"  # TODO: verify
+rank = "absent"
 
 [legacy]
 # TODO: extract — cross-year prose kept once, verbatim.

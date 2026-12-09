@@ -4,6 +4,8 @@ acronym = "FSFMA"
 name = "French Singaporean Workshop in Formal Methods and Applications"
 workshop = true
 defunct = 2014
+scope = "regional"
+languages = ["en"]
 
 [links]
 dblp = "fsfma"
