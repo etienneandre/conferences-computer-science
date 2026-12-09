@@ -12,6 +12,7 @@ online = true
 format = "12 pages ACM + references (full) / 7 pages (short)"
 abstract = [2021-04-16]
 paper = [2021-04-23]
+extensions = false
 notification = [2021-06-04]
 
 [proceedings]
@@ -19,10 +20,9 @@ publisher = "ACM"
 license = "acm"
 
 [review]
-artifact = true
-
-[extra]
-notes = "There will be two best paper awards. Optional artifact evaluation."
+award = "There will be two best paper awards."
+artifact = "Optional artifact evaluation."
+blind = "single"
 
 [[cfp]]
 file = "cfp/SPLC-2021.txt"

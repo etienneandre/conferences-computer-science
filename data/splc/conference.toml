@@ -4,11 +4,15 @@ acronym = "SPLC"
 name = "ACM International Systems and Software Product Line Conference"
 
 [core]
-rank = "absent"  # TODO: verify
+id = "2282"
+
+[[core.history]]
+from = 2008
+rank = "absent"
+
+[[core.history]]
+from = 2021
+rank = "B"
 
 [links]
 twitter = "splcconf"
-
-[legacy]
-# TODO: extract — cross-year prose kept once, verbatim.
-notes = "Deadline extension: 14 days (2025)"

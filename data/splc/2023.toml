@@ -19,10 +19,11 @@ publisher = "ACM"
 license = "acm"
 
 [review]
-artifact = true
+artifact = "Optional artifact evaluation."
+award = "There will be two best paper awards."
 
 [extra]
-notes = "There will be two best paper awards. Optional artifact evaluation. Also journal-first, demo papers, doctoral symposium…."
+notes = "Also journal-first, demo papers, doctoral symposium…."
 
 [[cfp]]
 file = "cfp/SPLC-2023.txt"

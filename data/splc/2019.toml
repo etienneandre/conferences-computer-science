@@ -18,8 +18,8 @@ notification = [2019-05-14]
 publisher = "ACM"
 license = "acm"
 
-[extra]
-notes = "There will be two best paper awards each endowed by 500€"
+[review]
+award = "There will be two best paper awards each endowed by 500€"
 
 [[cfp]]
 file = "cfp/SPLC-2019.txt"

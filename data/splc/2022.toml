@@ -20,11 +20,11 @@ license = "acm"
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
-artifact = true
+artifact = "Optional artifact evaluation."
 award = "There will be two best paper awards."
 
 [extra]
-notes = "There will be two best paper awards. Optional artifact evaluation. Negotiating a special issue with a top-tier journal."
+journal = "Negotiating a special issue with a top-tier journal."
 
 [[cfp]]
 file = "cfp/SPLC-2022.txt"
