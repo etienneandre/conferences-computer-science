@@ -1,0 +1,16 @@
+acronym  = "RAMiCS"
+name     = "International Conference on Relational and Algebraic Methods in Computer Science"
+homepage = "https://ramics-conf.github.io/"
+
+[core]
+id = "1189"
+
+[[core.history]]
+from = 2010
+rank = "C"
+
+[links]
+dblp = "RelMiCS"
+
+[legacy]
+notes = "RAMiCS has been taking place since 1994, first under the acronym of RelMiCS (`Relational Methods in Computer Science`) and, after uniting with the AKA conferences (`Applications of Kleene Algebra`) as RAMiCS since 2009."

@@ -1,0 +1,40 @@
+edition = 23
+title   = "23rd International Conference on Relational and Algebraic Methods in Computer Science"
+url     = "https://ramics-conf.github.io/2027"
+
+[event]
+start = 2027-08-16
+end   = 2027-08-20
+city  = "Hoedspruit, South Africa"
+venue = "Wits Rural Facility"
+
+[submission]
+tz           = "AoE"
+format       = "16 pages LNCS, excluding references and the AI disclosure"
+abstract     = [2027-01-08]
+paper        = [2027-01-22]
+notification = [2027-03-26]
+camera_ready = [2027-04-23]
+ai           = "disclose"
+ai_results   = "disclose"
+ai_note      = "Disclosure must describe specific uses in detail and does not count toward the page limit. Contributions are expected to result mostly from human action; the PC may take AI use into account when assessing novelty."
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+
+[review]
+chairs = ["Andrew Craig", "Roland Glück", "Evgenia Ternovska"]
+ai     = "no-upload"
+
+[review.gender.chairs]
+men   = 2
+women = 1
+
+[extra]
+journal = "Special issue planned with extended versions of selected best papers."
+
+[[cfp]]
+file = "cfp/RAMiCS-2027.txt"
+stage = "initial"
+retrieved = 2026-11-27

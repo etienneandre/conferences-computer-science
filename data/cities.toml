@@ -1103,6 +1103,13 @@ lat = 10.8231
 lon = 106.6297
 continent = "AS"
 
+["Hoedspruit, South Africa"]
+country = "ZA"
+display = "Hoedspruit"
+lat = -24.3559
+lon = 30.9667
+continent = "AF"
+
 ["Iași, Romania"]
 country = "RO"
 display = "Iași"
