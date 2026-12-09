@@ -16,12 +16,28 @@ notification = [2023-06-16, 2023-06-20]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+doi       = "10.1007/978-3-031-43366-5"
+editors   = ["Birgit Milius", "Simon Collart-Dutilleul", "Thierry Lecomte"]
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+chairs   = ["Simon Collart-Dutilleul", "Thierry Lecomte", "Birgit Milius"]
+speakers = ["Lydia Kaiser", "Andreas Freese", "Aryldo Russo"]
+
+[review.gender.chairs]
+men   = 2
+women = 1
+
+[review.gender.speakers]
+men   = 2
+women = 1
+
+[stats]
+submitted = 29
+accepted  = 13
 
 [[cfp]]
 file = "cfp/RSSRail-2023.txt"

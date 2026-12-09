@@ -16,12 +16,28 @@ notification = [2022-02-01]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+doi       = "10.1007/978-3-031-05814-1"
+editors   = ["Simon Collart-Dutilleul", "Anne E. Haxthausen", "Thierry Lecomte"]
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+chairs   = ["Simon Collart-Dutilleul", "Anne E. Haxthausen", "Thierry Lecomte"]
+speakers = ["Frédéric Henon", "Juliette Marais"]
+
+[review.gender.chairs]
+men   = 2
+women = 1
+
+[review.gender.speakers]
+men   = 1
+women = 1
+
+[stats]
+submitted = 31
+accepted  = 16
 
 [extra]
 notes = "2021 edition postponed to 2022 (proceedings of 2021 published in a special issue)"

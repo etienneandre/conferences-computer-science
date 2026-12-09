@@ -10,18 +10,34 @@ city = "Lille, France"
 
 [submission]
 format = "16 pages LNCS (regular) / 10 pages (industrial report / PhD student)"
-abstract = [2019-01-05]
-paper = [2019-01-11]
+abstract = [2019-01-05,2019-01-12]
+paper = [2019-01-11,2019-01-18]
 notification = [2019-02-20]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+doi       = "10.1007/978-3-030-18744-6"
+editors   = ["Simon Collart-Dutilleul", "Thierry Lecomte", "Alexander Romanovsky"]
 
 [review]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+chairs   = ["Simon Collart-Dutilleul", "Thierry Lecomte", "Alexander Romanovsky"]
+speakers = ["Airy Magnien", "Alessandro Fantechi", "Cédric Blin"]
+
+[review.gender.chairs]
+men   = 3
+women = 0
+
+[review.gender.speakers]
+men   = 3
+women = 0
+
+[stats]
+submitted = 38
+accepted  = 18
 
 [[cfp]]
 file = "cfp/RSSRail-2019.txt"

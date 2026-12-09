@@ -1,0 +1,37 @@
+edition = 1
+title   = "1st International Conference on Reliability, Safety and Security of Railway Systems: Modelling, Analysis, Verification and Certification"
+url     = "https://conferences.ncl.ac.uk/rssrail2016/"
+
+[event]
+start = 2016-06-28
+end   = 2016-06-30
+city  = "Paris, France"
+venue = "Espace du Centenaire, Maison de la RATP"
+
+[submission]
+abstract     = [2016-01-20]
+paper        = [2016-01-25]
+notification = [2016-02-22]
+camera_ready = [2016-03-23]
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+doi       = "10.1007/978-3-319-33951-1"
+editors   = ["Thierry Lecomte", "Ralf Pinger", "Alexander Romanovsky"]
+
+[review]
+chairs   = ["Thierry Lecomte", "Ralf Pinger", "Alexander Romanovsky"]
+speakers = ["Robin Bloomfield", "Denis Sabatier", "Jan Peleska", "Claude Andlauer"]
+
+[review.gender.chairs]
+men   = 3
+women = 0
+
+[review.gender.speakers]
+men   = 4
+women = 0
+
+[stats]
+submitted = 36
+accepted  = 15 # NOTE: These include nine technical papers, three industrial experience reports, and three PhD students’ papers.

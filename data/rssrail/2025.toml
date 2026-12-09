@@ -17,13 +17,52 @@ notification = [2025-07-18, 2025-08-08]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+doi       = "10.1007/978-3-032-10762-6"
+editors   = ["Maurice H. ter Beek", "Simon Collart-Dutilleul", "Thierry Lecomte"]
 
 [review]
 gender_balance = "mixed"
-award = "Best Student Paper Award."
-rebuttal = false  # NOTE: because absent from the call
-artifact = false  # NOTE: because absent from the call
+award          = "Best Student Paper Award."
+rebuttal       = false  # NOTE: because absent from the call
+artifact       = false  # NOTE: because absent from the call
+chairs         = ["Maurice H. ter Beek", "Simon Collart-Dutilleul", "Thierry Lecomte"]
+speakers       = ["Marion Berbineau", "Alessio Ferrari", "Peter Tummeltshammer"]
+
+[review.gender.chairs]
+men   = 3
+women = 0
+
+[review.gender.speakers]
+men   = 2
+women = 1
+
+[stats]
+
+[[stats.track]]
+name      = "regular"
+submitted = 18
+accepted  = 12
+
+[[stats.track]]
+name      = "short"
+submitted = 10
+accepted  = 5
+
+[[stats.track]]
+name      = "journal-first"
+submitted = 4
+accepted  = 4
+
+[[stats.track]]
+name      = "tutorial"
+submitted = 2
+accepted  = 2
+
+[[stats.track]]
+name      = "poster"
+submitted = 5
+accepted  = 4
 
 [extra]
 journal = "As for previous editions, one or more special issues are planned for extended versions of selected papers from RSSRail 2025."

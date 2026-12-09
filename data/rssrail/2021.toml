@@ -2,6 +2,7 @@
 edition = 4
 title = "4th International Conference on Reliability, Safety and Security of Railway Systems: Modelling, Analysis, Verification and Certification"
 url = "https://rssrail2021.univ-gustave-eiffel.fr/"
+status = "cancelled"
 
 [event]
 start = 2021-11-15
