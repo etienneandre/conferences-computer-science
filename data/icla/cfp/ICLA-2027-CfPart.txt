@@ -1,0 +1,48 @@
+Call for Participation: ICLA 2027
+and workshops
+
+==========================================
+
+QUICK LINKS:
+
+Website: https://conf.researchr.org/home/icla-2027
+
+Registration: https://conf.researchr.org/attending/icla-2027/registration
+
+Early-bird registration deadline: 15 December 2026
+
+==========================================
+
+ABOUT ICLA 2027:
+
+ICLA 2027 is the 12th biennial Indian Conference on Logic and its Applications, organised by ALI, the Association for Logic in India. It is a forum for presenting original results in logic and its applications, bringing together researchers from mathematics, computer science, philosophical logic, philosophy, linguistics and cognitive science. As is traditional for ICLA, the scope of the conference includes systems of logic in the Indian tradition and the history of logic.
+
+ICLA 2027 will be held at the Indian Institute of Science (IISc), Bangalore, from 6 to 8 January 2027, as an in-person event.
+
+==========================================
+
+INVITED SPEAKERS:
+
+Anuj Dawar (University of Cambridge)
+Andreas Herzig (CNRS & IRIT, Toulouse)
+Hannes Leitgeb (LMU Munich)
+Angelo Montanari (University of Udine)
+Greg Restall (University of St Andrews)
+
+==========================================
+
+WORKSHOPS:
+
+Both workshops will be held at IISc Bangalore.
+
+GOSSIP 2027
+Date: 5 January 2027
+https://padmanabha-anantha.github.io/website/gossip-2027.html
+
+Logic and AI
+Date: 9 January 2027
+https://levinhornischer.github.io/LogicAI-2027-workshop/
+
+==========================================
+
+We look forward to welcoming you at IISc Bangalore in January.

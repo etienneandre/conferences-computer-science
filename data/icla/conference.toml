@@ -4,9 +4,13 @@ acronym = "ICLA"
 name = "Indian Conference on Logic and its Applications"
 scope = "national"
 languages = ["en"]
+frequency = "Every two years"
 
 [core]
 rank = "absent"
 
 [links]
 dblp = "icla"
+
+[legacy]
+notes = "In 2011, some papers were accepted for presentation but not in proceedings."
