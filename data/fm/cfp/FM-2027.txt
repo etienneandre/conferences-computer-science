@@ -1,0 +1,147 @@
+# First Call for Papers — FM 2027
+
+28th International Symposium on Formal Methods
+Athens, Greece
+18-22 October 2027
+
+FM 2027 is the 28th edition of the International Symposium on Formal Methods, a series of symposia organized by Formal Methods Europe — an independent association whose aim is to stimulate the use of, and research on, formal methods for software development. 
+
+The FM symposia have been successful in bringing together researchers and industrial users around a program of original papers covering new research and industrial experiences, workshops, tutorials, reports on tools, projects, and ongoing doctoral research. FM 2027 will be both an occasion to celebrate and a platform for enthusiastic formal methods researchers and practitioners from a diversity of backgrounds to exchange their ideas and share their experiences.
+
+The FM 2027 proceedings will  be published by Springer in the LNCS series, with gold open access.
+
+See https://conf.researchr.org/home/fm-2027 for further details.
+
+## Important dates
+
+Abstract submission: Thursday 8th April 2027 AoE
+Full paper submission: Thursday 15th April 2027 AoE
+Paper notification: Thursday 1st July 2027 AoE
+Camera-ready submission: Thursday 29th July 2027 AoE
+Conference: w/c 18th October 2027
+
+## Topics of Interest
+
+FM 2027 will highlight the development and application of formal methods in a wide range of domains, including trustworthy AI, computer-based systems, systems-of-systems, cyber-physical systems, security, human-computer interaction, manufacturing, sustainability, energy, transport, smart cities, smart contracts in blockchain, healthcare and biology. We particularly welcome papers on techniques, tools, and experiences in interdisciplinary settings. We also welcome papers on experiences of applying formal methods in industrial settings, and on the design and validation of formal method tools.
+
+The topics of interest for FM 2027 include, but are not limited to:
+
+* Theoretical foundations of formal methods: All aspects of theory related to specification, verification, refinement, and static and dynamic analysis. The authors are encouraged to explain how their results contribute to the solution of practical problems with formal methods or tools.
+
+* Formal methods in practice: industrial applications of formal methods, experience with formal methods in industry, tool usage reports, experiments with challenge problems. The authors are encouraged to explain how formal methods overcame problems, led to improved designs, or provided new insights.
+
+* Tools for formal methods: Advances in automated verification, model checking, and testing with formal methods, tools integration, environments for formal methods, and experimental validation of tools. The authors are encouraged to demonstrate empirically that the new tool or environment advances the state of the art.
+
+* Formal methods in software and systems engineering: Development processes with formal methods, usage guidelines for formal methods, and method integration. The authors are encouraged to evaluate process innovations with respect to qualitative or quantitative improvements. Empirical studies and evaluations are also solicited.
+
+* Interdisciplinary formal methods: Techniques, tools, and experiences demonstrating the use of formal methods in interdisciplinary settings. The authors are encouraged to highlight how formal techniques provide new insights or improvements when combined with principles and methods from other disciplines.
+
+We are particularly interested in submissions that apply formal methods to autonomous systems, including AI and non-AI-based perception, decision, and control algorithms, compilers, middleware, operating systems, virtual machines, communication protocols, and hardware. 
+
+## Symposium tracks
+
+FM 2027 features a Research Track, a Tests and Proofs (TAP) Track, and a Tutorials Track, alongside a doctoral symposium and an industry day.
+
+### Research Track 
+
+The Research Track solicits papers describing original, high-impact  research, mature tools, case studies and tool demonstrations on all topics relevant to the symposium. The track aims to foster new collaborations and advance the state of the art and the state of practice in formal methods and their tools and applications. Submissions should describe original work, not published or submitted elsewhere, in Springer LNCS format, and written in English. 
+
+### TAP Track 
+
+Research in verification has seen an increase in heterogeneous techniques and a synergy between the traditionally distinct areas of dynamic and static analysis. There is growing awareness that dynamic techniques such as testing and static techniques such as proving are complementary rather than mutually exclusive. The TAP track solicits high-quality, original research on the interplay between dynamic techniques (e.g., testing and runtime verification) and formal verification (e.g., proving, model checking, and abstract interpretation). The track aims to foster new collaborations and advance the state of the art in creating reliable and secure software and systems. Submissions should describe original work, not published or submitted elsewhere, in Springer LNCS format, and written in English.
+
+### Tutorials Track
+
+This track solicits tutorials on established formal methods, tools and applications, aimed to provide a valuable platform for participants to discuss technical challenges, exchange research concepts, explore educational strategies, and demonstrate or investigate practical applications. Proposed tutorials should be designed to be broadly accessible and pedagogically oriented, clarifying key concepts, building intuition, and ensuring ease of understanding. They should aim to attract new researchers, serve as bridges to practitioners, and disseminate useful ideas widely. These may be driven by fundamental academic interests, or by needs from specific application domains. Submissions should describe tutorials not published or submitted for publication elsewhere, in Springer LNCS format, and written in English. 
+
+## Types of submissions
+
+The categories of submissions described below are solicited.
+
+* For the Research Track and the TAP Track:
+
+- Regular Papers (max 15 pages, excluding references and appendices): For mature, original research contributions.
+
+- Long Tool Papers (max 15 pages, excluding references and appendices): For presenting mature tools, their theoretical foundations, and empirical evaluations. Papers describing major new versions of tools are allowed, but should explain the significant enhancements made compared to previously published work.
+
+- Case Study Papers (max 15 pages, excluding references and appendices): For in-depth reports on the application of formal methods/TAP techniques to significant, real-world problems. The complete development should be made available at the time of review. The usual criteria for novelty, reproducibility, correctness and the ability for others to build upon the described work apply.
+
+- Short Papers (max 6 pages, excluding references and appendices): For presenting novel but not yet fully mature ideas, or for tool demonstration papers that focus on a tool’s features and usage. A tool demonstration paper need not present the theory behind the tool, but can focus on the tool’s features, how it is used, its evaluation and examples and screenshots illustrating the tool’s use.
+
+* For the Tutorials Track:
+
+- Tutorial Papers (max 25 pages, including references and appendices): There is no minimum length; the tutorial should be as long as necessary to be effective, but should avoid filler. Tutorials that present tools should include links for accessing these tools, and descriptions of how to run them. The paper must provide clear references to the original technical content underpinning the tutorial.
+
+Authors of papers reporting experimental work are strongly encouraged to make their experimental results available for use by the reviewers. Authors of tool and tool demonstration papers should make their tools available for use by the reviewers and are highly encouraged to participate in the artifact evaluation once their paper is accepted.
+
+For the Research Track and TAP Track, appendices that go beyond the maximum page count can be used for additional material such as details on proofs or experiments, but will only be read at the discretion of the reviewers, and will not be included in the proceedings if the paper is accepted. Thus, they should not contain information necessary for the understanding and evaluation of the presented work.
+
+Papers will be accepted or rejected in the category in which they were submitted and will not be moved between categories. At least one author of each accepted paper is expected to present the paper at the conference as a registered participant.
+
+## Double anonymisation
+
+The FM 2027 Research Track and TAP Track will employ a double-anonymised review process for Regular Paper and work-in-progress Short Paper submissions. These submissions must not reveal their authors’ identities. The authors must make every effort to comply with the double-anonymous review process. In particular:
+
+- Authors’ names must be omitted from the submission.
+- All references to the author’s prior work should be in the third person.
+- All experimental results, code and other artifacts referenced in the paper must be made available through anonymised repositories such as https://anonymous.4open.science/.
+- While authors have the right to upload preprints on arXiv or similar sites, they must avoid specifying that the manuscript was submitted to FM 2027. To facilitate double-anonymous reviewing, we recommend authors to title their submissions differently than preprints of the authors on arXiv or similar sites.
+- All communication with the program committee must go through the program committee chairs. Do not contact individual program committee members regarding your submission.
+
+A single-anonymised review process will be used for all other types of submissions from the Research Track and TAP Track (i.e., Long Tool Papers, Case Study Papers, tool demonstration Short Papers) and for submission to the Tutorials Track.
+
+### Guidance for authors on use of AI
+
+Authors are required to declare in a note placed at the end of the main text of the paper and before the references any use of generative AI or LLM systems in the conduct of their research and in the writing of their paper. Whatever the use, the authors remain responsible and accountable for all aspects of the contents of the paper. This guidance is provided *in addition* to any guidance that is provided by our publisher (https://link.springer.com/brands/springer/journal-policies).
+
+### Proceedings
+
+The conference proceedings will be published by Springer in the LNCS series, with gold open access.
+
+### Submissions
+
+Submission link: https://easychair.org/conferences/?conf=fm2027
+
+### Artifact evaluation
+
+Authors of all accepted papers are invited to submit an artifact for evaluation by the FM 2027 Artifact Evaluation Committee after the paper notification. For long tool papers and tool demonstration papers, submission of an artifact is strongly encouraged.
+
+Further information will be provided on the conference website.
+
+### Best Paper Award
+
+At the conference, the PC Chairs will present an award to the authors of the submission selected as the FM 2027 Best Paper.
+
+### Special Issue
+
+Extended versions of selected papers will be invited for publication in the ACM Formal Aspects of Computing Journal.
+
+## Program Committee Chairs
+
+### Research Track
+  
+- Radu Calinescu, University of York, UK
+- Ina Schaefer, Karlsruhe Institute of Technology, Germany
+
+### TAP Track
+
+- Étienne André, Nantes Université, France
+- Corina Păsăreanu, NASA Ames Research Center and Carnegie Mellon University, USA
+
+### Tutorials Track
+
+- Elvinia Riccobene, Università di Milano, Italy
+
+## Collocated Events
+
+In addition to workshops, FM’27  will feature the following collocated events. Their important dates and submission guidelines will be announced later.
+
+### Industry Day
+
+The Industry Day (i-Day) is a forum organised in conjunction with FM and targeting the industrial development and use of formal methods. The objective of i-Day is to bring industry to the symposium, and to foster important discussions about where the state of the art in formal methods is today, seen from an industry point of view.
+
+### Doctoral Symposium
+
+The FM doctoral symposium aims to provide an engaging and informal environment where PhD students can present and discuss their ongoing work, meet other students working in formal methods, and receive feedback and advice from experienced researchers. In addition to short talks followed by open group discussions, the doctoral symposium will also provide opportunities for PhD students to meet senior academics in smaller groups to informally discuss research strategies, career aspects, or any other topic of interest.
+
+########################################################################

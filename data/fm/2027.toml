@@ -6,6 +6,7 @@ url = "https://conf.researchr.org/home/fm-2027"
 start = 2027-10-18
 end   = 2027-10-22
 city = "Athens, Greece"
+venue = "Eugenides Foundation"
 
 [submission]
 format = "Springer 15 pages + references (regular / long tool / case study) / 6 pages (short / tool demo)" # TODO
@@ -23,6 +24,8 @@ blind = "double"
 artifact = "Artifact evaluation."
 award = "Best paper award."
 
+chairs = ["Radu Calinescu", "Ina Schaefer", "Étienne André", "Corina S. Păsăreanu", "Elvinia Riccobene"]
+
 [review.gender.chairs]
 men   = 2
 women = 3
@@ -31,6 +34,7 @@ women = 3
 journal = "Extended versions of selected papers will be invited for publication in a special issue of ACM Formal Methods of Computing Journal."
 notes = "Three tracks: regular, TAP and tutorial. Also a doctoral symposium and industry day."
 
-# [[cfp]]
-# file = "cfp/FM-2026.txt"
-# stage = "initial"
+[[cfp]]
+file = "cfp/FM-2027.txt"
+stage = "initial"
+retrieved = 2026-12-08
