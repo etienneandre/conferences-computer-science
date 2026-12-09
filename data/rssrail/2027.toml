@@ -1,0 +1,36 @@
+edition = 7
+title   = "7th International Conference on Reliability, Safety, and Security of Railway Systems"
+url     = "https://rssrail2027.dzsf.de/WebS/RSSRail2027/EN/home_node.html"
+
+[event]
+start = 2027-06-02
+end   = 2027-06-04
+city  = "Dresden, Germany"
+
+[submission]
+format       = "16 pages LNCS (regular) / 8 pages (short) / 4 pages (journal-first), excluding references"
+abstract     = [2027-02-05]
+paper        = [2027-02-12]
+notification = [2027-03-26]
+camera_ready = [2027-04-11]
+registration = [2027-04-10]
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+
+[review]
+# Conference chairs; no PC chairs named in the call.
+chairs = ["Birgit Jaekel", "Simon Collart-Dutilleul", "Thierry Lecomte"]
+
+[review.gender.chairs]
+men   = 2
+women = 1
+
+[extra]
+notes = "Also tutorial proposals and posters (poster abstracts 2027-03-26, notification 2027-04-10)."
+
+[[cfp]]
+file  = "cfp/RSSRail-2027.txt"
+stage = "initial"
+retrieved = 2026-12-08

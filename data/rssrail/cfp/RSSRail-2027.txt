@@ -1,0 +1,160 @@
+7th International Conference on Reliability, Safety and Security of Railway
+Systems - RSSRail 2027
+June 2-4, 2027
+Dresden, Germany
+https://rssrail2027.dzsf.de/WebS/RSSRail2027/EN/home_node.html
+Call for Papers
+
+RSSRail 2027 brings together leading experts from science, industry, and
+practice in the field of rail systems. The aim of the conference is to discuss
+current challenges and innovations with regard to the reliability, safety, and
+security of railway systems, as well as to promote exchange between research
+and industrial application. At a time of increasing demands on capacity,
+efficiency, and digital connectivity in rail transport, robust methods,
+models, and tools for the development, analysis, and verification of safety-
+and security-critical systems are crucial. RSSRail 2027 addresses this issue
+and provides an interdisciplinary framework for the exchange of the latest
+research results and best practices.
+
+RSSRail 2027 invites original research contributions, industrial experience
+reports, tool demonstrations and case studies addressing the reliability,
+safety, and security of railway systems.
+
+  *
+Safety in development processes and safety management
+  *
+Combined approaches to safety and security
+  *
+System and software safety analysis
+  *
+Formal modelling and verification techniques
+  *
+System reliability
+  *
+Validation according to the standards
+  *
+Safety and security argumentation
+  *
+Fault and intrusion modelling and analysis
+  *
+Evaluation of system capacity, energy consumption, cost and their interplay
+  *
+Tool and model integration, tool chain
+  *
+Domain-specific languages and modelling frameworks
+  *
+Model reuse for reliability, safety and security
+  *
+Modelling for maintenance strategy engineering
+
+All papers must be original and not simultaneously submitted to another
+journal or conference.
+
+The following paper categories are welcome:
+
+Regular papers (limit 16 pages)
+
+  *
+scientific research results of any topic of interest
+  *
+Original, unpublished and not submitted elsewhere
+  *
+Review process on the basis of significance, relevance, correctness,
+originality and clarity
+
+Short papers (limit 8 pages)
+
+  *
+Industrial approaches of any topic of interest
+  *
+Original, unpublished and not submitted elsewhere
+  *
+Review process on the basis of significance, relevance, correctness,
+originality and clarity
+
+Journal-First papers (limit 4 pages)
+
+  *
+Summarising recently published papers in high-quality journals on any topic of
+interest of the conference
+  *
+Decision based on relevance for the conference and expected contribution to
+the conference
+  *
+Published after RSSRail 2025 (November 2025)
+  *
+Completely new research results that have not been and will not be presented
+at a conference before RSSRail 2027
+
+Tutorial proposals (limit 2 pages)
+
+  *
+Describing the topic and intended audience, the plan for conducting the
+tutorial (content/schedule and duration), the background of the presenters and
+the history of the tutorial (first iteration or held before?)
+  *
+Hands-on tutorials preferred
+
+Posters on any topic of interest.
+
+Submission site: https://easychair.org/conferences/?conf=rssrail2027
+Important dates:
+
+Papers/Tutorials
+Abstract submission (papers/tutorials): February 5, 2027
+Paper submission: February 12, 2027
+Notification (papers): March 26, 2027
+Camera-ready version: April 11, 2027
+
+Posters
+Abstract submission: March 26, 2027
+Notification: April 10, 2027
+
+All accepted papers must be presented at the conference. For each accepted
+paper, at least one author must register for the conference by the end of the
+early-bird deadline (April 10, 2027).
+All page limits exclude the references. Appendices may be included, but they
+will only be read by a reviewer at their discretion.
+All submissions of regular and short papers will undergo a peer-review process
+by the international Program Committee.
+
+The conference proceedings will be published by Springer’s LNCS series. Papers
+must be submitted in PDF format and comply with the style templates and
+guidelines of the Springer “Lecture Notes in Computer Science” (LNCS) series:
+https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines
+
+Conference Chairs
+
+  *
+Dr. Birgit Jaekel, DZSF, Germany
+  *
+Simon Collart Dutilleul, Université Gustave Eiffel, France
+  *
+Thierry Lecomte, CLEARSY, France
+
+Steering Committee
+
+  *
+Simon Collart Dutilleul, Université Gustave Eiffel, France (chair)
+  *
+Alessandro Fantechi, University of Florence, Italy
+  *
+Thierry Lecomte, CLEARSY, France
+  *
+Anne Haxthausen, Technical University of Denmark, Denmark
+  *
+Alexander Romanovsky, The Formal Route Ltd., UK
+  *
+Maurice ter Beek, CNR-ISTI, Pisa, Italy
+  *
+Michael Leuschel, University of Düsseldorf, Germany
+
+Organisation Chair
+
+  *
+Madeleine Kerber; DZSF, Germany
+
+Publicity & Web Chair
+
+  *
+Sibylle Bergmann, DZSF, Germany
