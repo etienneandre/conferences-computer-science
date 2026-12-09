@@ -16,3 +16,6 @@ rank = "B"
 
 [links]
 twitter = "splcconf"
+
+[legacy]
+notes = "The SPLC is an international collaboration that has resulted from the merger of two former events: SPLC (which started in 2000 in the USA) and Product Family Engineering (PFE, which started in 1996 in Europe)."
