@@ -1,0 +1,89 @@
+                         CALL FOR PAPERS
+
+                            TASE 2027
+              The 21st International Symposium on
+           Theoretical Aspects of Software Engineering
+
+                   July 28-30, 2027 | Hong Kong
+
+                     https://www.tase2027.org/
+======================================================================
+
+IMPORTANT DATES
+---------------
+
+Abstract registration:  February 19, 2027
+Paper submission:       February 26, 2027
+Conference:             July 28-30, 2027
+
+Submission deadlines are Anywhere on Earth (AoE).
+Notification and camera-ready dates will be announced on the website.
+
+ABOUT TASE 2027
+---------------
+
+TASE brings together academic and industrial researchers working on
+the foundations of software engineering and their practical use.
+
+We invite contributions that develop rigorous approaches to software
+development and assurance, connect theory with engineering practice,
+or demonstrate tools and applications grounded in theoretical results.
+
+TOPICS OF INTEREST
+------------------
+
+Topics include, but are not limited to:
+
+* Abstract interpretation and program analysis
+* Algebraic and co-algebraic specifications
+* Program semantics, logics and calculi
+* Type systems and behavioral typing
+* Language design
+* Model checking, theorem proving and deductive verification
+* Specification and integration of formal methods
+* Runtime verification and monitoring
+* Software testing and quality assurance
+* Software safety, security and reliability
+* Concurrent and distributed systems
+* Embedded, real-time and cyber-physical systems
+* Component-based and model-driven engineering
+* Software architectures, requirements and workflows
+* Cloud computing and service-oriented systems
+* Formal methods, verification and testing for AI systems
+* Foundations and techniques for trustworthy AI
+* AI for formal methods
+* Tools and industrial applications of theoretical results
+
+The topic list is available in the official CFP:
+https://easychair.org/cfp/TASE2027
+
+SUBMISSION GUIDELINES
+---------------------
+
+Papers must be in English and follow the Springer LNCS format.
+
+* Long papers: up to 16 pages, excluding references.
+* Short papers: up to 6 pages, excluding references.
+
+Work must be original, unpublished and not concurrently submitted
+elsewhere. Assessment considers originality, contribution, technical
+and presentation quality, and relevance.
+
+Submit via EasyChair:
+https://easychair.org/conferences/?conf=tase2027
+
+PROCEEDINGS
+-----------
+
+The proceedings will appear in Springer's Lecture Notes in Computer
+Science (LNCS) series.
+
+ORGANISATION
+------------
+
+General Chair:
+  Jin Song Dong, National University of Singapore
+
+Programme Committee Co-Chairs:
+  Yamine Ait Ameur, IRIT/INPT-ENSEEIHT
+  Guangdong Bai, City University of Hong Kong
