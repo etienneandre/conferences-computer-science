@@ -22,12 +22,16 @@ doi       = "10.1109/TASE49443.2020"
 
 [review]
 chairs   = ["Toshiaki Aoki", "Qin Li"]
+speakers = ["Patrick Cousot", "Wang Yi", "Naijun Zhan"]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
 award    = false  # NOTE: because absent from the call
 [review.gender.chairs]
 men   = 1
 women = 1
+[review.gender.speakers]
+men   = 3
+women = 0
 
 [stats]
 submitted = 84

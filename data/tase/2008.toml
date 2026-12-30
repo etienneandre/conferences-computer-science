@@ -1,5 +1,5 @@
 edition = 2
-title   = "2nd IEEE/IFIP International Symposium on Theoretical Aspects of Software Engineering"
+title   = "2nd IEEE International Symposium on Theoretical Aspects of Software Engineering"
 url     = "http://cs.nju.edu.cn/tase08/index.html"
 
 [event]
@@ -20,10 +20,15 @@ doi       = "10.1109/TASE13908.2008"
 
 [review]
 chairs   = ["Jim Davies", "Xuandong Li"]
-speakers = ["Edmund M. Clarke", "Joost-Pieter Katoen"]
+speakers = ["Joost-Pieter Katoen", "Wei Li"]
 [review.gender.chairs]
 men   = 2
 women = 0
 [review.gender.speakers]
 men   = 2
 women = 0
+
+[stats]
+submitted = 238
+accepted  = 39
+

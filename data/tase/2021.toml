@@ -33,6 +33,10 @@ women = 0
 men   = 3
 women = 0
 
+[stats]
+submitted = 59
+accepted  = 24
+
 [extra]
 journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)."
 

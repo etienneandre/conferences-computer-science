@@ -29,3 +29,7 @@ women = 0
 [review.gender.speakers]
 men   = 2
 women = 0
+
+[stats]
+submitted = 62
+accepted  = 28

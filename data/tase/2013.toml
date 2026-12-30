@@ -23,3 +23,7 @@ chairs = ["Hai Wang", "Richard Banach"]
 [review.gender.chairs]
 men   = 2
 women = 0
+
+[stats]
+submitted = 75
+accepted  = 32

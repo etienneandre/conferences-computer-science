@@ -29,3 +29,6 @@ women = 0
 [review.gender.speakers]
 men   = 2
 women = 1
+
+[stats]
+accepted = 19

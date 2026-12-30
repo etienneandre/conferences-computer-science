@@ -20,7 +20,15 @@ license   = "pay"
 doi       = "10.1109/tase16021.2009"
 
 [review]
-chairs = ["Wei-Ngan Chin", "Shengchao Qin"]
+chairs   = ["Wei-Ngan Chin", "Shengchao Qin"]
+speakers = ["Kim G. Larsen", "Zhong Shao", "Jin Song Dong"]
 [review.gender.chairs]
 men   = 2
 women = 0
+[review.gender.speakers]
+men   = 3
+women = 0
+
+[stats]
+submitted = 137
+accepted  = 31

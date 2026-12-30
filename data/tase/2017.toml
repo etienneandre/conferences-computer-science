@@ -21,7 +21,11 @@ license   = "pay"
 doi       = "10.1109/TASE41013.2017"
 
 [review]
+chairs   = ["Frédéric Mallet", "Min Zhang"]
 speakers = ["Jean-Louis Colaço", "Marie-Claude Gaudel", "Patrice Godefroid"]
+[review.gender.chairs]
+men   = 2
+women = 0
 [review.gender.speakers]
 men   = 2
 women = 1

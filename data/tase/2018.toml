@@ -2,6 +2,7 @@
 edition = 12
 title   = "12th International Symposium on Theoretical Aspects of Software Engineering"
 url     = "http://tase2018.jnu.edu.cn"
+url_dead = true
 
 [event]
 start = 2018-08-29
@@ -23,12 +24,16 @@ url       = "https://ieeexplore.ieee.org/xpl/conhome/8558619/proceeding"
 
 [review]
 chairs   = ["Jun Pang", "Chenyi Zhang"]
+speakers = ["Rob van Glabbeek", "Dongmei Zhang", "Lu Zhang"]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
 award    = false  # NOTE: because absent from the call
 [review.gender.chairs]
 men   = 2
 women = 0
+[review.gender.speakers]
+men   = 2
+women = 1
 
 [stats]
 submitted = 52

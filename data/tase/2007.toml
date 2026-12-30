@@ -16,6 +16,12 @@ publisher = "IEEE Computer Society"
 license   = "pay"
 doi       = "10.1109/TASE12314.2007"
 
+[review]
+speakers = ["Bertrand Meyer", "Jeannette M. Wing", "Mathai Joseph", "Patrick Cousot"]
+[review.gender.speakers]
+men   = 3
+women = 1
+
 [stats]
 submitted = 210
 accepted  = 46
