@@ -17,6 +17,7 @@ extensions = false
 rebuttal_start = 2027-03-25
 rebuttal_end = 2027-03-28
 notification = [2027-04-15]
+ai_results   = "disclose"
 
 [review]
 award = "An award in honor of the late Stephen C. Kleene will be given for the best student paper(s), as judged by the program committee. Around 10% of accepted papers will be selected as distinguished papers."
