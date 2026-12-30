@@ -1,6 +1,7 @@
 edition = 7
 title   = "7th International Symposium on Theoretical Aspects of Software Engineering"
 url     = "http://www.aston.ac.uk/tase2013"
+url_dead = true
 
 [event]
 start = 2013-07-01

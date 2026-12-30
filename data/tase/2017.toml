@@ -2,6 +2,7 @@
 edition = 11
 title   = "11th International Symposium on Theoretical Aspects of Software Engineering"
 url     = "http://tase2017.unice.fr"
+url_dead = true
 
 [event]
 start = 2017-09-13

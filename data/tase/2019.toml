@@ -2,6 +2,7 @@
 edition = 13
 title   = "13th International Symposium on Theoretical Aspects of Software Engineering"
 url     = "http://www.se.gxnu.edu.cn/tase2019/"
+url_dead = true
 
 [event]
 start = 2019-07-29
