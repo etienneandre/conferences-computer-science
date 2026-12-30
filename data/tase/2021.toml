@@ -1,36 +1,45 @@
 # migrated from data.php line 31476
 edition = 15
-title = "15th International Symposium on Theoretical Aspects of Software Engineering"
-url = "https://tase2021.github.io/"
+title   = "15th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "https://tase2021.github.io/"
 
 [event]
-start = 2021-08-25
-end   = 2021-08-27
+start  = 2021-08-25
+end    = 2021-08-27
 online = true
 
 [submission]
-tz = "AoE"
-format = "8 pages IEEE"
-abstract = [2021-02-28, 2021-03-07, 2021-03-21]
-paper = [2021-03-07, 2021-03-21]
+tz           = "AoE"
+format       = "8 pages IEEE"
+abstract     = [2021-02-28, 2021-03-07, 2021-03-21]
+paper        = [2021-03-07, 2021-03-21]
 notification = [2021-05-07]
 
 [proceedings]
 publisher = "IEEE Computer Society"
-license = "pay"
+license   = "pay"
+doi       = "10.1109/TASE52547.2021"
 
 [review]
+chairs   = ["Kazuhiro Ogata", "Min Zhang"]
+speakers = ["Hai Jin", "Kokichi Futatsugi", "Moshe Vardi"]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 3
+women = 0
 
 [extra]
-notes = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP). Often in China."
+journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)."
 
 [[cfp]]
-file = "cfp/TASE-2021.pdf"
+file  = "cfp/TASE-2021.pdf"
 stage = "initial"
 
 [[cfp]]
-file = "cfp/TASE-2021.txt"
+file  = "cfp/TASE-2021.txt"
 stage = "initial"

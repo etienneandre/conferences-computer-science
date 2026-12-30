@@ -1,0 +1,30 @@
+edition = 4
+title   = "4th IEEE International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://www.iis.sinica.edu.tw/tase2010/index.htm"
+url_dead = true
+
+[event]
+start = 2010-08-25
+end   = 2010-08-27
+city  = "Taipei, Taiwan"
+
+[submission]
+camera_ready = [2010-05-31]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+editors   = ["Jing Liu", "Doron A. Peled", "Bow-Yaw Wang", "Farn Wang"]
+doi       = "10.1109/TASE16873.2010"
+
+[review]
+chairs   = ["Jing Liu", "Doron A. Peled", "Bow-Yaw Wang"]
+speakers = ["Mike Hinchey", "Jean-Raymond Abrial"]
+[review.gender.chairs]
+men   = 2
+women = 1
+[review.gender.speakers]
+men   = 2
+women = 0
+
+# NOTE: 22 regular and tool papers and short presentations

@@ -1,0 +1,32 @@
+edition = 5
+title   = "5th IEEE International Symposium on Theoretical Aspects of Software Engineering"
+
+[event]
+start = 2011-08-29
+end   = 2011-08-31
+city  = "Xi’An, China"
+
+[submission]
+abstract = [2011-04-01]
+paper    = [2011-04-08]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+doi       = "10.1109/TASE19553.2011"
+editors   = ["Zhenhua Duan", "C.-H. Luke Ong"]
+
+[review]
+chairs   = ["Zhenhua Duan", "C.-H. Luke Ong"]
+speakers = ["John C. Reynolds", "Shaoying Liu"]
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 2
+women = 0
+
+[stats]
+submitted = 103
+accepted  = 37
+# NOTE: This proceedings contains 21 regular papers and 16 short papers selected for presentation at TASE 2011.

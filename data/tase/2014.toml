@@ -1,0 +1,31 @@
+edition = 8
+title   = "8th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://www.nudt.edu.cn/tase2014/"
+
+[event]
+start = 2014-09-01
+end   = 2014-09-03
+city  = "Changsha, China"
+
+[submission]
+tz           = "UTC"
+format       = "8 pages IEEE"
+abstract     = [2014-03-21]
+paper        = [2014-03-21]
+notification = [2014-04-28]
+camera_ready = [2014-05-19]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+doi       = "10.1109/TASE33373.2014"
+
+[review]
+chairs   = ["Ji Wang", "Martin Leucker"]
+speakers = ["Axel Legay", "Klaus Havelund"]
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 2
+women = 0

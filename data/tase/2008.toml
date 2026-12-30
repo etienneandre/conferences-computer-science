@@ -1,0 +1,29 @@
+edition = 2
+title   = "2nd IEEE/IFIP International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://cs.nju.edu.cn/tase08/index.html"
+
+[event]
+start = 2008-06-17
+end   = 2008-06-19
+city  = "Nanjing, China"
+
+[submission]
+abstract     = [2008-01-21]
+paper        = [2008-01-28]
+notification = [2008-03-10]
+camera_ready = [2008-03-23]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+doi       = "10.1109/TASE13908.2008"
+
+[review]
+chairs   = ["Jim Davies", "Xuandong Li"]
+speakers = ["Edmund M. Clarke", "Joost-Pieter Katoen"]
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 2
+women = 0

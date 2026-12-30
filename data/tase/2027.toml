@@ -1,0 +1,28 @@
+edition = 21
+title   = "21st International Symposium on Theoretical Aspects of Software Engineering"
+url     = "https://www.tase2027.org/"
+
+[event]
+start = 2027-07-28
+end   = 2027-07-30
+city  = "Hong Kong"
+
+[submission]
+tz       = "AoE"
+format   = "16 pages LNCS (long) / 6 pages (short), excluding references"
+abstract = [2027-02-19]
+paper    = [2027-02-26]
+
+[proceedings]
+publisher = "Springer LNCS"
+license   = "pay-profit"
+
+[review]
+chairs = ["Yamine Ait Ameur", "Guangdong Bai"]
+[review.gender.chairs]
+men   = 2
+women = 0
+
+[[cfp]]
+file  = "cfp/TASE-2027.txt"
+stage = "initial"

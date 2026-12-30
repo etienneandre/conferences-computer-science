@@ -1,36 +1,50 @@
 # migrated from data.php line 31540
 edition = 17
-title = "17th International Symposium on Theoretical Aspects of Software Engineering"
-url = "https://bristolpl.github.io/tase2023/"
+title   = "17th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "https://bristolpl.github.io/tase2023/"
 
 [event]
 start = 2023-07-04
 end   = 2023-07-06
-city = "Bristol, England"
+city  = "Bristol, England"
 
 [submission]
-tz = "AoE"
-format = "16 pages LNCS + bibliography (long) / 6 pages (short)"
-abstract = [2023-02-03, 2023-02-10]
-paper = [2023-02-10, 2023-02-24]
+tz           = "AoE"
+format       = "16 pages LNCS + bibliography (long) / 6 pages (short)"
+abstract     = [2023-02-03, 2023-02-10]
+paper        = [2023-02-10, 2023-02-24]
 notification = [2023-04-10]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+doi       = "10.1007/978-3-031-35257-7"
+editors   = ["Cristina David", "Meng Sun"]
 
 [review]
+chairs   = ["Cristina David", "Meng Sun"]
+speakers = ["Stefan Kiefer", "Peter Schrammel", "Naijun Zhan"]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+[review.gender.chairs]
+men   = 1
+women = 1
+[review.gender.speakers]
+men   = 3
+women = 0
+
+[stats]
+submitted = 49
+accepted  = 21
 
 [extra]
-notes = "Ranked \"national Chinese conference\" by CORE (since 2020). The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP). Often in China."
+journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)."
 
 [[cfp]]
-file = "cfp/TASE-2023.txt"
+file  = "cfp/TASE-2023.txt"
 stage = "initial"
 
 [[cfp]]
-file = "cfp/TASE-2023-extended.txt"
+file  = "cfp/TASE-2023-extended.txt"
 stage = "extended"

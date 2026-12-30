@@ -1,0 +1,21 @@
+edition = 1
+title   = "1st Joint IEEE/IFIP Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://www.sei.ecnu.edu.cn/TASE2007/"
+url_dead = true
+
+[event]
+start = 2007-06-06
+end   = 2007-06-08
+city  = "Shanghai, China"
+
+[submission]
+paper = [2007-01-05]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+doi       = "10.1109/TASE12314.2007"
+
+[stats]
+submitted = 210
+accepted  = 46

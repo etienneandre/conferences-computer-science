@@ -1,36 +1,42 @@
 # migrated from data.php line 31389
 edition = 12
-title = "12th International Symposium on Theoretical Aspects of Software Engineering"
-url = "http://tase2018.jnu.edu.cn"
+title   = "12th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://tase2018.jnu.edu.cn"
 
 [event]
 start = 2018-08-29
 end   = 2018-08-31
-city = "Guangzhou, China"
+city  = "Guangzhou, China"
 
 [submission]
-tz = "UTC"
-format = "8 pages IEEE"
-abstract = [2018-02-23]
-paper = [2018-03-02]
+tz           = "UTC"
+format       = "8 pages IEEE"
+abstract     = [2018-02-23]
+paper        = [2018-03-02]
 notification = [2018-05-06]
 
 [proceedings]
 publisher = "IEEE Computer Society"
-license = "pay"
+license   = "pay"
+editors   = ["Jun Pang", "Chenyi Zhang", "Jifeng He", "Jian Weng"]
+url       = "https://ieeexplore.ieee.org/xpl/conhome/8558619/proceeding"
 
 [review]
+chairs   = ["Jun Pang", "Chenyi Zhang"]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+[review.gender.chairs]
+men   = 2
+women = 0
 
 [stats]
-rate = 38.0
-# TODO: verify — extracted from the cross-year acceptance string.
+submitted = 52
+accepted  = 20
 
 [extra]
-notes = "Warning: all deadlines are UTC. The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP). Almost always in China (except once in UK and once in Taiwan)."
+journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)."
 
 [[cfp]]
-file = "cfp/TASE-2018.txt"
+file  = "cfp/TASE-2018.txt"
 stage = "initial"

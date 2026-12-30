@@ -1,36 +1,50 @@
 # migrated from data.php line 31570
 edition = 18
-title = "18th International Symposium on Theoretical Aspects of Software Engineering"
-url = "https://tase2024.github.io/"
+title   = "18th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "https://tase2024.github.io/"
 
 [event]
 start = 2024-07-29
 end   = 2024-08-01
-city = "Guiyang City, China"
+city  = "Guiyang City, China"
 
 [submission]
-tz = "AoE"
-format = "16 pages LNCS + bibliography (long) / 6 pages (short)"
-abstract = [2024-02-17, 2024-02-27]
-paper = [2024-02-24, 2024-03-05]
+tz           = "AoE"
+format       = "16 pages LNCS + bibliography (long) / 6 pages (short)"
+abstract     = [2024-02-17, 2024-02-27]
+paper        = [2024-02-24, 2024-03-05]
 notification = [2024-04-10]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+doi       = "10.1007/978-3-031-64626-3"
+editors   = ["Wei-Ngan Chin", "Zhiwu Xu"]
 
 [review]
+chairs   = ["Wei-Ngan Chin", "Zhiwu Xu"]
+speakers = ["Nobuko Yoshida", "Zhenjiang Hu"]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 1
+women = 1
+
+[stats]
+submitted = 76
+accepted  = 26
 
 [extra]
-notes = "Ranked \"national Chinese conference\" by CORE (since 2020). The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP). Often in China."
+journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)."
 
 [[cfp]]
-file = "cfp/TASE-2024.txt"
+file  = "cfp/TASE-2024.txt"
 stage = "initial"
 
 [[cfp]]
-file = "cfp/TASE-2024-extended.txt"
+file  = "cfp/TASE-2024-extended.txt"
 stage = "extended"

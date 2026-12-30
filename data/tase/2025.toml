@@ -1,38 +1,51 @@
 # migrated from data.php line 31599
 edition = 19
-title = "19th International Symposium on Theoretical Aspects of Software Engineering"
-url = "https://cyprusconferences.org/tase2025/"
+title   = "19th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "https://cyprusconferences.org/tase2025/"
 
 [event]
 start = 2025-07-14
 end   = 2025-07-16
-city = "Limassol, Cyprus"
+city  = "Limassol, Cyprus"
 
 [submission]
-tz = "AoE"
-format = "16 pages LNCS + bibliography (long) / 6 pages (short)"
-abstract = [2025-02-01, 2025-02-15]
-paper = [2025-02-07, 2025-02-21]
+tz           = "AoE"
+format       = "16 pages LNCS + bibliography (long) / 6 pages (short)"
+abstract     = [2025-02-01, 2025-02-15]
+paper        = [2025-02-07, 2025-02-21]
 notification = [2025-04-01]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+doi       = "10.1007/978-3-031-98208-8"
+editors   = ["Philipp Rümmer", "Zhilin Wu"]
 
 [review]
+chairs         = ["Philipp Rümmer", "Zhilin Wu"]
+speakers       = ["Konstantinos Sagonas", "Min Zhang"]
 gender_balance = "male-only"
-rebuttal = false  # NOTE: because absent from the call
-artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+rebuttal       = false  # NOTE: because absent from the call
+artifact       = false  # NOTE: because absent from the call
+award          = false  # NOTE: because absent from the call
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 2
+women = 0
+
+[stats]
+submitted = 66
+accepted  = 21
 
 [extra]
 journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)"
-notes = "Ranked \"national Chinese conference\" by CORE (since 2020). Often in China."
 
 [[cfp]]
-file = "cfp/TASE-2025.txt"
+file  = "cfp/TASE-2025.txt"
 stage = "initial"
 
 [[cfp]]
-file = "cfp/TASE-2025-extended.txt"
+file  = "cfp/TASE-2025-extended.txt"
 stage = "extended"

@@ -1,37 +1,49 @@
 # migrated from data.php line 31646
 edition = 20
-title = "20th International Symposium on Theoretical Aspects of Software Engineering"
-url = "https://tase2026.github.io/"
+title   = "20th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "https://tase2026.github.io/"
 
 [event]
 start = 2026-07-04
 end   = 2026-07-06
-city = "Shanghai, China"
+city  = "Shanghai, China"
 
 [submission]
-tz = "AoE"
-format = "16 pages LNCS + bibliography (long) / 6 pages (short)"
-abstract = [2026-02-15, 2026-03-01]
-paper = [2026-02-21, 2026-03-07]
+tz           = "AoE"
+format       = "16 pages LNCS + bibliography (long) / 6 pages (short)"
+abstract     = [2026-02-15, 2026-03-01]
+paper        = [2026-02-21, 2026-03-07]
 notification = [2026-04-01]
 
 [proceedings]
 publisher = "Springer LNCS"
-license = "pay-profit"
+license   = "pay-profit"
+editors   = ["Giuseppe De Giacomo", "Jianwen Li", "Lili Xiao"]
 
 [review]
+chairs   = ["Giuseppe De Giacomo", "Jianwen Li"]
+speakers = ["Alessandro Cimatti", "Alessandro Abate", "Jun Sun"]
 rebuttal = false  # NOTE: because absent from the call
 artifact = false  # NOTE: because absent from the call
-award = false  # NOTE: because absent from the call
+award    = false  # NOTE: because absent from the call
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 3
+women = 0
+
+[stats]
+submitted = 64
+accepted  = 28
 
 [extra]
 journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)"
-notes = "Ranked \"national Chinese conference\" by CORE (since 2020). Often in China."
 
 [[cfp]]
-file = "cfp/TASE-2026.txt"
+file  = "cfp/TASE-2026.txt"
 stage = "initial"
 
 [[cfp]]
-file = "cfp/TASE-2026-extended.txt"
+file  = "cfp/TASE-2026-extended.txt"
 stage = "extended"

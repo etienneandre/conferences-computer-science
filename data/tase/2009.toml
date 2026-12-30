@@ -1,0 +1,26 @@
+edition = 3
+title   = "3rd IEEE International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://www.dur.ac.uk/ieee.tase2009"
+url_dead = true
+
+[event]
+start = 2009-07-29
+end   = 2009-07-31
+city  = "Tianjin, China"
+
+[submission]
+abstract     = [2009-02-20]
+paper        = [2009-02-27]
+notification = [2009-04-20]
+camera_ready = [2009-05-11]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+doi       = "10.1109/tase16021.2009"
+
+[review]
+chairs = ["Wei-Ngan Chin", "Shengchao Qin"]
+[review.gender.chairs]
+men   = 2
+women = 0

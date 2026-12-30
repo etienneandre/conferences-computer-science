@@ -1,0 +1,25 @@
+edition = 7
+title   = "7th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://www.aston.ac.uk/tase2013"
+
+[event]
+start = 2013-07-01
+end   = 2013-07-03
+city  = "Birmingham, England"
+
+[submission]
+abstract     = [2013-01-18]
+paper        = [2013-01-25]
+notification = [2013-03-22]
+camera_ready = [2013-04-26]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+doi       = "10.1109/TASE31979.2013"
+
+[review]
+chairs = ["Hai Wang", "Richard Banach"]
+[review.gender.chairs]
+men   = 2
+women = 0

@@ -1,0 +1,39 @@
+edition = 6
+title   = "6th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://selab.bjut.edu.cn/tase2012"
+url_dead = true
+
+[event]
+start = 2012-07-04
+end   = 2012-07-06
+city  = "Beijing, China"
+
+[submission]
+abstract     = [2012-01-13, 2012-02-03]
+paper        = [2012-01-20, 2012-02-10]
+notification = [2012-03-23]
+camera_ready = [2012-04-13]
+
+[proceedings]
+publisher = "IEEE Computer Society"
+license   = "pay"
+doi       = "10.1109/TASE20280.2012"
+editors   = ["Tiziana Margaria", "Zongyan Qiu", "Hongli Yang"]
+
+[review]
+chairs   = ["Tiziana Margaria", "Zongyan Qiu", "Hongli Yang"]
+speakers = ["Mark Harman", "Wei-Ngan Chin"]
+
+[review.gender.chairs]
+men   = 2
+women = 1
+
+[review.gender.speakers]
+men   = 2
+women = 0
+
+[stats]
+submitted = 110
+accepted  = 40
+# NOTE: 25 regular papers and 15 short papers
+

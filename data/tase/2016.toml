@@ -1,27 +1,48 @@
 # migrated from data.php line 31338
 edition = 10
-title = "10th International Symposium on Theoretical Aspects of Software Engineering"
-url = "http://tase2016.ecnu.edu.cn"
+title   = "10th International Symposium on Theoretical Aspects of Software Engineering"
+url     = "http://tase2016.ecnu.edu.cn"
 
 [event]
 start = 2016-07-17
 end   = 2016-07-19
-city = "Shanghai, China"
+city  = "Shanghai, China"
 
 [submission]
-tz = "UTC"
-format = "8 pages IEEE"
-abstract = [2016-01-10]
-paper = [2016-01-17]
+tz           = "UTC"
+format       = "8 pages IEEE"
+abstract     = [2016-01-10]
+paper        = [2016-01-17]
 notification = [2016-03-20]
+extensions   = false
 
 [proceedings]
 publisher = "IEEE Computer Society"
-license = "pay"
+license   = "pay"
+doi       = "10.1109/TASE38018.2016"
+
+[review]
+chairs   = ["Marcello Bonsangue", "Yuxin Deng"]
+speakers = ["Christel Baier", "Ana Cavalcanti", "Jifeng He"]
+[review.gender.chairs]
+men   = 2
+women = 0
+[review.gender.speakers]
+men   = 1
+women = 2
 
 [stats]
-rate = 33.0
-# TODO: verify — extracted from the cross-year acceptance string.
+submitted = 69
+accepted  = 23
+
+[[special_issue]]
+journal   = "Science of Computer Programming"
+publisher = "Elsevier"
+volume    = "162"
+year      = 2018
+editors   = ["Marcello Bonsangue", "Yuxin Deng"]
+doi       = "10.1016/j.scico.2018.03.006"
+note      = "DOI of the issue preface"
 
 [extra]
-notes = "Warning: all deadlines are UTC. Strict deadline in 2016. The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP). Almost always in China (except once in UK and once in Taiwan)."
+journal = "The authors of selected papers will be invited after the symposium to submit an extended version to a special issue at Science of Computer Programming (SCP)."
